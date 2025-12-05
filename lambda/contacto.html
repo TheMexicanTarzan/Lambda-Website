@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Lambda — Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+
+            <!-- HEADER -->
+            <header class="header-top">
+                <div class="logo">λambda</div>
+                <div class="lemma">Data Science & AI Solutions</div>
+                <nav class="main-nav" aria-label="Menú principal">
+                    <a class="nav-link active" href="inicio.html">Inicio</a>
+                    <a class="nav-link active" href="servicios.html">Servicios</a>
+                    <a class="nav-link active" href="proyectos.html">Proyectos</a>
+                    <a class="nav-link active" href="contacto.html">Contacto</a>
+                </nav>
+            </header>
+
+            <main class="contact-main">
+                <!-- HERO DE CONTACTO -->
+                <section class="contact-hero">
+                    <div class="contact-hero-text">
+                        <p class="eyebrow">Hablemos de datos</p>
+                        <h1>Conversemos sobre tu proyecto</h1>
+                        <p class="lead">
+                            Cuéntanos qué reto quieres resolver y te ayudamos a diseñar una
+                            solución basada en ciencia de datos, analítica avanzada e
+                            inteligencia artificial.
+                        </p>
+                        <ul class="contact-highlights">
+                            <li>Respuestas en menos de 24 horas hábiles.</li>
+                            <li>Reunión de diagnóstico sin costo.</li>
+                            <li>Equipo especializado en proyectos de alto impacto.</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-hero-card">
+                        <h2>Datos de contacto</h2>
+                        <div class="contact-line">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <div class="contact-label">Ubicación</div>
+                                <div class="contact-value">Puebla de Zaragoza, México</div>
+                            </div>
+                        </div>
+                        <div class="contact-line">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <div class="contact-label">Correo electrónico</div>
+                                <a class="contact-value contact-link" href="mailto:contacto@lambda.com">
+                                    contacto@lambda.com
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-line">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <div class="contact-label">Teléfono / WhatsApp</div>
+                                <a class="contact-value contact-link" href="tel:+527771413306">
+                                    +52 777 141 3306
+                                </a>
+                            </div>
+                        </div>
+                        <div class="contact-line">
+                            <span class="contact-icon">🕒</span>
+                            <div>
+                                <div class="contact-label">Horario de atención</div>
+                                <div class="contact-value">Lunes a viernes · 9:00 — 18:00 (GMT-6)</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- GRID CONTACTO: FORM + INFO EXTRA -->
+                <section class="contact-grid-section">
+                    <div class="contact-grid">
+                        <!-- FORMULARIO (solo diseño) -->
+                        <div class="contact-form-card">
+                            <h2>Envíanos un mensaje</h2>
+                            <p class="contact-form-text">
+                                Cuéntanos brevemente sobre tu proyecto, tu sector y qué te gustaría
+                                lograr. Nos pondremos en contacto contigo para agendar una llamada.
+                            </p>
+                            <form class="contact-form" action="#" method="post">
+                                <div class="form-row">
+                                    <div class="form-field">
+                                        <label for="nombre">Nombre completo</label>
+                                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="empresa">Empresa / Organización</label>
+                                        <input type="text" id="empresa" name="empresa" placeholder="Nombre de la empresa">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-field">
+                                        <label for="email">Correo electrónico</label>
+                                        <input type="email" id="email" name="email" placeholder="tucorreo@empresa.com">
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="telefono">Teléfono</label>
+                                        <input type="tel" id="telefono" name="telefono" placeholder="+52 ...">
+                                    </div>
+                                </div>
+                                <div class="form-field">
+                                    <label for="tipo-proyecto">Tipo de proyecto</label>
+                                    <select id="tipo-proyecto" name="tipo-proyecto">
+                                        <option value="">Selecciona una opción</option>
+                                        <option value="diagnostico">Diagnóstico / EDA</option>
+                                        <option value="ml">Modelos de Machine Learning</option>
+                                        <option value="bi">Dashboards & BI</option>
+                                        <option value="ia">IA aplicada (NLP, visión, recomendadores)</option>
+                                        <option value="otro">Otro / No estoy seguro</option>
+                                    </select>
+                                </div>
+                                <div class="form-field">
+                                    <label for="mensaje">¿Qué te gustaría lograr?</label>
+                                    <textarea id="mensaje" name="mensaje" rows="4"
+                                        placeholder="Objetivo del proyecto, contexto, plazos, etc."></textarea>
+                                </div>
+                                <button type="submit" class="cta-button contact-submit">
+                                    Enviar mensaje
+                                </button>
+                                <p class="contact-small">
+                                    También puedes escribirnos directamente a
+                                    <a href="mailto:contacto@lambda.com" class="inline-link">
+                                        contacto@lambda.com
+                                    </a>.
+                                </p>
+                            </form>
+                        </div>
+
+                        <!-- INFO EXTRA -->
+                        <div class="contact-info-card">
+                            <h2>¿Por qué Lambda?</h2>
+                            <ul class="contact-benefits">
+                                <li>
+                                    <strong>Equipo especializado en ciencia de datos.</strong><br>
+                                    Experiencia en simulación, modelos predictivos, dashboards y IA aplicada.
+                                </li>
+                                <li>
+                                    <strong>Foco en negocio, no solo en modelos.</strong><br>
+                                    Traducimos resultados técnicos en decisiones accionables.
+                                </li>
+                                <li>
+                                    <strong>Acompañamiento de punta a punta.</strong><br>
+                                    Desde el diagnóstico hasta el despliegue y monitoreo.
+                                </li>
+                                <li>
+                                    <strong>Proyectos a la medida.</strong><br>
+                                    Diseñamos soluciones adaptadas al contexto de cada organización.
+                                </li>
+                            </ul>
+                            <div class="contact-highlight-box">
+                                <p>
+                                    <span>¿Prefieres agendar directamente una llamada?</span><br>
+                                    En tu mensaje indícanos tu disponibilidad y te enviaremos una
+                                    propuesta de horario.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <div class="footer-container">
+                    <div class="footer-content">
+                        <div class="footer-section">
+                            <h3>λambda</h3>
+                            <p>
+                                Transformamos datos complejos en decisiones estratégicas.
+                                Soluciones avanzadas de ciencia de datos e inteligencia
+                                artificial para impulsar tu negocio.
+                            </p>
+                            <div class="social-links">
+                                <a class="social-icon" href="#" aria-label="LinkedIn">💼</a>
+                                <a class="social-icon" href="#" aria-label="Twitter">🐦</a>
+                                <a class="social-icon" href="#" aria-label="GitHub">💻</a>
+                                <a class="social-icon" href="mailto:contacto@lambda.com" aria-label="Email">📧</a>
+                            </div>
+                        </div>
+
+                        <div class="footer-section">
+                            <h3>Servicios</h3>
+                            <ul class="footer-links">
+                                <li><a href="servicios.html#estrategia">Estrategia & Gobernanza</a></li>
+                                <li><a href="servicios.html#ingenieria">Ingeniería de Datos</a></li>
+                                <li><a href="servicios.html#modelado">Modelado & ML</a></li>
+                                <li><a href="servicios.html#ia">IA Avanzada</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-section">
+                            <h3>Empresa</h3>
+                            <ul class="footer-links">
+                                <li><a href="proyectos.html">Proyectos</a></li>
+                                <li><a href="inicio.html#nosotros">Sobre Nosotros</a></li>
+                                <li><a href="#">Blog</a></li>
+                                <li><a href="#">Carreras</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="footer-section">
+                            <h3>Contacto</h3>
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span><span>Puebla de Zaragoza</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span><span>contacto@lambda.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📱</span><span>+52 777 141 3306</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer-bottom">
+                        <p>&copy; 2025 Lambda - Data Science & AI Solutions. Todos los derechos reservados.</p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
