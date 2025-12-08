@@ -41,10 +41,31 @@ body {
 }
 
 /* Logo Lambda en la parte superior */
+.logo img {
+    height: 90px;         /* ajusta si quieres más grande o más pequeño */
+    width: auto;
+    display: block;
+}
+
+.logo img {
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.15);
+}
+
 .logo {
-    font-size: 2.5rem;
-    font-weight: 600;
-    letter-spacing: 0.5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .lemma {
@@ -79,7 +100,7 @@ body {
     grid-template-columns: 1fr 1fr;
     gap: 60px; 
     align-items: center;
-    margin-top: 30px;
+    margin-top: 5px;
     margin-bottom: 100px;
     padding: 10px 20px;
 }
@@ -250,7 +271,7 @@ body {
 
 .services-section {
     margin-top: 100px;
-    margin-bottom: 100px;
+    margin-bottom: 10px;
     position: relative;
 }
 
@@ -308,11 +329,34 @@ body {
     top: -3px;
 }
 
+.services-cta-wrapper {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 35px;
+}
+
+.services-cta {
+    background-color: #FDB913; /* tu amarillo */
+    color: #003366;            /* azul oscuro para contraste */
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.services-cta:hover {
+    transform: translateY(-3px);
+    background-color: #ffca2c; /* un amarillo más claro al hover */
+}
+
 /* ===================================
    SECCIÓN MISIÓN, VISIÓN Y OBJETIVOS
    =================================== */
 .vision-section {
-    margin-top: 100px; 
+    margin-top: 10px; 
     margin-bottom: 0; 
     padding-bottom: 100px; 
     position: relative;
@@ -400,12 +444,12 @@ body {
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 35px;
+    gap: 22px;
 }
 
 .project-card {
     background: linear-gradient(135deg, rgba(0,30,60,0.9), rgba(0,50,90,0.85));
-    padding: 30px 28px;
+    padding: 18px 20px;
     border-radius: 18px;
     color: #ffffff;
     border: 1px solid rgba(255,255,255,0.08);
@@ -459,6 +503,7 @@ body {
 /* Lista simple */
 .project-card ul li {
     margin-bottom: 6px;
+    margin-left: 10px;
     font-size: 0.9rem;
     opacity: 0.85;
 }
@@ -478,6 +523,30 @@ body {
     font-size: 0.75rem;
     letter-spacing: .3px;
     color: #00ccff;
+}
+
+/* CTA debajo de la sección de Proyectos */
+.projects-cta-wrapper {
+    text-align: center;
+    margin-top: 20px;        /* espacio pequeño arriba */
+    margin-bottom: 35px;     /* más espacio abajo para respiración */
+}
+
+.projects-cta {
+    background-color: #FDB913;   /* tu amarillo */
+    color: #003366;               /* azul oscuro */
+    padding: 14px 28px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.projects-cta:hover {
+    transform: translateY(-3px);
+    background-color: #ffca2c; /* amarillo más claro */
 }
 
 /* ===================================
@@ -603,6 +672,7 @@ body {
   gap: 28px;
   margin: 36px 0 80px;
   align-items: start;
+  margin-top: 5px;
 }
 .services-sidebar {
   position: sticky;
@@ -663,6 +733,7 @@ body {
   gap:14px; 
   align-items:center; 
   padding:16px; 
+  cursor: pointer;
 }
 
 /* OJO: ahora solo afecta a la página de servicios */
@@ -725,6 +796,7 @@ body {
 
 .projects-main-page {
     margin: 36px 0 80px;
+    margin-top: 2px;
 }
 
 /* Hero de proyectos */
@@ -988,6 +1060,7 @@ body {
 
 .contact-main {
     margin: 36px 0 80px;
+    margin-top: 2px;
 }
 
 /* Hero contacto */
