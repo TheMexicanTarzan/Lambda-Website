@@ -11,10 +11,11 @@ h1 {
     font-family: 'Montserrat', sans-serif;
 }
 
-body {
+html, body {
     font-family: 'Helvetica', Arial, sans-serif;
     color: #ffffff;
     overflow-x: hidden;
+    background: #001a33;
 }
 
 /* ===================================
@@ -263,6 +264,7 @@ body {
     font-size: 2rem;
     margin-bottom: 40px;
     font-weight: 600;
+    text-align: center;
 }
 
 /* ===================================
@@ -332,7 +334,7 @@ body {
 .services-cta-wrapper {
     text-align: center;
     margin-top: 15px;
-    margin-bottom: 35px;
+    margin-bottom: 60px;
 }
 
 .services-cta {
@@ -503,7 +505,8 @@ body {
 /* Lista simple */
 .project-card ul li {
     margin-bottom: 6px;
-    margin-left: 10px;
+    margin-left: 18px;
+    padding-left: 4px;
     font-size: 0.9rem;
     opacity: 0.85;
 }
@@ -529,7 +532,7 @@ body {
 .projects-cta-wrapper {
     text-align: center;
     margin-top: 20px;        /* espacio pequeño arriba */
-    margin-bottom: 35px;     /* más espacio abajo para respiración */
+    margin-bottom: 60px;     /* más espacio abajo para respiración */
 }
 
 .projects-cta {
@@ -715,7 +718,7 @@ body {
   border: 1px solid rgba(255,255,255,0.04);
   background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
 }
-.services-hero-card .lead { color: rgba(255,255,255,0.92); margin-top: 6px; }
+.services-hero-card .lead { color: rgba(255,255,255,0.92); margin-top: 6px; text-align: center;}
 
 /* Contenido: lista de servicios (cards expandibles) */
 .services-content { display: flex; flex-direction: column; gap: 14px; }
@@ -785,11 +788,24 @@ body {
 
 /* Responsive: móvil/tablet */
 @media (max-width: 980px) {
-  .services-main { grid-template-columns: 1fr; }
-  .services-sidebar { order: 2; position: relative; top: auto; width: 100%; }
-  .services-content { order: 1; }
-  .service-head { padding: 12px; }
-  .service-icon { width:48px; height:48px; }
+  .services-main {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 0 12px;
+    margin-top: 16px;
+  }
+
+  .services-sidebar {
+    display: none;      /* índice oculto */
+  }
+
+  .services-content {
+    order: 1;
+  }
+
+  .service-head {
+    padding: 12px;
+  }
 }
 
 /* ===== Estilos exclusivos para proyectos.html ===== */
@@ -1301,5 +1317,205 @@ body {
     .contact-form-card,
     .contact-info-card {
         padding: 20px 16px;
+    }
+}
+
+/* ===================================
+   AJUSTES RESPONSIVE GLOBALES
+   =================================== */
+
+/* Tablet hacia abajo */
+@media (max-width: 992px) {
+
+    /* Cabecera */
+    .header-top {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 16px;
+    }
+
+    .logo img {
+        height: 70px;
+    }
+
+    .lemma {
+        font-size: 1.1rem;
+    }
+
+    .main-nav {
+        gap: 16px;
+        font-size: 0.95rem;
+        flex-wrap: wrap;   /* permite que los enlaces hagan salto de línea */
+    }
+
+    /* Hero: texto y gráfica en una sola columna */
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-top: 16px;
+        margin-bottom: 15px;
+        padding: 10px 16px 40px;
+    }
+
+    .chart-container {
+        height: 220px;
+        margin-top: 55px;
+    }
+
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+
+    .hero-text p {
+        font-size: 1.05rem;
+    }
+}
+
+/* Móvil “puro” */
+@media (max-width: 768px) {
+
+    .logo img {
+        height: 56px;
+    }
+
+    .lemma {
+        font-size: 0.95rem;
+        line-height: 1.2;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: center;
+        gap: 12px;
+        font-size: 0.85rem;
+        flex-wrap: wrap;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 0.98rem;
+        margin-bottom: 20px;
+    }
+
+    .cta-button {
+        padding: 12px 26px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 28px 18px;
+        margin: 0 12px;
+        gap: 18px;
+    }
+
+    .service-card {
+        padding: 20px 12px;
+    }
+
+    .service-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 2rem;
+    }
+
+    .service-card h3 {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px 16px;
+        gap: 16px;
+    }
+
+    .service-card {
+        max-width: none;
+        margin: 0;
+    }
+}
+
+@media (max-width: 992px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        margin: 0 12px;
+    }
+
+    .services-card {
+        padding: 18px 16px;
+    }
+
+    .services-card h3 {
+        font-size: 1rem;
+    }
+
+    .services-card p,
+    .services-card li {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 992px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin: 0 12px;
+    }
+
+    .project-card {
+        padding: 16px 14px;
+    }
+
+    /* Versión de la página proyectos.html */
+    .projects-grid--page {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .project-card--page {
+        padding: 18px 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 30px 16px 20px;
+    }
+
+    .footer-column h3 {
+        font-size: 1rem;
+    }
+
+    .footer-column a,
+    .footer-column p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .vision-container {
+        grid-template-columns: 1fr;  /* una sola columna */
+        gap: 16px;
+        margin: 0;                  /* separarlas un poco */
+    }
+
+    .vision-card {
+        border-right: none;         /* que no se vea la línea entre columnas */
+        padding: 32px 20px;
     }
 }
