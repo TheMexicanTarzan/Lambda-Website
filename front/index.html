@@ -52,34 +52,81 @@
             </div>
 
             <div class="service-grid">
-                <div class="service-card"
-                    data-title="Ciencia de Datos"
-                    data-text="Diseñamos flujos de trabajo para recolectar, limpiar y analizar datos, encontrando patrones que apoyan decisiones estratégicas.">
-                    <div class="service-icon">🔍</div>
-                    <h3>Ciencia de<br>Datos</h3>
+
+                <!-- 1) Ciencia de Datos -->
+                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Ciencia de Datos: ver descripción">
+                    <div class="flip-inner">
+                    <div class="flip-face flip-front">
+                        <div class="icon-wrapper">
+                            <div class="service-icon">🔍</div>
+                        </div>
+                        <h3>Ciencia de<br>Datos</h3>
+                    </div>
+                    <div class="flip-face flip-back">
+                        <h4>Ciencia de Datos</h4>
+                        <p>
+                        Diseñamos flujos para recolectar, limpiar y analizar datos, detectando patrones que apoyan decisiones estratégicas.
+                        </p>
+                    </div>
+                    </div>
                 </div>
 
-                <div class="service-card"
-                    data-title="Inteligencia Artificial"
-                    data-text="Implementamos modelos de IA que automatizan tareas, predicen comportamientos y mejoran la experiencia de tus usuarios.">
-                    <div class="service-icon">🧠</div>
-                    <h3>Inteligencia<br>Artificial</h3>
+                <!-- 2) Inteligencia Artificial -->
+                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Inteligencia Artificial: ver descripción">
+                    <div class="flip-inner">
+                    <div class="flip-face flip-front">
+                        <div class="icon-wrapper">
+                            <div class="service-icon">🧠</div>
+                        </div>
+                        <h3>Inteligencia<br>Artificial</h3>
+                    </div>
+                    <div class="flip-face flip-back">
+                        <h4>Inteligencia Artificial</h4>
+                        <p>
+                        Implementamos modelos que automatizan tareas, predicen comportamientos y mejoran la experiencia del usuario.
+                        </p>
+                    </div>
+                    </div>
                 </div>
 
-                <div class="service-card"
-                    data-title="Matemáticas y Estadística"
-                    data-text="Aplicamos modelos matemáticos y estadísticos rigurosos para cuantificar incertidumbre, validar hipótesis y medir impacto.">
-                    <div class="service-icon">📊</div>
-                    <h3>Matemáticas y<br>Estadística</h3>
+                <!-- 3) Matemáticas y Estadística -->
+                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Matemáticas y Estadística: ver descripción">
+                    <div class="flip-inner">
+                    <div class="flip-face flip-front">
+                        <div class="icon-wrapper">
+                            <div class="service-icon">📊</div>
+                        </div>
+                        <h3>Matemáticas y<br>Estadística</h3>
+                    </div>
+                    <div class="flip-face flip-back">
+                        <h4>Matemáticas y Estadística</h4>
+                        <p>
+                        Modelos rigurosos para cuantificar incertidumbre, validar hipótesis y medir impacto con métricas confiables.
+                        </p>
+                    </div>
+                    </div>
                 </div>
 
-                <div class="service-card"
-                    data-title="Inteligencia de Negocios"
-                    data-text="Conectamos tus datos con los objetivos del negocio para crear indicadores, dashboards y análisis accionables para la dirección.">
-                    <div class="service-icon">💼</div>
-                    <h3>Inteligencia de<br>negocios</h3>
+                <!-- 4) Inteligencia de Negocios -->
+                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Inteligencia de Negocios: ver descripción">
+                    <div class="flip-inner">
+                    <div class="flip-face flip-front">
+                        <div class="icon-wrapper">
+                            <div class="service-icon">💼</div>
+                        </div>
+                        <h3>Inteligencia de<br>negocios</h3>
+                    </div>
+                    <div class="flip-face flip-back">
+                        <h4>Inteligencia de Negocios</h4>
+                        <p>
+                        KPI’s, dashboards y análisis accionables conectados a objetivos del negocio para acelerar decisiones.
+                        </p>
+                    </div>
+                    </div>
                 </div>
+
             </div>
+
 
             <div class="services-section"> 
                 <h2 class="section-title">Servicios</h2>
@@ -353,6 +400,51 @@
                 observer.observe(card);
             });
         });
+    </script>
+
+    <script>
+    // Flip cards: tap en móvil + teclado en desktop
+    document.addEventListener('DOMContentLoaded', () => {
+        const cards = document.querySelectorAll('.flip-card');
+
+        function closeAll(except = null) {
+        cards.forEach(c => {
+            if (c !== except) c.classList.remove('is-flipped');
+        });
+        }
+
+        cards.forEach(card => {
+        // Tap/click
+        card.addEventListener('click', (e) => {
+            // Evita que un link interno (si existiera) dispare el flip
+            const isLink = e.target.closest('a, button');
+            if (isLink) return;
+
+            const willOpen = !card.classList.contains('is-flipped');
+            closeAll(card);
+            card.classList.toggle('is-flipped', willOpen);
+        });
+
+        // Teclado: Enter o Space
+        card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            const willOpen = !card.classList.contains('is-flipped');
+            closeAll(card);
+            card.classList.toggle('is-flipped', willOpen);
+            }
+            if (e.key === 'Escape') {
+            card.classList.remove('is-flipped');
+            }
+        });
+        });
+
+        // Tap fuera: cierra todas
+        document.addEventListener('click', (e) => {
+        const inside = e.target.closest('.flip-card');
+        if (!inside) closeAll(null);
+        });
+    });
     </script>
 </body>
 </html>

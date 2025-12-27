@@ -243,17 +243,27 @@ html, body {
     text-align: center;
     padding: 30px 20px;
 }
+.icon-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
 .service-icon {
-    width: 80px;
-    height: 80px;
-    background: linear-gradient(135deg, #0066cc, #00ccff);
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    min-height: 72px;
+    aspect-ratio: 1 / 1;   /* 🔥 CLAVE */
     border-radius: 50%;
-    margin: 0 auto 20px;
+    background: linear-gradient(135deg, #0066cc, #00ccff);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 2.5rem;
+    font-size: 2.2rem;
 }
+
 .service-card h3 {
     color: #003366;
     font-size: 1rem;
@@ -266,6 +276,86 @@ html, body {
     font-weight: 600;
     text-align: center;
 }
+
+/* ===================================
+   FLIP CARDS (íconos interactivos)
+   =================================== */
+
+/* Mantén tu grid tal cual; esto solo agrega el efecto */
+.flip-card {
+  position: relative;
+  cursor: pointer;
+  outline: none;
+  /* Si quieres que todas tengan misma altura visual */
+  min-height: 220px;
+}
+
+/* Contenedor 3D */
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.6s ease;
+}
+
+/* Hover en desktop + focus teclado */
+.flip-card:hover .flip-inner,
+.flip-card:focus .flip-inner,
+.flip-card:focus-within .flip-inner,
+.flip-card.is-flipped .flip-inner {
+  transform: rotateY(180deg);
+}
+
+/* Caras */
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 22px 18px;
+}
+
+/* Frente: respeta look actual */
+.flip-front {
+  background: transparent; /* el fondo ya lo pone el contenedor blanco de .service-grid */
+}
+
+/* Reverso: tarjeta con descripción */
+.flip-back {
+  transform: rotateY(180deg);
+  background: rgba(0, 51, 102, 0.92);
+  border: 1px solid rgba(0, 204, 255, 0.25);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.flip-back h4 {
+  color: #FDB913;
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.flip-back p {
+  color: #ffffff;
+  opacity: 0.92;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  text-align: center;
+  margin: 0;
+  max-width: 22ch;
+}
+
+/* Accesible: resalta foco */
+.flip-card:focus {
+  box-shadow: 0 0 0 3px rgba(0, 204, 255, 0.35);
+  border-radius: 16px;
+}
+
 
 /* ===================================
    SECCIÓN DE SERVICIOS
@@ -1518,4 +1608,43 @@ html, body {
         border-right: none;         /* que no se vea la línea entre columnas */
         padding: 32px 20px;
     }
+}
+
+/* ===================================
+   FLIP CARDS - MEJORAS PARA MÓVIL
+   =================================== */
+
+@media (max-width: 768px) {
+
+  /* Que la tarjeta no se sienta enorme */
+  .flip-card {
+    min-height: 200px; /* antes 220px */
+  }
+
+  /* Un poco menos de padding para que quepa mejor */
+  .flip-face {
+    padding: 18px 14px;
+  }
+
+  .flip-back h4 {
+    font-size: .90rem;
+  }
+
+  /* Texto reverso un poco más legible */
+  .flip-back p {
+    font-size: 0.70rem;
+    max-width: 26ch;
+  }
+
+  /* Feedback visual al tocar */
+  .flip-card:active {
+    transform: scale(0.99);
+  }
+}
+
+/* Si el usuario tiene reducido movimiento, quita animación 3D */
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner {
+    transition: none;
+  }
 }
