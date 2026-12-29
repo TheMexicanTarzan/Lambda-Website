@@ -870,7 +870,7 @@ html, body {
 }
 .service-details.open {
   padding: 14px 16px 18px;
-  max-height: 480px;
+  max-height: none;
   opacity: 1;
 }
 .service-details ul { margin:0; padding-left:18px; color:#ffffff; opacity:0.95; }
@@ -1410,7 +1410,7 @@ html, body {
     pointer-events: none;
 }
 
-.project-tag {
+.project-card--page .project-tag {
     font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.12em;
@@ -1448,6 +1448,11 @@ html, body {
     position: absolute;
     left: 0;
     color: #FDB913;
+}
+
+.project-card--page .project-bullets li {
+    margin-left: 0;
+    padding-left: 16px;
 }
 
 .project-meta {
@@ -1641,6 +1646,11 @@ html, body {
     opacity: 0.8;
 }
 
+.contact-form-card .inline-link {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
 /* Info extra */
 
 .contact-info-card {
@@ -1709,6 +1719,15 @@ html, body {
 
 /* Tablet hacia abajo */
 @media (max-width: 992px) {
+
+    /* Gráfico del hero: las barras no rebasan la caja */
+    .chart-bars .bar {
+        max-height: 100%;
+    }
+
+    .chart-line {
+        overflow: visible;
+    }
 
     /* Cabecera */
     .header-top {
