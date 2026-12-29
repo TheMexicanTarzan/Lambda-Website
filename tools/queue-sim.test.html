@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pruebas del simulador de filas</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../front/css/queue-sim.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #003366; color: #ffffff; font-family: Helvetica, Arial, sans-serif; }
+  main { max-width: 480px; margin: 0 auto; padding: 16px; display: grid; gap: 16px; }
+  h1 { font-size: 1.25rem; }
+  ul { list-style: none; font: 0.8125rem/1.6 Consolas, monospace; }
+  .fail { color: #FDB913; font-weight: 700; }
+</style>
+<script src="../front/js/queue-sim.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Pruebas del simulador de filas</h1>
+
+  <figure class="queue-sim" data-queue-sim id="demo">
+    <p class="queue-sim__fallback">Con 90 clientes por hora y 5 cajas, la espera media en la fila es de 4.6 minutos. Con 6 cajas baja a 0.8.</p>
+  </figure>
+
+  <p id="summary" role="status">Sin JavaScript no corren las pruebas.</p>
+  <ul id="results"></ul>
+
+  <!-- Segunda instancia: las pruebas del marcado no tocan la de arriba. -->
+  <div hidden>
+    <figure class="queue-sim" data-queue-sim id="bench">
+      <p class="queue-sim__fallback">Sin JavaScript.</p>
+    </figure>
+  </div>
+</main>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const list = document.getElementById('results');
+  const bench = document.getElementById('bench');
+  let total = 0, failed = 0;
+
+  function check(name, got, expected) {
+    const ok = got === expected;
+    total++;
+    if (!ok) failed++;
+    const item = document.createElement('li');
+    item.className = ok ? 'ok' : 'fail';
+    item.textContent = `${ok ? 'ok   ' : 'FALLA'} ${name}: ${got}${ok ? '' : ` (esperado ${expected})`}`;
+    list.append(item);
+  }
+
+  const { mmc } = window.LambdaQueue;
+  const five = mmc(90, 20, 5);
+  check('mmc(90,20,5).wqMin', five.wqMin.toFixed(2), '4.57');
+  check('mmc(90,20,5).pWait', five.pWait.toFixed(3), '0.762');
+  check('mmc(90,20,5).lq', five.lq.toFixed(1), '6.9');
+  check('mmc(90,20,6).wqMin', mmc(90, 20, 6).wqMin.toFixed(2), '0.84');
+  check('mmc(60,20,4).wqMin', mmc(60, 20, 4).wqMin.toFixed(2), '1.53');
+  check('mmc(90,20,4).stable', mmc(90, 20, 4).stable, false);
+  check('mmc(20,20,1).stable', mmc(20, 20, 1).stable, false);
+
+  const [lambda, boxes] = bench.querySelectorAll('input');
+  const text = selector => bench.querySelector(selector).textContent;
+  const on = selector => bench.querySelectorAll(`${selector} i.is-on`).length;
+  const set = (l, c, type = 'change') => {
+    lambda.value = l;
+    boxes.value = c;
+    lambda.dispatchEvent(new Event(type, { bubbles: true }));
+  };
+
+  check('inicial: espera', text('.queue-sim__wait'), '4.6 min');
+  check('inicial: apoyo', text('.queue-sim__share'), '76 de cada 100 clientes hacen fila');
+  check('inicial: comparación', text('.queue-sim__more'), 'Con una caja más: 0.8 min');
+  check('inicial: cajas abiertas', on('.queue-sim__boxes'), 5);
+  check('inicial: puntos en fila', on('.queue-sim__dots'), 7);
+  check('inicial: anuncio vacío', text('.queue-sim__sr'), '');
+
+  set(90, 6, 'input');
+  check('al arrastrar: cambia lo visible', text('.queue-sim__wait'), '0.8 min');
+  check('al arrastrar: sin anuncio', text('.queue-sim__sr'), '');
+  set(90, 6);
+  check('al soltar: anuncio', text('.queue-sim__sr'),
+    'Espera media en la fila: 0.8 min. 42 de cada 100 clientes hacen fila. Con una caja más: 0.3 min.');
+
+  set(90, 4);
+  check('saturado: clase', bench.classList.contains('is-full'), true);
+  check('saturado: anuncio', text('.queue-sim__sr'),
+    'La fila crece sin parar: llegan más clientes de los que estas cajas pueden cobrar. Con una caja más: 4.6 min.');
+  check('saturado: puntos en fila', on('.queue-sim__dots'), 40);
+  check('saturado: resto', text('.queue-sim__extra'), '+∞');
+
+  set(90, 8);
+  check('8 cajas: sin comparación', text('.queue-sim__more'), '');
+  set(140, 1);
+  check('una caja más tampoco alcanza: sin comparación', text('.queue-sim__more'), '');
+
+  // En los rangos de los controles la fila no pasa de 40: se fuerza el valor.
+  window.LambdaQueue.mmc = () => ({ stable: true, pWait: 1, wqMin: 30, lq: 52.4 });
+  set(90, 5);
+  check('fila larga: puntos', on('.queue-sim__dots'), 40);
+  check('fila larga: resto', text('.queue-sim__extra'), '+12');
+  window.LambdaQueue.mmc = mmc;
+  set(90, 5);
+
+  const summary = document.getElementById('summary');
+  summary.className = failed ? 'fail' : 'ok';
+  summary.textContent = failed ? `Fallan ${failed} de ${total}` : `Pasan ${total} de ${total}`;
+});
+</script>
+</body>
+</html>
