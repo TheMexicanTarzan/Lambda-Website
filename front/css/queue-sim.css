@@ -1,9 +1,9 @@
-/* Simulador de filas (js/queue-sim.js). Los respaldos cubren la falta de tokens.css. */
+/* Simulador de filas (js/queue-sim.js). Los colores vienen de css/tokens.css. */
 .queue-sim {
-    --qs-bg: var(--navy-950, #001a33);
-    --qs-text: var(--white, #ffffff);
-    --qs-data: var(--cyan, #00ccff);
-    --qs-action: var(--gold, #FDB913);
+    --qs-bg: var(--navy-950);
+    --qs-text: var(--white);
+    --qs-data: var(--cyan);
+    --qs-action: var(--gold);
     --qs-line: color-mix(in srgb, var(--qs-text) 18%, transparent);
     --qs-soft: color-mix(in srgb, var(--qs-text) 78%, transparent);
     box-sizing: border-box;
