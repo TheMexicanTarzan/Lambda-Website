@@ -1609,7 +1609,7 @@ html, body {
     gap: 24px;
 }
 
-/* Formulario */
+/* Tarjeta de correo */
 
 .contact-form-card {
     background: rgba(255, 255, 255, 0.97);
@@ -1629,52 +1629,10 @@ html, body {
     opacity: 0.9;
 }
 
-.contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.form-row {
-    display: flex;
-    gap: 12px;
-}
-
-.form-field {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    margin-bottom: 4px;
-}
-
-.form-field label {
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: #093E6B;
-}
-
-.form-field input,
-.form-field select,
-.form-field textarea {
-    border-radius: 8px;
-    border: 1px solid rgba(9, 62, 107, 0.22);
-    padding: 8px 10px;
-    font-size: 0.9rem;
-    font-family: inherit;
-    outline: none;
-}
-
-.form-field input:focus,
-.form-field select:focus,
-.form-field textarea:focus {
-    border-color: #00ccff;
-    box-shadow: 0 0 0 1px rgba(0, 204, 255, 0.4);
-}
-
 .contact-submit {
+    display: inline-block;
     margin-top: 6px;
-    align-self: flex-start;
+    text-decoration: none;
 }
 
 .contact-small {
@@ -1737,10 +1695,6 @@ html, body {
 
     .contact-hero-text h1 {
         font-size: 1.8rem;
-    }
-
-    .form-row {
-        flex-direction: column;
     }
 
     .contact-form-card,

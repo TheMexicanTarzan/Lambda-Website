@@ -82,60 +82,23 @@
                 <!-- GRID CONTACTO: FORM + INFO EXTRA -->
                 <section class="contact-grid-section">
                     <div class="contact-grid">
-                        <!-- FORMULARIO (solo diseño) -->
+                        <!-- CONTACTO POR CORREO -->
                         <div class="contact-form-card">
                             <h2>Envíanos un mensaje</h2>
                             <p class="contact-form-text">
                                 Cuéntanos brevemente sobre tu proyecto, tu sector y qué te gustaría
                                 lograr. Nos pondremos en contacto contigo para agendar una llamada.
                             </p>
-                            <form class="contact-form" action="#" method="post">
-                                <div class="form-row">
-                                    <div class="form-field">
-                                        <label for="nombre">Nombre completo</label>
-                                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
-                                    </div>
-                                    <div class="form-field">
-                                        <label for="empresa">Empresa / Organización</label>
-                                        <input type="text" id="empresa" name="empresa" placeholder="Nombre de la empresa">
-                                    </div>
-                                </div>
-                                <div class="form-row">
-                                    <div class="form-field">
-                                        <label for="email">Correo electrónico</label>
-                                        <input type="email" id="email" name="email" placeholder="tucorreo@empresa.com">
-                                    </div>
-                                    <div class="form-field">
-                                        <label for="telefono">Teléfono</label>
-                                        <input type="tel" id="telefono" name="telefono" placeholder="+52 ...">
-                                    </div>
-                                </div>
-                                <div class="form-field">
-                                    <label for="tipo-proyecto">Tipo de proyecto</label>
-                                    <select id="tipo-proyecto" name="tipo-proyecto">
-                                        <option value="">Selecciona una opción</option>
-                                        <option value="diagnostico">Diagnóstico / EDA</option>
-                                        <option value="ml">Modelos de Machine Learning</option>
-                                        <option value="bi">Dashboards & BI</option>
-                                        <option value="ia">IA aplicada (NLP, visión, recomendadores)</option>
-                                        <option value="otro">Otro / No estoy seguro</option>
-                                    </select>
-                                </div>
-                                <div class="form-field">
-                                    <label for="mensaje">¿Qué te gustaría lograr?</label>
-                                    <textarea id="mensaje" name="mensaje" rows="4"
-                                        placeholder="Objetivo del proyecto, contexto, plazos, etc."></textarea>
-                                </div>
-                                <button type="submit" class="cta-button contact-submit">
-                                    Enviar mensaje
-                                </button>
-                                <p class="contact-small">
-                                    También puedes escribirnos directamente a
-                                    <a href="mailto:carlos.lambda.ds@gmail.com" class="inline-link">
-                                        carlos.lambda.ds@gmail.com
-                                    </a>.
-                                </p>
-                            </form>
+                            <a class="cta-button contact-submit"
+                                href="mailto:carlos.lambda.ds@gmail.com?subject=Consulta%20sobre%20un%20proyecto&amp;body=Nombre%3A%0D%0AEmpresa%20/%20Organizaci%C3%B3n%3A%0D%0ATel%C3%A9fono%3A%0D%0ATipo%20de%20proyecto%3A%0D%0A%0D%0A%C2%BFQu%C3%A9%20te%20gustar%C3%ADa%20lograr%3F%0D%0A">
+                                Enviar correo
+                            </a>
+                            <p class="contact-small">
+                                También puedes escribirnos directamente a
+                                <a href="mailto:carlos.lambda.ds@gmail.com" class="inline-link">
+                                    carlos.lambda.ds@gmail.com
+                                </a>.
+                            </p>
                         </div>
 
                         <!-- INFO EXTRA -->
