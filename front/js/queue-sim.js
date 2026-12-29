@@ -7,6 +7,9 @@
   const MAX_DOTS = 40;
   const FULL = 'La fila crece sin parar: llegan más clientes de los que estas cajas pueden cobrar.';
 
+  // Evita mostrar "0.0 min" cuando sí hay un poco de espera.
+  const minutes = m => `${m < 0.05 ? '<\u00a00.1' : m.toFixed(1)} min`;
+
   // lambda y mu en clientes por hora; c es el número de cajas.
   function mmc(lambda, mu, c) {
     if (lambda >= c * mu) return { stable: false, pWait: 1, wqMin: Infinity, lq: Infinity };
@@ -34,7 +37,7 @@
 
     root.insertAdjacentHTML('beforeend', `
       <figcaption class="queue-sim__title">¿Cuántas cajas conviene abrir?</figcaption>
-      ${control(`${id}-l`, 'Clientes por hora (λ)', 20, 140, 5, 90, ` aria-describedby="${id}-n"`)}
+      ${control(`${id}-l`, 'Clientes por hora (λ)', 10, 140, 5, 90, ` aria-describedby="${id}-n"`)}
       <p class="queue-sim__note" id="${id}-n">En teoría de colas, λ es el ritmo al que llegan los clientes.</p>
       ${control(`${id}-c`, 'Cajas abiertas', 1, MAX_BOXES, 1, 5)}
       <p class="queue-sim__note">Cada cobro toma 3 minutos en promedio. Modelo de colas M/M/c.</p>
@@ -82,10 +85,10 @@
       extra.textContent = waiting <= MAX_DOTS ? '' : now.stable ? `+${waiting - MAX_DOTS}` : '+∞';
 
       root.classList.toggle('is-full', !now.stable);
-      wait.textContent = now.stable ? `${now.wqMin.toFixed(1)} min` : '';
+      wait.textContent = now.stable ? minutes(now.wqMin) : '';
       share.textContent = now.stable ? `${Math.round(now.pWait * 100)} de cada 100 clientes hacen fila` : '';
       // Se omite con 8 cajas y cuando una caja más tampoco alcanza.
-      more.textContent = next && next.stable ? `Con una caja más: ${next.wqMin.toFixed(1)} min` : '';
+      more.textContent = next && next.stable ? `Con una caja más: ${minutes(next.wqMin)}` : '';
 
       const lead = now.stable ? `Espera media en la fila: ${wait.textContent}. ${share.textContent}.` : FULL;
       summary = more.textContent ? `${lead} ${more.textContent}.` : lead;

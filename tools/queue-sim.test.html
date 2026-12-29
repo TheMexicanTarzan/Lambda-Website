@@ -97,6 +97,13 @@ document.addEventListener('DOMContentLoaded', () => {
   set(140, 1);
   check('una caja más tampoco alcanza: sin comparación', text('.queue-sim__more'), '');
 
+  check('λ mínimo', lambda.min, '10');
+  set(10, 1);
+  check('1 caja con poca demanda: espera', text('.queue-sim__wait'), '3.0 min');
+  set(10, 5);
+  check('espera casi nula', text('.queue-sim__wait'), '<\u00a00.1 min');
+  check('espera casi nula: comparación', text('.queue-sim__more'), 'Con una caja más: <\u00a00.1 min');
+
   // En los rangos de los controles la fila no pasa de 40: se fuerza el valor.
   window.LambdaQueue.mmc = () => ({ stable: true, pWait: 1, wqMin: 30, lq: 52.4 });
   set(90, 5);
