@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#ffffff" stroke-opacity=".35" vector-effect="non-scaling-stroke" d="M10 8L10 90L152 90"/>
+<path stroke="#00ccff" vector-effect="non-scaling-stroke" d="M24 24a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM42 16a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM62 26a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM32 44a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM52 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM20 62a4 4 0 1 0 8 0a4 4 0 1 0 -8 0ZM76 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"/>
+<path stroke="#00ccff" vector-effect="non-scaling-stroke" d="M64 68h8v8h-8ZM86 60h8v8h-8ZM108 72h8v8h-8ZM100 42h8v8h-8ZM126 52h8v8h-8ZM136 26h8v8h-8ZM118 20h8v8h-8Z"/>
+<path stroke="#fdb913" vector-effect="non-scaling-stroke" d="M30 86C58 76 58 56 76 48S96 26 110 8"/>
+</svg>
