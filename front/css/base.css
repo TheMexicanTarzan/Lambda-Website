@@ -1,0 +1,28 @@
+/* Reinicio y tipografía global. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+html,
+body {
+    font-family: 'Helvetica', Arial, sans-serif;
+    color: var(--white);
+    overflow-x: hidden;
+    background: var(--navy-950);
+}
+
+/* Iconos SVG del sprite */
+.icon {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    flex-shrink: 0;
+    vertical-align: -0.125em;
+}
