@@ -1,0 +1,4 @@
+# Solo para las herramientas de tools/. El sitio no tiene dependencias.
+# render_check.py usa el Edge instalado (channel="msedge").
+playwright==1.66.1
+Pillow==13.0.0

@@ -1,0 +1,4 @@
+.qa/
+tools/vendor/
+.venv/
+__pycache__/
