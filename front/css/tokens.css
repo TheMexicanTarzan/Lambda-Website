@@ -82,14 +82,6 @@
     --navy-800-a92: rgba(0, 51, 102, 0.92);
     --navy-800-a95: rgba(0, 51, 102, 0.95);
 
-    /* Barras decorativas del inicio; desaparecen con la gráfica */
-    --legacy-bar-1: #0055aa;
-    --legacy-bar-2: #0099dd;
-    --legacy-bar-3: #00ccaa;
-    --legacy-bar-4: #00ffcc;
-    --legacy-bar-5: #0088ff;
-    --legacy-bar-6: #00ddff;
-
     /* Familias */
     --font-body: 'Inter', 'Inter fallback', Arial, sans-serif;
     --font-display: 'Montserrat', 'Montserrat fallback', sans-serif;
