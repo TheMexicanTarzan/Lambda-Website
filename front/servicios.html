@@ -50,287 +50,139 @@
             <!-- /chrome:header -->
 
             <main id="contenido" class="services-main">
-                <aside class="services-sidebar" aria-label="Índice de servicios">
-                    <h4>Índice</h4>
-                    <ul class="services-index">
-                        <li><button class="index-btn" data-target="analisis_exploratorio">Análisis Exploratorio y Diagnóstico</button></li>
-                        <li><button class="index-btn" data-target="ML_y_Prediccion">Machine Learning y Predicción</button></li>
-                        <li><button class="index-btn" data-target="visualizacion">Visualización de Datos y Analíticas</button></li>
-                        <li><button class="index-btn" data-target="ingenieria">Ingeniería de Datos</button></li>
-                        <li><button class="index-btn" data-target="IA">IA Aplicada</button></li>
-                        <li><button class="index-btn" data-target="especializados">Servicios a la Medida</button></li>
-                        <li><button class="index-btn" data-target="industrias">Soluciones por industria</button>
-</li>
+                <div class="services-intro">
+                    <h1>Servicios</h1>
+                    <p class="lead">Seis formas de trabajar con nosotros, desde revisar tu base de datos hasta dejar un modelo en producción.</p>
+                </div>
+
+                <nav class="services-nav" aria-label="Índice de servicios">
+                    <ul>
+                        <li><a href="#analisis_exploratorio">Análisis exploratorio y diagnóstico</a></li>
+                        <li><a href="#ML_y_Prediccion">Machine learning y predicción</a></li>
+                        <li><a href="#visualizacion">Visualización de datos y analíticas</a></li>
+                        <li><a href="#ingenieria">Ingeniería de datos</a></li>
+                        <li><a href="#IA">IA aplicada</a></li>
+                        <li><a href="#especializados">Servicios a la medida</a></li>
+                        <li><a href="#industrias">Por industria</a></li>
                     </ul>
-                    <a class="cta-ghost" href="contacto.html">Solicitar consulta</a>
-                </aside>
+                </nav>
 
-                <section class="services-content" id="services-list">
-                    <div class="services-hero-card">
-                        <h1 class="section-title">Servicios especializados</h1>
-                        <p class="lead">Consultoría integral en Ciencia de Datos, Inteligencia Artificial y Matemáticas Aplicadas: diagnóstico, modelos, despliegue y formación.</p>
-                    </div>
-
-                    <article class="service-item" id="analisis_exploratorio">
-                        <div class="service-head">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-magnifying-glass"></use></svg></div>
-
-                            <div class="service-body">
-                                <h3 class="service-title">Análisis Exploratorio y Diagnóstico</h3>
-
-                                <!-- Leyenda corta debajo del título -->
-                                <p class="service-desc">
-                                    Análisis profundo de tus datos para revelar patrones, problemas 
-                                    y oportunidades clave para tu empresa.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <!-- CONTENIDO DESPLEGABLE COMPLETO -->
-                        <div class="service-details">
-                            
-                            <!-- Primer párrafo amplio -->
-                            <p>
-                                El Análisis Exploratorio y Diagnóstico es el primer paso en cualquier 
-                                iniciativa basada en datos. En esta etapa examinamos su calidad, 
-                                estructura y comportamiento para descubrir patrones ocultos, detectar 
-                                inconsistencias y evaluar su potencial analítico. Este proceso permite 
-                                a las organizaciones entender qué está sucediendo realmente en su 
-                                operación y por qué.
-                            </p>
-
-                            <!-- Segundo párrafo amplio -->
-                            <p>
-                                Al aplicar estas técnicas, los datos revelan oportunidades de optimización, 
-                                riesgos operativos e insights que impulsan decisiones estratégicas, 
-                                desde definir mejores KPIs hasta identificar dónde se pierde eficiencia 
-                                o valor. Los datos tienen el poder de transformar la intuición en 
-                                evidencias claras que guían a la organización hacia un mejor desempeño.
-                            </p>
-                            <div style="height: 18px;"></div>
-
-                            <!-- Lista final de elementos incluidos -->
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                <div class="services-list" id="services-list">
+                    <details class="service" name="servicio" id="analisis_exploratorio">
+                        <summary>
+                            <h2>Análisis exploratorio y diagnóstico</h2>
+                            <span class="service-phrase">Saber en qué estado están tus datos antes de construir nada encima.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Revisamos calidad, huecos y sesgos, y vemos qué patrones aparecen. Al final sabes qué se puede responder con lo que tienes y qué habría que empezar a registrar.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Evaluación de calidad, integridad y sesgos en tus datos.</li>
-                                <li>Identificación de oportunidades, cuellos de botella y riesgos.</li>
-                                <li>Generación de métricas clave para el negocio.</li>
-                                <li>Recomendaciones para escalar hacia analítica avanzada o IA.</li>
+                                <li>Revisión de calidad, integridad y sesgos</li>
+                                <li>Oportunidades, cuellos de botella y riesgos</li>
+                                <li>Métricas clave para tu negocio</li>
+                                <li>Siguientes pasos hacia analítica avanzada o IA</li>
                             </ul>
-
+                            <h3 class="eyebrow">Te llevas</h3>
+                            <p>Un diagnóstico escrito con los problemas ordenados por prioridad.</p>
                         </div>
-                    </article>
-
-
-                    <article class="service-item" id="ML_y_Prediccion">
-                        <div class="service-head">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-chart-line-up"></use></svg></div>
-                            <div class="service-body">
-                                <h3 class="service-title">Machine Learning y Predicción</h3>
-                                <p class="service-desc">
-                                    Modelos inteligentes que anticipan eventos y permiten tomar decisiones basadas en el futuro.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                El Machine Learning permite convertir datos históricos en modelos capaces de predecir comportamientos, 
-                                detectar patrones y automatizar decisiones. Gracias a ellos, las empresas pueden actuar de forma 
-                                anticipada, optimizar recursos y responder mejor a la demanda del mercado.
-                            </p>
-
-                            <p>
-                                Aplicar ML correctamente transforma la operación: reduce riesgos, acelera procesos, elimina tareas 
-                                repetitivas y genera información valiosa para mejorar resultados. Los datos tienen el poder de 
-                                transformar la intuición en decisiones automatizadas y precisas.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="ML_y_Prediccion">
+                        <summary>
+                            <h2>Machine learning y predicción</h2>
+                            <span class="service-phrase">Anticipar demanda, riesgo o comportamiento con tus datos históricos.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Entrenamos varios modelos, los probamos con datos que no habían visto y te explicamos qué variables pesan. El que gana se despliega y se vigila.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Modelos predictivos (clasificación, regresión, series de tiempo).</li>
-                                <li>Entrenamiento, validación y selección de modelos óptimos.</li>
-                                <li>Explicabilidad y análisis de importancia de variables.</li>
-                                <li>Despliegue y monitoreo de modelos en producción.</li>
+                                <li>Clasificación, regresión y series de tiempo</li>
+                                <li>Entrenamiento, validación y selección</li>
+                                <li>Explicación de qué variables importan</li>
+                                <li>Despliegue y monitoreo en producción</li>
                             </ul>
+                            <h3 class="eyebrow">Te llevas</h3>
+                            <p>Un modelo funcionando y un reporte de qué tan bien predice.</p>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="visualizacion">
-                        <div class="service-head">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-chart-bar"></use></svg></div>
-                            <div class="service-body">
-                                <h3 class="service-title">Visualización de Datos y Analíticas</h3>
-                                <p class="service-desc">
-                                    Dashboards claros e interactivos que transforman datos complejos en decisiones ágiles.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                La visualización convierte información dispersa en historias claras que impulsan decisiones. 
-                                Un buen dashboard permite detectar problemas, monitorear KPIs y entender en segundos lo que antes 
-                                tomaba horas de análisis manual.
-                            </p>
-
-                            <p>
-                                Los datos tienen el poder de mejorar la toma de decisiones cuando se presentan de forma intuitiva. 
-                                Por eso diseñamos paneles ejecutivos funcionales, estéticos y orientados al usuario final, 
-                                conectando indicadores clave en un solo lugar.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="visualizacion">
+                        <summary>
+                            <h2>Visualización de datos y analíticas</h2>
+                            <span class="service-phrase">Que tu equipo vea cómo va el negocio sin pedir un reporte.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Definimos contigo qué indicadores importan y armamos los tableros para quien los va a usar, sea operación o dirección.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Dashboards interactivos (Power BI, Dash).</li>
-                                <li>Automatización de reportes e integración de múltiples fuentes.</li>
-                                <li>Diseño de visualizaciones claras, intuitivas y accionables.</li>
-                                <li>Storytelling con datos para equipos operativos y directivos.</li>
+                                <li>Tableros interactivos en Power BI o Dash</li>
+                                <li>Reportes automáticos desde varias fuentes</li>
+                                <li>Gráficas que se entienden sin explicación</li>
+                                <li>Apoyo para presentar resultados</li>
                             </ul>
+                            <h3 class="eyebrow">Te llevas</h3>
+                            <p>Un tablero conectado a tus fuentes.</p>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="ingenieria">
-                        <div class="service-head">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-gear-six"></use></svg></div>
-                            <div class="service-body">
-                                <h3 class="service-title">Ingeniería de Datos</h3>
-                                <p class="service-desc">
-                                    Infraestructura robusta para que tus datos fluyan de forma segura, ordenada y confiable.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                La Ingeniería de Datos construye el ecosistema que hace posible la analítica y la inteligencia 
-                                artificial. Sin una base sólida, los datos pueden ser lentos, inconsistentes o difíciles de usar, 
-                                limitando el alcance de cualquier proyecto.
-                            </p>
-
-                            <p>
-                                Con una arquitectura adecuada, los datos pueden moverse, limpiarse y transformarse de forma eficiente. 
-                                Esto permite desarrollar análisis más complejos, habilitar dashboards en tiempo real y preparar 
-                                a la organización para escalar su uso de datos.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="ingenieria">
+                        <summary>
+                            <h2>Ingeniería de datos</h2>
+                            <span class="service-phrase">Que los datos lleguen limpios y a tiempo, sin copiar y pegar.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Conectamos tus fuentes, automatizamos la limpieza y diseñamos dónde se guarda todo. Es la base de cualquier tablero o modelo que venga después.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Pipelines ETL y automatización de procesos de datos.</li>
-                                <li>Integración de múltiples fuentes y APIs.</li>
-                                <li>Diseño de data lakes, warehouses y modelos de datos.</li>
-                                <li>Optimización de calidad, rendimiento y gobernanza.</li>
+                                <li>Pipelines ETL</li>
+                                <li>Integración de fuentes y APIs</li>
+                                <li>Data lakes, warehouses y modelos de datos</li>
+                                <li>Calidad, rendimiento y gobernanza</li>
                             </ul>
+                            <h3 class="eyebrow">Te llevas</h3>
+                            <p>Un flujo de datos automatizado y documentado.</p>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="IA">
-                        <div class="service-head">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-robot"></use></svg></div>
-                            <div class="service-body">
-                                <h3 class="service-title">IA Aplicada</h3>
-                                <p class="service-desc">
-                                    Soluciones inteligentes que automatizan procesos, reconocen patrones y aumentan la eficiencia.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                La IA Aplicada permite que sistemas aprendan, identifiquen patrones, tomen decisiones y ejecuten 
-                                tareas complejas de forma automática. Desde análisis de texto hasta visión por computadora, estas 
-                                soluciones impulsan la eficiencia y modernizan procesos.
-                            </p>
-
-                            <p>
-                                Los datos tienen el poder de habilitar tecnologías avanzadas que mejoran la precisión, 
-                                reducen tiempos de respuesta y amplían la capacidad operativa. La IA convierte la operación 
-                                en un entorno más rápido, inteligente y adaptable.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="IA">
+                        <summary>
+                            <h2>IA aplicada</h2>
+                            <span class="service-phrase">Automatizar tareas que hoy requieren a alguien leyendo, mirando o decidiendo.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Chatbots, recomendadores, visión por computadora y detección de anomalías. Conviene empezar por la tarea que más tiempo te quita.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Chatbots, asistentes y análisis de lenguaje natural (NLP).</li>
-                                <li>Sistemas de recomendación personalizados.</li>
-                                <li>Visión por computadora (detección y clasificación de objetos).</li>
-                                <li>Modelos de detección de anomalías y automatización avanzada.</li>
+                                <li>Chatbots y análisis de lenguaje natural</li>
+                                <li>Sistemas de recomendación</li>
+                                <li>Visión por computadora</li>
+                                <li>Detección de anomalías y automatización</li>
                             </ul>
+                            <h3 class="eyebrow">Te llevas</h3>
+                            <p>Un sistema integrado a tu proceso actual.</p>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="especializados">
-                        <div class="service-head">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-sliders-horizontal"></use></svg></div>
-                            <div class="service-body">
-                                <h3 class="service-title">Servicios a la Medida</h3>
-                                <p class="service-desc">
-                                    Soluciones diseñadas especialmente para tus necesidades, sin plantillas ni modelos genéricos.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                Cada empresa tiene objetivos, procesos y retos distintos. Por ello, los Servicios a la Medida 
-                                permiten construir soluciones personalizadas que combinan ciencia de datos, analítica avanzada 
-                                e inteligencia artificial según el contexto específico de cada organización.
-                            </p>
-
-                            <p>
-                                En este sentido, los datos tienen el poder de guiar el diseño de soluciones que realmente impactan 
-                                el negocio, resolviendo problemas puntuales y generando valor medible desde el primer día.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="especializados">
+                        <summary>
+                            <h2>Servicios a la medida</h2>
+                            <span class="service-phrase">Cuando tu problema no cabe en las cinco categorías de arriba.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Consultoría puntual, auditoría de bases de datos, capacitación o acompañamiento mientras tu equipo adopta una forma de trabajar con datos.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Consultoría estratégica y técnica especializada.</li>
-                                <li>Modelos, dashboards, pipelines o sistemas según necesidad.</li>
-                                <li>Capacitación personalizada para equipos internos.</li>
-                                <li>Acompañamiento en transformación digital y adopción de datos.</li>
+                                <li>Consultoría estratégica y técnica</li>
+                                <li>Auditoría de bases de datos</li>
+                                <li>Capacitación para equipos internos</li>
+                                <li>Acompañamiento en la adopción de datos</li>
                             </ul>
+                            <h3 class="eyebrow">Te llevas</h3>
+                            <p>Lo que acordemos al inicio, por escrito.</p>
                         </div>
-                    </article>
-                </section>
+                    </details>
+                </div>
 
                 <!-- =========================================
                     SOLUCIONES POR INDUSTRIA
@@ -695,43 +547,7 @@
         <!-- /chrome:footer -->
     </div>
 
-    <script>
-        // Toggle detalles expandibles y navegación por índice
-        document.querySelectorAll('.toggle-details').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const item = btn.closest('.service-item');
-                const details = item.querySelector('.service-details');
-                const expanded = btn.getAttribute('aria-expanded') === 'true';
-                btn.setAttribute('aria-expanded', String(!expanded));
-                btn.querySelector('.chev').style.transform = expanded ? 'rotate(0deg)' : 'rotate(180deg)';
-                details.classList.toggle('open');
-            });
-        });
-
-        // Hacer que TODA la barra (.service-head) sea clickable
-        document.querySelectorAll('.service-head').forEach(head => {
-            head.addEventListener('click', (event) => {
-                // Si el click ya fue directamente en el botón, no duplicamos la acción
-                if (event.target.closest('.toggle-details')) return;
-
-                const btn = head.querySelector('.toggle-details');
-                if (btn) btn.click();   // reutilizamos la lógica del botón
-            });
-        });
-
-        // Navegación por índice lateral
-        document.querySelectorAll('.index-btn').forEach(b => {
-            b.addEventListener('click', () => {
-                document.getElementById(b.dataset.target)
-                    .scrollIntoView({ behavior:'smooth', block:'start' });
-
-                const targetToggle = document.querySelector('#' + b.dataset.target + ' .toggle-details');
-                if (targetToggle && targetToggle.getAttribute('aria-expanded') === 'false') {
-                    targetToggle.click();
-                }
-            });
-        });
-    </script>
+    <script src="js/servicios.js" defer></script>
 
 </body>
 </html>
