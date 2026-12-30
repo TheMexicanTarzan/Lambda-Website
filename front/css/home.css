@@ -1,579 +1,381 @@
-/* Inicio. */
+/* Inicio. Todo va sobre navy: los esquemas de img/viz/ solo se leen ahí. */
 
-/* Grid de dos columnas: texto a la izquierda, gráfico a la derecha */
-.hero-content {
+/* HERO: texto (7 columnas) y simulador (5) */
+.home-hero {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
     align-items: center;
-    margin-top: 5px;
-    margin-bottom: 100px;
-    padding: 10px 20px;
+    padding: var(--space-5) var(--space-4) var(--space-7);
 }
 
-/* Estilos para el texto del hero */
-.hero-text h1 {
-    font-size: 4rem;
-    font-weight: 600;
-    line-height: 1.2;
+.home-hero h1 {
+    margin-bottom: var(--space-4);
 }
 
-.hero-text p {
-    font-size: 1.2rem;
-    margin-bottom: 30px;
-    opacity: 0.9;
-}
-
-/* GRÁFICO ANIMADO */
-.chart-container {
-    position: relative;
-    height: 400px;
-}
-
-/* Contenedor de las barras del gráfico */
-.chart-bars {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-around;
-}
-
-/* Barras individuales con degradado azul */
-.bar {
-    width: 80px;
-    background: linear-gradient(to top, var(--blue), var(--cyan));
-    border-radius: 8px 8px 0 0;
-    animation: growBar 1.5s ease-out;
-    position: relative;
-}
-
-/* Diferentes tonos de azul para cada barra */
-.bar:nth-child(2) {
-    background: linear-gradient(to top, var(--legacy-bar-1), var(--legacy-bar-2));
-}
-
-.bar:nth-child(3) {
-    background: linear-gradient(to top, var(--legacy-bar-3), var(--legacy-bar-4));
-}
-
-.bar:nth-child(4) {
-    background: linear-gradient(to top, var(--legacy-bar-5), var(--legacy-bar-6));
-}
-
-/* Animación de crecimiento de las barras desde 0 */
-@keyframes growBar {
-    from { height: 0; }
-}
-
-/* SVG que contiene la línea de tendencia */
-.chart-line {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-}
-
-/* Línea de tendencia con efecto de dibujo */
-.line {
-    stroke: var(--gold);
-    stroke-width: 4;
-    fill: none;
-    stroke-dasharray: 1000;
-    stroke-dashoffset: 1000;
-    animation: drawLine 3s ease-out forwards;
-}
-
-/* Puntos en la línea de tendencia */
-.dot {
-    fill: var(--gold);
-    animation: fadeIn 1s ease-out forwards;
-    opacity: 0;
-}
-
-/* Animación que dibuja la línea progresivamente */
-@keyframes drawLine {
-    to { stroke-dashoffset: 0; }
-}
-
-/* Animación de aparición gradual */
-@keyframes fadeIn {
-    to { opacity: 1; }
-}
-
-/* SECCIÓN DE SERVICIO */
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-    background: var(--white-a95);
-    padding: 40px;
-    border-radius: 20px;
-}
-
-.service-card {
-    text-align: center;
-    padding: 30px 20px;
-}
-
-.icon-wrapper {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    margin-bottom: 16px;
-}
-
-.service-card h3 {
-    color: var(--navy-800);
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.4;
-}
-
-/* FLIP CARDS (íconos interactivos) */
-.flip-card {
-    position: relative;
-    cursor: pointer;
-    outline: none;
-    min-height: 220px;
-}
-
-/* Contenedor 3D */
-.flip-inner {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    transform-style: preserve-3d;
-    transition: transform 0.6s ease;
-}
-
-/* Hover en desktop + focus teclado */
-.flip-card:hover .flip-inner,
-.flip-card:focus .flip-inner,
-.flip-card:focus-within .flip-inner,
-.flip-card.is-flipped .flip-inner {
-    transform: rotateY(180deg);
-}
-
-/* Caras */
-.flip-face {
-    position: absolute;
-    inset: 0;
-    backface-visibility: hidden;
-    border-radius: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 22px 18px;
-}
-
-.flip-front {
-    background: transparent;
-}
-
-/* Reverso: tarjeta con descripción */
-.flip-back {
-    transform: rotateY(180deg);
-    background: var(--navy-800-a92);
-    border: 1px solid var(--cyan-a25);
-    box-shadow: 0 12px 30px var(--black-a25);
-}
-
-.flip-back h4 {
-    color: var(--gold);
-    font-size: 1.05rem;
-    margin-bottom: 10px;
-    text-align: center;
-}
-
-.flip-back p {
-    color: var(--white);
-    opacity: 0.92;
-    font-size: 0.85rem;
-    line-height: 1.45;
-    text-align: center;
-    margin: 0;
-    max-width: 22ch;
-}
-
-/* Accesible: resalta foco */
-.flip-card:focus {
-    box-shadow: 0 0 0 3px var(--cyan-a35);
-    border-radius: 16px;
-}
-
-/* SECCIÓN DE SERVICIOS */
-.services-section {
-    margin-top: 100px;
-    margin-bottom: 10px;
-    position: relative;
-}
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-.services-card {
-    background: var(--white-a10);
-    padding: 25px 30px;
-    border-radius: 12px;
-    backdrop-filter: blur(10px);
-    border: 1px solid var(--white-a20);
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.services-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 15px 30px var(--cyan-a20);
-}
-
-.services-card h3 {
-    font-size: 1.1rem;
-    margin-bottom: 20px;
-    font-weight: 600;
-    text-align: center;
-    color: var(--gold);
-}
-
-/* Lista de bullets amarillos */
-.services-card ul {
-    list-style: none;
-    margin-top: 5px;
-    padding-left: 0;
-}
-
-.services-card ul li {
-    color: var(--white);
-    opacity: 0.9;
-    font-size: 0.95rem;
-    margin-bottom: 7px;
-    padding-left: 20px;
-    position: relative;
-    line-height: 1.4;
-}
-
-.services-card ul li::before {
-    content: "•";
-    color: var(--cyan);
-    font-size: 1.4rem;
-    position: absolute;
-    left: 0;
-    top: -3px;
-}
-
-.services-cta-wrapper {
-    text-align: center;
-    margin-top: 15px;
-    margin-bottom: 60px;
-}
-
-.services-cta {
-    background-color: var(--gold);
-    color: var(--navy-800);
-    padding: 14px 28px;
-    border-radius: 30px;
-    border: none;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.services-cta:hover {
-    transform: translateY(-3px);
-    background-color: var(--gold-hover);
-}
-
-/* SECCIÓN MISIÓN, VISIÓN Y OBJETIVOS */
-.vision-section {
-    margin-top: 10px;
-    margin-bottom: 0;
-    padding-bottom: 100px;
-    position: relative;
-}
-
-.vision-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0;
-    perspective: 1000px;
-}
-
-.vision-card {
-    background: var(--white-a05);
-    padding: 50px 35px;
-    position: relative;
-    overflow: hidden;
-    border-right: 1px solid var(--white-a10);
-    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.vision-card:last-child {
-    border-right: none;
-}
-
-.vision-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 4px;
-    background: linear-gradient(90deg, var(--blue), var(--cyan), var(--gold));
-    transform: scaleX(0);
-    transition: transform 0.5s ease;
-}
-
-.vision-card:hover::before {
-    transform: scaleX(1);
-}
-
-.vision-card:hover {
-    background: var(--white-a10);
-    transform: translateY(-10px);
-    box-shadow: 0 20px 40px var(--cyan-a30);
-}
-
-.vision-icon {
-    font-size: 3rem;
-    margin-bottom: 25px;
-    display: inline-block;
-    transition: transform 0.5s ease;
-}
-
-.vision-card:hover .vision-icon {
-    transform: scale(1.2) rotate(5deg);
-}
-
-.vision-card h3 {
-    font-size: 1.5rem;
-    margin-bottom: 20px;
-    font-weight: 600;
-    color: var(--gold);
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-.vision-card p {
-    opacity: 0.9;
-    line-height: 1.8;
-    font-size: 1rem;
-}
-
-.vision-card ul {
-    list-style: none;
-    padding: 0;
-    margin-top: 20px;
-}
-
-.vision-card ul li {
-    padding: 8px 0;
-    padding-left: 25px;
-    position: relative;
-    opacity: 0.9;
-}
-
-.vision-card ul li::before {
-    content: '▸';
-    position: absolute;
-    left: 0;
-    color: var(--gold);
-    font-weight: bold;
-}
-
-/* Tags (tecnologías) */
-.project-tags {
-    margin-top: 12px;
+.home-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    align-items: center;
+    gap: var(--space-3) var(--space-5);
+    margin-top: var(--space-5);
 }
 
-/* CTA debajo de la sección de Proyectos */
-.projects-cta-wrapper {
-    text-align: center;
-    margin-top: 20px;
-    margin-bottom: 60px;
+.home-hero .queue-sim {
+    width: 100%;
+    max-width: 40rem;
 }
 
-.projects-cta {
-    background-color: var(--gold);
-    color: var(--navy-800);
-    padding: 14px 28px;
-    border-radius: 30px;
-    border: none;
-    font-size: 1rem;
+/* Cada sección se separa de la anterior con una línea */
+.home-disciplines,
+.home-projects,
+.home-services,
+.home-about,
+.home-closing {
+    border-top: 1px solid var(--white-a15);
+}
+
+/* DISCIPLINAS: franja compacta. En móvil, esquema a un lado del texto */
+.home-disciplines {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.home-discipline {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: var(--space-4);
+    align-content: start;
+    padding-block: var(--space-4);
+}
+
+.home-discipline + .home-discipline {
+    border-top: 1px solid var(--white-a15);
+}
+
+.home-discipline img {
+    grid-row: span 2;
+}
+
+.home-discipline h2 {
+    margin-bottom: var(--space-1);
+    font-size: var(--fs-base);
+}
+
+.home-discipline p {
+    font-size: var(--fs-sm);
+}
+
+/* PROYECTOS: dos casos grandes y dos filas */
+.home-projects > h2 {
+    margin-bottom: var(--space-7);
+}
+
+/* El enlace del título cubre todo el caso: texto y esquema */
+.home-case {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+    align-items: center;
+    margin-bottom: var(--space-7);
+}
+
+.home-case img {
+    display: block;
+    justify-self: center;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+}
+
+.home-case h3 {
+    margin-bottom: var(--space-3);
+    font-size: var(--fs-h2);
+}
+
+.home-case h3 a {
+    color: var(--white);
+    text-decoration-color: var(--cyan-a50);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+.home-case h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-md);
+}
+
+.home-case:hover h3 a {
+    text-decoration-color: var(--cyan);
+}
+
+.home-case h3 a:focus-visible {
+    outline: none;
+}
+
+.home-case h3 a:focus-visible::after {
+    outline: 2px solid var(--cyan);
+    outline-offset: var(--space-2);
+}
+
+.home-case__data {
+    margin-top: var(--space-4);
+    color: var(--cyan);
+    font-size: var(--fs-lead);
     font-weight: 600;
-    cursor: pointer;
-    transition: transform 0.25s ease, background-color 0.25s ease;
 }
 
-.projects-cta:hover {
-    transform: translateY(-3px);
-    background-color: var(--gold-hover);
+.home-projects .row h3 {
+    font-size: var(--fs-lead);
 }
 
-@media (max-width: 992px) {
-    /* Gráfico del hero: las barras no rebasan la caja */
-    .chart-bars .bar {
-        max-height: 100%;
+.home-projects .row h3,
+.home-services .row h4 {
+    color: var(--cyan);
+}
+
+.home-projects > .link-arrow {
+    margin-top: var(--space-5);
+}
+
+/* SERVICIOS: una etapa por bloque, con sus filas enlazadas */
+.home-services > h2 {
+    margin-bottom: var(--space-3);
+}
+
+.home-stages {
+    margin-top: var(--space-6);
+    border-bottom: 1px solid var(--white-a15);
+}
+
+.home-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    border-top: 1px solid var(--white-a15);
+}
+
+.home-stage h3 {
+    padding: var(--space-4) var(--space-2) 0;
+}
+
+.home-stage .rows {
+    border-top: 0;
+}
+
+.home-stage li:last-child .row {
+    border-bottom: 0;
+}
+
+.home-services .row h4 {
+    font-size: var(--fs-base);
+}
+
+/* NOSOTROS: frase grande y los pasos */
+.home-about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+}
+
+.home-about__claim {
+    max-width: 24ch;
+    font-size: var(--fs-h2);
+    font-weight: 600;
+    line-height: var(--lh-tight);
+    text-wrap: balance;
+}
+
+.home-about__support {
+    margin-top: var(--space-5);
+}
+
+.home-about h3 {
+    margin-bottom: var(--space-5);
+}
+
+.home-steps {
+    list-style: none;
+    counter-reset: paso;
+}
+
+.home-steps li {
+    position: relative;
+    min-height: var(--space-7);
+    padding: 0 0 var(--space-5) var(--space-7);
+    counter-increment: paso;
+}
+
+.home-steps li:last-child {
+    padding-bottom: 0;
+}
+
+/* Número de cada paso */
+.home-steps li::before {
+    content: counter(paso);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: var(--space-6);
+    height: var(--space-6);
+    border: 1px solid var(--cyan-a50);
+    border-radius: var(--radius-pill);
+    color: var(--cyan);
+    font-size: var(--fs-sm);
+}
+
+/* Línea que une un paso con el siguiente */
+.home-steps li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: var(--space-6);
+    bottom: 0;
+    left: var(--space-4);
+    width: 1px;
+    background: var(--cyan-a50);
+}
+
+.home-steps h4 {
+    margin-bottom: var(--space-1);
+    padding-top: var(--space-1);
+    font-size: var(--fs-lead);
+}
+
+/* CIERRE: el único bloque centrado */
+.home-closing {
+    text-align: center;
+}
+
+.home-closing h2 {
+    margin-bottom: var(--space-3);
+}
+
+.home-closing p {
+    margin-inline: auto;
+    text-wrap: balance;
+}
+
+.home-closing .home-actions {
+    justify-content: center;
+}
+
+.home-mail {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--cyan);
+    text-underline-offset: 4px;
+}
+
+/* En móvil se aprieta el ritmo y los esquemas grandes se reducen */
+@media (max-width: 599.98px) {
+    .home-hero,
+    .home-about {
+        gap: var(--space-6);
     }
 
-    .chart-line {
-        overflow: visible;
+    .home-projects,
+    .home-services,
+    .home-about,
+    .home-closing {
+        padding-block: var(--space-7);
     }
 
-    /* Hero: texto y gráfica en una sola columna */
-    .hero-content {
-        grid-template-columns: 1fr;
-        gap: 0;
-        margin-top: 16px;
-        margin-bottom: 15px;
-        padding: 10px 16px 40px;
+    .home-projects > h2 {
+        margin-bottom: var(--space-6);
     }
 
-    .chart-container {
-        height: 220px;
-        margin-top: 55px;
+    .home-case {
+        gap: var(--space-4);
+        margin-bottom: var(--space-6);
     }
 
-    .hero-text h1 {
-        font-size: 3rem;
-    }
-
-    .hero-text p {
-        font-size: 1.05rem;
+    .home-case img {
+        max-width: 300px;
     }
 }
 
-@media (max-width: 768px) {
-    .hero-text h1 {
-        font-size: 2.2rem;
-        line-height: 1.2;
+@media (min-width: 600px) {
+    .home-disciplines {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: var(--space-6);
     }
 
-    .hero-text p {
-        font-size: 0.98rem;
-        margin-bottom: 20px;
-    }
-}
-
-@media (max-width: 992px) {
-    .service-grid {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 28px 18px;
-        margin: 0 12px;
-        gap: 18px;
-    }
-
-    .service-card {
-        padding: 20px 12px;
-    }
-
-    .service-card h3 {
-        font-size: 0.95rem;
+    .home-discipline:nth-child(2) {
+        border-top: 0;
     }
 }
 
-@media (max-width: 600px) {
-    .service-grid {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 20px 16px;
-        gap: 16px;
+@media (min-width: 960px) {
+    .home-hero {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
     }
 
-    .service-card {
-        max-width: none;
-        margin: 0;
-    }
-}
-
-@media (max-width: 992px) {
-    .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-        margin: 0 12px;
+    .home-disciplines {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        column-gap: 0;
     }
 
-    .services-card {
-        padding: 18px 16px;
+    .home-discipline {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: var(--space-2);
+        padding: 0 var(--space-5);
     }
 
-    .services-card h3 {
-        font-size: 1rem;
+    .home-discipline + .home-discipline {
+        border-top: 0;
+        border-left: 1px solid var(--white-a15);
     }
 
-    .services-card li {
-        font-size: 0.9rem;
-    }
-}
-
-@media (max-width: 600px) {
-    .services-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 992px) {
-    .vision-container {
-        grid-template-columns: 1fr;
-        gap: 16px;
-        margin: 0;
+    .home-discipline:first-child {
+        padding-left: 0;
     }
 
-    .vision-card {
-        border-right: none;
-        padding: 32px 20px;
-    }
-}
-
-@media (max-width: 768px) {
-    /* Que la tarjeta no se sienta enorme */
-    .flip-card {
-        min-height: 200px;
+    .home-discipline:last-child {
+        padding-right: 0;
     }
 
-    /* Un poco menos de padding para que quepa mejor */
-    .flip-face {
-        padding: 18px 14px;
+    .home-discipline img {
+        grid-row: auto;
     }
 
-    .flip-back h4 {
-        font-size: .90rem;
+    .home-projects {
+        padding-block: var(--space-9);
     }
 
-    /* Texto reverso un poco más legible */
-    .flip-back p {
-        font-size: 0.70rem;
-        max-width: 26ch;
+    .home-case {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-8);
+        margin-bottom: var(--space-9);
     }
 
-    /* Feedback visual al tocar */
-    .flip-card:active {
-        transform: scale(0.99);
+    .home-case--flip img {
+        order: -1;
+    }
+
+    .home-stage {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 4fr);
+        gap: var(--space-5);
+    }
+
+    .home-about {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-8);
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    /* Si el usuario tiene reducido movimiento, quita animación 3D */
-    .flip-inner {
-        transition: none;
-    }
-}
-
-/* Estos botones también son .cta-button: su ajuste móvil debe seguir ganando */
-@media (max-width: 768px) {
-    .services-cta,
-    .projects-cta {
-        padding: 12px 26px;
-        font-size: 0.95rem;
+/* Con margen a los lados, el contenido se alinea con la cabecera */
+@media (min-width: 1240px) {
+    .home-hero,
+    .home-disciplines,
+    .home-projects,
+    .home-services,
+    .home-about,
+    .home-closing {
+        padding-inline: 0;
     }
 }

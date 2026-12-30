@@ -50,286 +50,177 @@
             <!-- /chrome:header -->
 
             <main id="contenido">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1>Consultoría Especializada en Ciencia de Datos e Inteligencia Artificial</h1>
-                    <p>Convertimos tus datos en decisiones inteligentes.</p>
-                    <button class="cta-button" onclick="window.location.href='contacto.html'">
-                        Contáctanos
-                    </button>
-                </div>
-                
-                <div class="chart-container">
-                    <div class="chart-bars">
-                        <div class="bar" style="height: 120px;"></div>
-                        <div class="bar" style="height: 180px;"></div>
-                        <div class="bar" style="height: 160px;"></div>
-                        <div class="bar" style="height: 300px;"></div>
-                    </div>
-                    
-                    <svg class="chart-line" viewBox="0 0 400 250"> 
-                        <polyline class="line" points="50,150 150,100 250,120 350,5" style="animation-delay: 0.5s;"/>
-                        <circle class="dot" cx="50" cy="150" r="6" style="animation-delay: 1s;"/>
-                        <circle class="dot" cx="150" cy="100" r="6" style="animation-delay: 1.3s;"/>
-                        <circle class="dot" cx="250" cy="120" r="6" style="animation-delay: 1.6s;"/>
-                        <circle class="dot" cx="350" cy="5" r="12" style="animation-delay: 1.9s;"/>
-                    </svg>
-                </div>
-            </div>
-
-            <div class="service-grid">
-
-                <!-- 1) Ciencia de Datos -->
-                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Ciencia de Datos: ver descripción">
-                    <div class="flip-inner">
-                    <div class="flip-face flip-front">
-                        <div class="icon-wrapper">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-magnifying-glass"></use></svg></div>
+                <section class="home-hero">
+                    <div class="home-hero__text">
+                        <p class="eyebrow">Ciencia de datos e IA en Puebla</p>
+                        <h1>Ponle números a las decisiones que hoy tomas a ojo.</h1>
+                        <p class="lead">Simulamos tu operación, entrenamos modelos que anticipan demanda o riesgo y armamos tableros que tu equipo sí abre.</p>
+                        <div class="home-actions">
+                            <a class="btn btn--primary" href="contacto.html">Cuéntanos tu problema</a>
+                            <a class="link-arrow" href="proyectos.html">Ver proyectos</a>
                         </div>
-                        <h3>Ciencia de<br>Datos</h3>
                     </div>
-                    <div class="flip-face flip-back">
-                        <h4>Ciencia de Datos</h4>
-                        <p>
-                        Diseñamos flujos para recolectar, limpiar y analizar datos, detectando patrones que apoyan decisiones estratégicas.
-                        </p>
-                    </div>
-                    </div>
-                </div>
+                    <figure class="queue-sim" data-queue-sim>
+                        <p class="queue-sim__fallback">Con 90 clientes por hora y 5 cajas, la espera media en la fila es de 4.6 minutos. Con 6 cajas baja a 0.8.</p>
+                    </figure>
+                </section>
 
-                <!-- 2) Inteligencia Artificial -->
-                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Inteligencia Artificial: ver descripción">
-                    <div class="flip-inner">
-                    <div class="flip-face flip-front">
-                        <div class="icon-wrapper">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-brain"></use></svg></div>
+                <section class="section section--tight home-disciplines">
+                    <div class="home-discipline">
+                        <img src="img/viz/disc-datos.svg" width="48" height="48" alt="">
+                        <h2>Ciencia de datos</h2>
+                        <p>Juntamos y limpiamos tus datos hasta que se pueda confiar en ellos, y buscamos qué se repite.</p>
+                    </div>
+                    <div class="home-discipline">
+                        <img src="img/viz/disc-ia.svg" width="48" height="48" alt="">
+                        <h2>Inteligencia artificial</h2>
+                        <p>Modelos que clasifican, predicen o recomiendan sin que alguien lo haga a mano.</p>
+                    </div>
+                    <div class="home-discipline">
+                        <img src="img/viz/disc-estadistica.svg" width="48" height="48" alt="">
+                        <h2>Matemáticas y estadística</h2>
+                        <p>Medimos la incertidumbre: qué tan seguro es un resultado antes de que apuestes por él.</p>
+                    </div>
+                    <div class="home-discipline">
+                        <img src="img/viz/disc-negocio.svg" width="48" height="48" alt="">
+                        <h2>Inteligencia de negocios</h2>
+                        <p>Indicadores y tableros ligados a lo que tu área decide cada semana.</p>
+                    </div>
+                </section>
+
+                <section class="section home-projects">
+                    <h2>En qué hemos trabajado</h2>
+
+                    <article class="home-case">
+                        <div>
+                            <h3><a href="proyectos.html#filas">Filas en las cajas de una cadena de tiendas</a></h3>
+                            <p>Simulamos la llegada de clientes y probamos distintas combinaciones de cajeros sin mover nada en la tienda.</p>
+                            <p class="home-case__data">Reducción estimada del abandono de 8.5&nbsp;%.</p>
                         </div>
-                        <h3>Inteligencia<br>Artificial</h3>
-                    </div>
-                    <div class="flip-face flip-back">
-                        <h4>Inteligencia Artificial</h4>
-                        <p>
-                        Implementamos modelos que automatizan tareas, predicen comportamientos y mejoran la experiencia del usuario.
-                        </p>
-                    </div>
-                    </div>
-                </div>
+                        <img src="img/viz/caso-filas.svg" width="320" height="200" alt="">
+                    </article>
 
-                <!-- 3) Matemáticas y Estadística -->
-                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Matemáticas y Estadística: ver descripción">
-                    <div class="flip-inner">
-                    <div class="flip-face flip-front">
-                        <div class="icon-wrapper">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-chart-bar"></use></svg></div>
+                    <article class="home-case home-case--flip">
+                        <div>
+                            <h3><a href="proyectos.html#agua">Calidad del agua a partir de diatomeas</a></h3>
+                            <p>Una red neuronal estima el índice biológico de una muestra con sus variables fisicoquímicas y ambientales.</p>
                         </div>
-                        <h3>Matemáticas y<br>Estadística</h3>
-                    </div>
-                    <div class="flip-face flip-back">
-                        <h4>Matemáticas y Estadística</h4>
-                        <p>
-                        Modelos rigurosos para cuantificar incertidumbre, validar hipótesis y medir impacto con métricas confiables.
-                        </p>
-                    </div>
-                    </div>
-                </div>
+                        <img src="img/viz/caso-agua.svg" width="320" height="200" alt="">
+                    </article>
 
-                <!-- 4) Inteligencia de Negocios -->
-                <div class="service-card flip-card" tabindex="0" role="button" aria-label="Inteligencia de Negocios: ver descripción">
-                    <div class="flip-inner">
-                    <div class="flip-face flip-front">
-                        <div class="icon-wrapper">
-                            <div class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-briefcase"></use></svg></div>
-                        </div>
-                        <h3>Inteligencia de<br>negocios</h3>
-                    </div>
-                    <div class="flip-face flip-back">
-                        <h4>Inteligencia de Negocios</h4>
-                        <p>
-                        KPI’s, dashboards y análisis accionables conectados a objetivos del negocio para acelerar decisiones.
-                        </p>
-                    </div>
-                    </div>
-                </div>
-
-            </div>
-
-
-            <div class="services-section"> 
-                <h2 class="section-title">Servicios</h2>
-                <div class="services-grid">
-                    <!-- 1. Análisis Exploratorio y Diagnóstico -->
-                    <div class="services-card">
-                        <h3>Análisis Exploratorio y Diagnóstico</h3>
-                        <ul>
-                            <li>Exploración estadística y visualización inicial</li>
-                            <li>Diagnóstico integral de calidad, consistencia y completitud de datos</li>
-                            <li>Detección de inconsistencias y valores atípicos</li>
-                        </ul>
-                    </div>
-
-                    <!-- 2. Machine Learning y Predicción -->
-                    <div class="services-card">
-                        <h3>Machine Learning y Predicción</h3>
-                        <ul>
-                            <li>Modelos predictivos para optimización de procesos</li>
-                            <li>Clasificación y regresión con técnicas avanzadas</li>
-                            <li>Optimización y validación de modelos</li>
-                        </ul>
-                    </div>
-
-                    <!-- 3. Visualización y Analytics -->
-                    <div class="services-card">
-                        <h3>Visualización de Datos y Analíticas</h3>
-                        <ul>
-                            <li>Dashboards interactivos a medida</li>
-                            <li>Automatización de reportes empresariales</li>
-                            <li>Data storytelling para toma de decisiones</li>
-                        </ul>
-                    </div>
-
-                    <!-- 4. Ingeniería de Datos -->
-                    <div class="services-card">
-                        <h3>Ingeniería de Datos</h3>
-                        <ul>
-                            <li>Limpieza, transformación y preparación de datos</li>
-                            <li>Integración de múltiples fuentes de información</li>
-                            <li>Construcción de pipelines y automatización de flujos</li>
-                        </ul>
-                    </div>
-
-                    <!-- 5. IA Aplicada -->
-                    <div class="services-card">
-                        <h3>IA Aplicada</h3>
-                        <ul>
-                            <li>Sistemas de recomendación personalizados</li>
-                            <li>Chatbots y NLP para atención inteligente</li>
-                            <li>Visión computacional para reconocimiento avanzado</li>
-                        </ul>
-                    </div>
-
-                    <!-- 6. Consultoría a la Medida -->
-                    <div class="services-card">
-                        <h3>Servicios a la Medida</h3>
-                        <ul>
-                            <li>Consultoría experta en ciencia de datos</li>
-                            <li>Auditoría de Bases de Datos</li>
-                            <li>Capacitación corporativa especializada</li>
-                            <li>Acompañamiento en transformación digital</li>
-                        </ul>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="services-cta-wrapper">
-                <button class="cta-button services-cta"
-                    onclick="window.location.href='servicios.html'">
-                    Explora a detalle los servicios
-                </button>
-            </div>
-            
-            <div class="projects-section">  
-                <h2 class="section-title">Proyectos</h2>
-                <div class="projects-grid">
-                    <!-- Proyecto 1: Análisis de reseñas de ventas de libros -->
-                    <div class="project-card">
-                    <h3>Análisis de reseñas de ventas de libros en línea</h3>
-                    <p>Obtención de información sobre la calidad del producto y las preferencias de los clientes.</p>
-                    <ul>
-                        <li>Métricas agregadas: puntuaciones promedio de reseñas por producto</li>
-                        <li>Análisis de la polaridad y subjetividad de reseñas</li>
-                        <li>Uso de infraestructura en la nube</li>
+                    <ul class="rows">
+                        <li>
+                            <a class="row" href="proyectos.html#resenas">
+                                <h3>Reseñas de libros en línea</h3>
+                                <span>Cómo se relaciona la calificación con el total de compra.</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="row" href="proyectos.html#agentes">
+                                <h3>¿Conviene abrir un restaurante aquí?</h3>
+                                <span>Un modelo basado en agentes sobre datos geoespaciales.</span>
+                            </a>
+                        </li>
                     </ul>
-                    <div class="project-tags">
-                        <span class="project-tag">PySpark</span>
-                        <span class="project-tag">PLN</span>
-                        <span class="project-tag">Google Cloud</span>
-                    </div>
-                </div>
-                    
-                    <!-- Proyecto 2: reducción de tiempos de espera (teoría de colas y simulación) -->
-                    <div class="project-card">
-                        <h3>Optimización de tiempos de espera en tienda</h3>
-                        <p>Simulación discreta de eventos para optimizar personal en cajas.</p>
-                        <ul>
-                            <li>Modelado con teoría de colas</li>
-                            <li>Escenarios operativos</li>
-                            <li>Reducción del tiempo medio de espera</li>
-                        </ul>
-                        <div class="project-tags">
-                            <span class="project-tag">Python</span>
-                            <span class="project-tag">SimPy</span>
-                            <span class="project-tag">Pandas</span>
+                    <a class="link-arrow" href="proyectos.html">Ver los cuatro proyectos</a>
+                </section>
+
+                <section class="section home-services">
+                    <h2>Servicios</h2>
+                    <p class="lead">Desde revisar una base de datos hasta dejar un modelo funcionando.</p>
+
+                    <div class="home-stages">
+                        <div class="home-stage">
+                            <h3>Entender</h3>
+                            <ul class="rows">
+                                <li>
+                                    <a class="row" href="servicios.html#analisis_exploratorio">
+                                        <h4>Análisis exploratorio y diagnóstico</h4>
+                                        <span>En qué estado están tus datos y qué se puede sacar de ellos.</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="home-stage">
+                            <h3>Construir</h3>
+                            <ul class="rows">
+                                <li>
+                                    <a class="row" href="servicios.html#ingenieria">
+                                        <h4>Ingeniería de datos</h4>
+                                        <span>Juntamos tus fuentes y automatizamos la limpieza.</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="row" href="servicios.html#ML_y_Prediccion">
+                                        <h4>Machine learning y predicción</h4>
+                                        <span>Modelos de demanda, riesgo o clasificación, validados antes de usarse.</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="row" href="servicios.html#IA">
+                                        <h4>IA aplicada</h4>
+                                        <span>Recomendadores, texto, imágenes y detección de anomalías.</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="home-stage">
+                            <h3>Usar</h3>
+                            <ul class="rows">
+                                <li>
+                                    <a class="row" href="servicios.html#visualizacion">
+                                        <h4>Visualización de datos y analíticas</h4>
+                                        <span>Tableros en Power BI o Dash y reportes que se generan solos.</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="row" href="servicios.html#especializados">
+                                        <h4>Servicios a la medida</h4>
+                                        <span>Consultoría, auditoría de bases de datos y capacitación para tu equipo.</span>
+                                    </a>
+                                </li>
+                            </ul>
                         </div>
                     </div>
+                </section>
 
+                <section class="section home-about">
+                    <div>
+                        <h2 class="eyebrow">Nosotros</h2>
+                        <p class="home-about__claim">Queremos que una empresa de cualquier tamaño pueda usar las mismas herramientas de análisis que las grandes.</p>
+                        <p class="home-about__support">La meta: estar entre las consultoras de datos más confiables del país. Trabajamos con modelos que se puedan explicar, datos usados con ética y resultados que se puedan medir.</p>
+                    </div>
+                    <div>
+                        <h3>Cómo trabajamos</h3>
+                        <ol class="home-steps">
+                            <li>
+                                <h4>Diagnóstico</h4>
+                                <p>Entendemos la decisión que quieres tomar y revisamos tus datos.</p>
+                            </li>
+                            <li>
+                                <h4>Datos</h4>
+                                <p>Limpiamos y conectamos las fuentes.</p>
+                            </li>
+                            <li>
+                                <h4>Modelo</h4>
+                                <p>Lo construimos, lo validamos y te explicamos qué tan confiable es.</p>
+                            </li>
+                            <li>
+                                <h4>Entrega</h4>
+                                <p>Lo dejamos funcionando y acompañamos a tu equipo.</p>
+                            </li>
+                        </ol>
+                    </div>
+                </section>
 
-                    <!-- Proyecto 3: predicción índice biológico de diatomeas (regresión con redes neuronales) -->
-                    <div class="project-card">
-                        <h3>Predicción de la calidad del agua</h3>
-                        <p>Red neuronal para estimar la calidad biológica del agua con el Índice Biológico de Diatomeas.</p>
-                        <ul>
-                            <li>Modelo feedforward</li>
-                            <li>Validación cruzada</li>
-                            <li>Métricas MAE / matriz de confusión</li>
-                        </ul>
-                        <div class="project-tags">
-                            <span class="project-tag">PyTorch</span>
-                            <span class="project-tag">Scikit-learn</span>
-                            <span class="project-tag">Pandas</span>
-                        </div>
+                <section class="section home-closing">
+                    <h2>¿Tienes una decisión atorada?</h2>
+                    <p class="lead">Cuéntanos cuál es y qué datos tienes. Te respondemos en menos de 24 horas hábiles.</p>
+                    <div class="home-actions">
+                        <a class="btn btn--primary" href="https://wa.me/522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-whatsapp-logo"></use></svg>Escribir por WhatsApp</a>
+                        <a class="home-mail" href="mailto:carlos.lambda.ds@gmail.com">o por correo</a>
                     </div>
-
-                    <!-- Proyecto 4: ejemplo adicional (rellenar luego) -->
-                    <div class="project-card">
-                        <h3>Modelo basado en agentes para análisis de área comercial</h3>
-                        <p>Modelo para analizar la viabilidad de nuevas unidades económicas en entornos competitivos consolidados.</p>
-                        <ul>
-                            <li>Interfaz interactiva e intuitiva.</li>
-                            <li>Modelado en base a datos geoespaciales.</li>
-                            <li>Simulación de llegada de clientes en tiempo real.</li>
-                        </ul>
-                        <div class="project-tags">
-                            <span class="project-tag">Machine Learning</span>
-                            <span class="project-tag">Python</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="projects-cta-wrapper">
-                <button class="cta-button projects-cta"
-                    onclick="window.location.href='proyectos.html'">
-                    Explora a detalle los proyectos
-                </button>
-            </div>
-            
-            <div class="vision-section">
-                <h2 class="section-title">Nosotros</h2>
-                <div class="vision-container">
-                    <div class="vision-card">
-                        <div class="vision-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-target"></use></svg></div>
-                        <h3>Misión</h3>
-                        <p>Democratizar el acceso a soluciones avanzadas de ciencia de datos e inteligencia artificial, transformando información compleja en valor estratégico tangible para organizaciones de todos los tamaños.</p>
-                    </div>
-                    <div class="vision-card">
-                        <div class="vision-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-eye"></use></svg></div>
-                        <h3>Visión</h3>
-                        <p>Convertirnos en una de las consultorías de análisis de datos más confiables y reconocidas del país, destacando por la excelencia técnica, la innovación continua y la capacidad de transformar información compleja en resultados estratégicos para nuestros clientes.</p>
-                    </div>
-                    <div class="vision-card">
-                        <div class="vision-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-rocket-launch"></use></svg></div>
-                        <h3>Objetivos</h3>
-                        <ul>
-                            <li>Impulsar la transformación digital basada en datos</li>
-                            <li>Desarrollar soluciones éticas y sostenibles</li>
-                            <li>Fomentar la innovación continua</li>
-                            <li>Generar impacto medible en cada proyecto</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+                </section>
             </main>
         </div>
 
@@ -373,49 +264,6 @@
         <!-- /chrome:footer -->
     </div>
 
-    <script>
-    // Flip cards: tap en móvil + teclado en desktop
-    document.addEventListener('DOMContentLoaded', () => {
-        const cards = document.querySelectorAll('.flip-card');
-
-        function closeAll(except = null) {
-        cards.forEach(c => {
-            if (c !== except) c.classList.remove('is-flipped');
-        });
-        }
-
-        cards.forEach(card => {
-        // Tap/click
-        card.addEventListener('click', (e) => {
-            // Evita que un link interno (si existiera) dispare el flip
-            const isLink = e.target.closest('a, button');
-            if (isLink) return;
-
-            const willOpen = !card.classList.contains('is-flipped');
-            closeAll(card);
-            card.classList.toggle('is-flipped', willOpen);
-        });
-
-        // Teclado: Enter o Space
-        card.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            const willOpen = !card.classList.contains('is-flipped');
-            closeAll(card);
-            card.classList.toggle('is-flipped', willOpen);
-            }
-            if (e.key === 'Escape') {
-            card.classList.remove('is-flipped');
-            }
-        });
-        });
-
-        // Tap fuera: cierra todas
-        document.addEventListener('click', (e) => {
-        const inside = e.target.closest('.flip-card');
-        if (!inside) closeAll(null);
-        });
-    });
-    </script>
+    <script src="js/queue-sim.js" defer></script>
 </body>
 </html>
