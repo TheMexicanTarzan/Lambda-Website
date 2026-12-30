@@ -1,296 +1,228 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Lambda — Proyectos y Casos de Éxito</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proyectos | Lambda</title>
+    <meta name="description" content="Filas en cajas, calidad del agua, reseñas de libros y ubicación de restaurantes: el problema, el método y las herramientas.">
+    <link rel="canonical" href="https://lambda-ds.com/proyectos.html">
+    <meta name="theme-color" content="#001a33">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Lambda">
+    <meta property="og:title" content="Proyectos | Lambda">
+    <meta property="og:description" content="Filas en cajas, calidad del agua, reseñas de libros y ubicación de restaurantes: el problema, el método y las herramientas.">
+    <meta property="og:url" content="https://lambda-ds.com/proyectos.html">
+    <meta property="og:image" content="https://lambda-ds.com/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+    <link rel="preload" href="fonts/montserrat-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/proyectos.css">
 </head>
 <body>
     <div class="hero">
         <div class="container">
-            <!-- HEADER -->
+            <!-- chrome:header -->
+            <a class="skip-link" href="#contenido">Saltar al contenido</a>
             <header class="header-top">
-                <a href="index.html" class="logo">
-                    <img src="Logo5.png" alt="Lambda — Data Science & AI Solutions">
+                <a class="logo" href="index.html">
+                    <img src="img/logo.png" width="366" height="93" alt="Lambda">
                 </a>
-                <div class="lemma">Data Science & AI Solutions</div>
+                <p class="lemma">Data Science &amp; AI Solutions</p>
                 <nav class="main-nav" aria-label="Menú principal">
-                    <a class="nav-link active" href="index.html">Inicio</a>
-                    <a class="nav-link active" href="servicios.html">Servicios</a>
-                    <a class="nav-link active" href="proyectos.html">Proyectos</a>
-                    <a class="nav-link active" href="contacto.html">Contacto</a>
+                    <a href="index.html">Inicio</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="proyectos.html" aria-current="page">Proyectos</a>
+                    <a class="btn btn--primary" href="contacto.html">Contacto</a>
                 </nav>
             </header>
+            <!-- /chrome:header -->
 
-            <main class="projects-main-page">
-                <!-- HERO DE PROYECTOS -->
-                <section class="projects-hero-card">
-                    <div class="projects-hero-copy">
-                        <p class="eyebrow">Casos reales, impacto medible</p>
-                        <h1>Proyectos y casos de éxito</h1>
-                        <p class="lead">
-                            Selección de proyectos donde hemos transformado datos complejos en
-                            decisiones estratégicas. Desde optimización operativa hasta modelos
-                            de IA aplicada.
-                        </p>
-                        <ul class="projects-hero-list">
-                            <li>Metodología de trabajo sustentada en las matemáticas y estadística.</li>
-                            <li>Modelos explicables y mantenibles.</li>
-                            <li>Acompañamiento desde el diagnóstico hasta el despliegue.</li>
-                        </ul>
+            <main id="contenido" class="cases">
+                <header class="cases__intro">
+                    <h1>Proyectos</h1>
+                    <p class="lead">Cuatro trabajos: el problema, lo que hicimos y con qué.</p>
+                </header>
+
+                <article class="case" id="filas" aria-labelledby="filas-titulo">
+                    <img class="case__figure" src="img/viz/caso-filas.svg" width="320" height="200" alt="">
+                    <div class="case__body">
+                        <p class="eyebrow">01 · Retail</p>
+                        <h2 id="filas-titulo">Filas en las cajas de una cadena de tiendas</h2>
+                        <dl class="case__facts">
+                            <div>
+                                <dt>El problema</dt>
+                                <dd>Con filas largas, parte de los clientes se va sin comprar.</dd>
+                            </div>
+                            <div>
+                                <dt>Lo que hicimos</dt>
+                                <dd>Modelamos con simulación estocástica cómo llegan los clientes y cuánto tarda cada cobro, y probamos distintas combinaciones de cajeros dentro del presupuesto.</dd>
+                            </div>
+                            <div>
+                                <dt>Resultado</dt>
+                                <dd>Menor tiempo promedio de espera y una reducción estimada de 8.5 % en la tasa de abandono.</dd>
+                            </div>
+                            <div>
+                                <dt>Herramientas</dt>
+                                <dd><ul class="case__tools">
+                                    <li class="tag">Python</li>
+                                    <li class="tag">SimPy</li>
+                                    <li class="tag">pandas</li>
+                                </ul></dd>
+                            </div>
+                        </dl>
                     </div>
+                </article>
 
-                    <aside class="projects-hero-stats" aria-label="Resumen de resultados">
-                        <h2>Resultados destacados</h2>
-                        <div class="stat-row">
-                            <div class="stat">
-                                <span class="stat-number">+10%</span>
-                                <span class="stat-label">incremento en ventas</span>
+                <article class="case" id="agua" aria-labelledby="agua-titulo">
+                    <img class="case__figure" src="img/viz/caso-agua.svg" width="320" height="200" alt="">
+                    <div class="case__body">
+                        <p class="eyebrow">02 · Medio ambiente</p>
+                        <h2 id="agua-titulo">Calidad del agua a partir de diatomeas</h2>
+                        <dl class="case__facts">
+                            <div>
+                                <dt>El problema</dt>
+                                <dd>Las diatomeas son microalgas sensibles a la salud del agua. Su composición dice mucho de una muestra, pero hay que saber leerla.</dd>
                             </div>
-                            <div class="stat">
-                                <span class="stat-number">+92%</span>
-                                <span class="stat-label">en la exactitud de modelos</span>
+                            <div>
+                                <dt>Lo que hicimos</dt>
+                                <dd>Entrenamos una red neuronal que estima el índice biológico a partir de variables fisicoquímicas y ambientales, con validación cruzada.</dd>
                             </div>
-                        </div>
-                        <div class="stat-row">
-                            <div class="stat">
-                                <span class="stat-number">+1.5M</span>
-                                <span class="stat-label">registros procesados en los proyectos</span>
+                            <div>
+                                <dt>Resultado</dt>
+                                <dd>Error y matriz de confusión explicados con gráficas.</dd>
                             </div>
-                        </div>
-                        <p class="stat-footnote">
-                            Cada caso se adapta a la realidad de negocio del cliente, no a una
-                            plantilla genérica.
-                        </p>
-                    </aside>
-                </section>
-
-                <!-- FILTROS / ETIQUETAS -->
-                <section class="projects-page-content">
-                    <div class="projects-page-header">
-                        <h2 class="section-title">Portafolio de proyectos</h2>
-                        <p class="section-subtitle">
-                            Ejemplos de soluciones alineadas con nuestros
-                            <a href="servicios.html" class="inline-link">servicios especializados</a>.
-                        </p>
+                            <div>
+                                <dt>Herramientas</dt>
+                                <dd><ul class="case__tools">
+                                    <li class="tag">Python</li>
+                                    <li class="tag">PyTorch</li>
+                                    <li class="tag">scikit-learn</li>
+                                    <li class="tag">pandas</li>
+                                </ul></dd>
+                            </div>
+                        </dl>
                     </div>
+                </article>
 
-                    <div class="projects-filters" aria-label="Filtros de proyecto">
-                        <button class="filter-pill active" data-filter="all">Todos</button>
-                        <button class="filter-pill" data-filter="operaciones">Operaciones</button>
-                        <button class="filter-pill" data-filter="retail">Retail</button>
-                        <button class="filter-pill" data-filter="salud">Salud / Biología</button>
-                        <button class="filter-pill" data-filter="analytics">Analytics & BI</button>
+                <article class="case" id="resenas" aria-labelledby="resenas-titulo">
+                    <img class="case__figure reveal" src="img/viz/caso-resenas.svg" width="320" height="200" alt="">
+                    <div class="case__body">
+                        <p class="eyebrow">03 · Comercio en línea</p>
+                        <h2 id="resenas-titulo">Reseñas de libros</h2>
+                        <dl class="case__facts">
+                            <div>
+                                <dt>El problema</dt>
+                                <dd>Las reseñas guardan pistas sobre calidad y preferencias que nadie alcanza a leer una por una.</dd>
+                            </div>
+                            <div>
+                                <dt>Lo que hicimos</dt>
+                                <dd>Las procesamos en Google Cloud con PySpark y medimos polaridad y subjetividad en cada una.</dd>
+                            </div>
+                            <div>
+                                <dt>Resultado</dt>
+                                <dd>La relación entre calificación y total de compra, los libros con mejor prospecto y patrones de compra por género.</dd>
+                            </div>
+                            <div>
+                                <dt>Herramientas</dt>
+                                <dd><ul class="case__tools">
+                                    <li class="tag">Python</li>
+                                    <li class="tag">PySpark</li>
+                                    <li class="tag">PLN</li>
+                                    <li class="tag">Google Cloud</li>
+                                </ul></dd>
+                            </div>
+                        </dl>
                     </div>
+                </article>
 
-                    <!-- GRID DE PROYECTOS -->
-                    <div class="projects-grid projects-grid--page" id="projects-list">
-                        <!-- Proyecto 1 -->
-                        <article class="project-card project-card--page" data-category="operaciones analytics">
-                            <p class="project-tag">Optimización operativa</p>
-                            <h3>Reducción de tiempos de espera en tienda</h3>
-                            <p class="project-summary">
-                                Se implementó un modelo de simulación estocástica que describe la distribución de llegadas de clientes y 
-                                los tiempos de atención en cajas de cobro. El análisis permitió probar múltiples configuraciones de personal, 
-                                optimizando la asignación de cajeros bajo restricciones presupuestales y disminuyendo los tiempos promedio 
-                                de espera en una importante cadena de retail.
-                            </p>
-                            <ul class="project-bullets">
-                                <li>Modelado de colas y simulación de escenarios.</li>
-                                <li>Análisis de patrones de llegada de clientes.</li>
-                                <li>Reducción estimada de la tasa de abandono del 8.5%.</li>
-                            </ul>
-                            <p class="project-summary">
-                                Las filas largas en cajas de cobro afectan la percepción del cliente, lo que puede generar pérdidas económicas. 
-                                Implementar soluciones basadas en datos permite reducir la tasa de abandono, aumentar la fidelización 
-                                y fortalecer la competitividad de la empresa.
- 
-                            </p>
-                            <div class="project-meta">
-                                <span class="project-pill">Python · SimPy · pandas</span>
-                                <span class="project-pill">Simulación</span>
+                <article class="case" id="agentes" aria-labelledby="agentes-titulo">
+                    <img class="case__figure reveal" src="img/viz/caso-agentes.svg" width="320" height="200" alt="">
+                    <div class="case__body">
+                        <p class="eyebrow">04 · Ubicación</p>
+                        <h2 id="agentes-titulo">¿Conviene abrir un restaurante aquí?</h2>
+                        <dl class="case__facts">
+                            <div>
+                                <dt>El problema</dt>
+                                <dd>Abrir en una zona con competencia establecida es una apuesta cara.</dd>
                             </div>
-                        </article>
-
-                        <!-- Proyecto 2 -->
-                        <article class="project-card project-card--page" data-category="salud analytics">
-                            <p class="project-tag">Ciencia de datos aplicada</p>
-                            <h3>Predicción del índice biológico de calidad del agua</h3>
-                            <p class="project-summary">
-                                Se creó un modelo de regresión basado en redes neuronales para estimar el índice
-                                biológico del agua a partir de variables físico-químicas y ambientales obtenidas de una
-                                muestra de Diatomeas: microalgas sensibles a la salud del agua donde viven cuya composición
-                                y abundancia tienen poder predictivo para determinar la calidad de cada muestra de agua.
-                            </p>
-                            <ul class="project-bullets">
-                                <li>Diseño de pipeline de datos y selección de features.</li>
-                                <li>Red neuronal feedforward con validación cruzada.</li>
-                                <li>Métricas explicadas con gráficos y matriz de errores.</li>
-                            </ul>
-                            <p class="project-summary">
-                                Analizar la salud de diferentes ecosistemas y de diferentes recursos renovables y no renovables
-                                es valioso para aquellas empresas en las que el uso o cuidado de estos recursos es indispensable.
-                                Realizar un análisis de este tipo es clave para evaluar calidad de productos o tomar decisiones
-                                ambientales con sustento.
-                            </p>
-                            <div class="project-meta">
-                                <span class="project-pill">Python · PyTorch · Scikit-learn</span>
-                                <span class="project-pill">Ambiental</span>
+                            <div>
+                                <dt>Lo que hicimos</dt>
+                                <dd>Un modelo basado en agentes sobre datos geoespaciales. Cada cliente simulado elige según qué tan atractivo es cada local y qué tan lejos le queda.</dd>
                             </div>
-                        </article>
-
-                        <!-- Proyecto 3 -->
-                        <article class="project-card project-card--page" data-category="retail analytics">
-                            <p class="project-tag">Procesamiento de Lenguaje Natural</p>
-                            <h3>Análisis de reseñas de ventas de libros en línea</h3>
-                            <p class="project-summary">
-                                Utilizando la infraestructura de Google Cloud, se procesaron reseñas de ventas.
-                                Se aplicaron técnicas de Procesamiento de Lenguaje Natural y métricas para evaluar
-                                la relación entre calificación y total de compra.
-                            </p>
-                            <ul class="project-bullets">
-                                <li>Medidas de polaridad y subjetividad en cada reseña.</li>
-                                <li>Obtención de los mejores prospectos de libros.</li>
-                                <li>Reconocimiento de patrones de compra según el género.</li>
-                            </ul>
-                            <p class="project-summary">
-                                Analizar las reseñas de tu negocio se traduce en mejorar el servicio ofrecido. 
-                                Representa la oportunidad de descubrir patrones en la perspectiva de tus clientes, 
-                                identificar áreas de oportunidad y tomar decisiones mejor fundamentadas en favor de la empresa.
-                            </p>
-                            <div class="project-meta">
-                                <span class="project-pill">Python · PySpark</span>
-                                <span class="project-pill">Programación Distribuída · PLN</span>
+                            <div>
+                                <dt>Resultado</dt>
+                                <dd>Una interfaz donde se ve evolucionar el capital, el atractivo y los clientes atendidos, con ciclos de crecimiento o colapso y zonas de influencia.</dd>
                             </div>
-                        </article>
-
-                        <!-- Proyecto 4 -->
-                        <article class="project-card project-card--page" data-category="operaciones ia">
-                            <p class="project-tag">Investigación de Operaciones</p>
-                            <h3>Modelo basado en agentes para análisis de área comercial</h3>
-                            <p class="project-summary">
-                                Se implementó un sistema de simulación estocástica orientado a agentes para analizar la viabilidad 
-                                de nuevas unidades económicas en entornos competitivos consolidados. El modelo articula 
-                                variables de atracción y distancia para determinar el comportamiento del consumidor. 
-                            </p>
-                            <ul class="project-bullets">
-                                <li>Interfaz interactiva e intuitiva.</li>
-                                <li>Modelado en base a datos geoespaciales.</li>
-                                <li>Simulación de llegada de clientes en tiempo real.</li>
-                            </ul>
-                            <p class="project-summary">
-                                Este modelo muestra la evolución del capital, el atractivo y los clientes atendidos, permitiendo identificar 
-                                patrones como ciclos de crecimiento o colapso y zonas de influencia espacial entre restaurantes.
-                            </p>
-                            <div class="project-meta">
-                                <span class="project-pill">Python · GeoPandas · Mesa · Solara</span>
-                                <span class="project-pill">Modelos Basados en Agentes</span>
+                            <div>
+                                <dt>Herramientas</dt>
+                                <dd><ul class="case__tools">
+                                    <li class="tag">Python</li>
+                                    <li class="tag">GeoPandas</li>
+                                    <li class="tag">Mesa</li>
+                                    <li class="tag">Solara</li>
+                                </ul></dd>
                             </div>
-                        </article>
+                        </dl>
                     </div>
+                </article>
 
-                    <div class="projects-cta-strip">
-                        <p>
-                            ¿Te imaginas un proyecto similar adaptado a tu empresa?
-                        </p>
-                        <a href="contacto.html" class="cta-ghost">
-                            Conversemos sobre tu caso
-                        </a>
-                    </div>
+                <section class="cases__close" aria-labelledby="cierre-titulo">
+                    <h2 id="cierre-titulo" class="reveal">¿Te suena alguno de estos problemas?</h2>
+                    <a class="btn btn--primary" href="contacto.html">Cuéntanos el tuyo</a>
                 </section>
             </main>
         </div>
 
-        <!-- FOOTER (mismo estilo que servicios.html) -->
-            <footer class="footer" id="contacto">
-                <div class="footer-container">
-                    <div class="footer-content">
-                        <div class="footer-section">
-                            <h3>λambda</h3>
-                            <p>
-                                Transformamos datos complejos en decisiones estratégicas.
-                                Soluciones avanzadas de ciencia de datos e inteligencia
-                                artificial para impulsar tu negocio.
-                            </p>
-                            <div class="social-links">
-                                <a class="social-icon" href="#" aria-label="LinkedIn">💼</a>
-                                <a class="social-icon" href="#" aria-label="Twitter">🐦</a>
-                                <a class="social-icon" href="#" aria-label="GitHub">💻</a>
-                                <a class="social-icon" href="mailto:carlos.lambda.ds@gmail.com" aria-label="Email">📧</a>
-                            </div>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Servicios</h3>
-                            <ul class="footer-links">
-                                <li><a href="servicios.html#analisis_exploratorio">Análisis Exploratorio y Diagnóstico</a></li>
-                                <li><a href="servicios.html#ML_y_Prediccion">Machine Learning y Predicción</a></li>
-                                <li><a href="servicios.html#visualizacion">Visualización de Datos y Analíticas</a></li>
-                                <li><a href="servicios.html#ingenieria">Ingeniería de Datos</a></li>
-                                <li><a href="servicios.html#IA">IA Aplicada</a></li>
-                                <li><a href="servicios.html#especializados">Servicios a la Medida</a></li>
-                            </ul>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Empresa</h3>
-                            <ul class="footer-links">
-                                <li><a href="servicios.html">Servicios</a></li>
-                                <li><a href="proyectos.html">Proyectos</a></li>
-                                <li><a href="contacto.html">Contacto</a></li>
-                            </ul>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Contacto</h3>
-                            <div class="contact-item">
-                                <span class="contact-icon">📍</span><span>Puebla de Zaragoza</span>
-                            </div>
-                            <div class="contact-item">
-                                <span class="contact-icon">📧</span>
-                                <a href="mailto:carlos.lambda.ds@gmail.com" class="inline-link">
-                                                carlos.lambda.ds@gmail.com
-                                </a>
-                            </div>
-                            <div>
-                                <div class="contact-label">Teléfono / WhatsApp</div>
-                                <a class="contact-value contact-link" href="tel:+522465454337">
-                                    +52 246 545 4337
-                                </a>
-                            </div>
-                        </div>
+        <!-- chrome:footer -->
+        <footer class="footer" id="contacto">
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-section footer-brand">
+                        <img class="footer-logo" src="img/logo.png" width="366" height="93" alt="Lambda">
+                        <p>Consultora de ciencia de datos en Puebla. Simulamos operaciones, entrenamos modelos y armamos tableros.</p>
                     </div>
 
-                    <div class="footer-bottom">
-                        <p>&copy; 2025 Lambda - Data Science & AI Solutions. Todos los derechos reservados.</p>
+                    <div class="footer-section">
+                        <h2>Servicios</h2>
+                        <ul class="footer-links">
+                                <li><a href="servicios.html#analisis_exploratorio">Análisis exploratorio y diagnóstico</a></li>
+                                <li><a href="servicios.html#ML_y_Prediccion">Machine learning y predicción</a></li>
+                                <li><a href="servicios.html#visualizacion">Visualización de datos y analíticas</a></li>
+                                <li><a href="servicios.html#ingenieria">Ingeniería de datos</a></li>
+                                <li><a href="servicios.html#IA">IA aplicada</a></li>
+                                <li><a href="servicios.html#especializados">Servicios a la medida</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h2>Contacto</h2>
+                        <ul class="footer-links">
+                            <li><a href="https://wa.me/522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-whatsapp-logo"></use></svg>WhatsApp</a></li>
+                            <li><a href="tel:+522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-phone"></use></svg>+52 246 545 4337</a></li>
+                            <li><a href="mailto:carlos.lambda.ds@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-envelope-simple"></use></svg>carlos.lambda.ds@gmail.com</a></li>
+                            <li><span><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-map-pin"></use></svg>Puebla de Zaragoza, México</span></li>
+                        </ul>
                     </div>
                 </div>
-            </footer>
+
+                <div class="footer-bottom">
+                    <p>&copy; Lambda · Data Science &amp; AI Solutions</p>
+                </div>
+            </div>
+        </footer>
+        <!-- /chrome:footer -->
     </div>
-
-    <script>
-        // Filtro sencillo por categoría
-        const filterButtons = document.querySelectorAll('.filter-pill');
-        const projectCards = document.querySelectorAll('.project-card--page');
-
-        filterButtons.forEach(btn => {
-            btn.addEventListener('click', () => {
-                const filter = btn.dataset.filter;
-
-                filterButtons.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-
-                projectCards.forEach(card => {
-                    if (filter === 'all') {
-                        card.style.display = '';
-                    } else {
-                        const category = card.dataset.category || '';
-                        card.style.display = category.includes(filter) ? '' : 'none';
-                    }
-                });
-            });
-        });
-    </script>
 </body>
 </html>

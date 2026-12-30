@@ -1,0 +1,338 @@
+/* Clases que usan dos o más páginas. */
+
+/* SECCIONES. Sobre claro cambian --focus-color, --line y los acentos. */
+.section {
+    padding: clamp(var(--space-8), 8vw, var(--space-9)) var(--space-4);
+}
+
+.section--tight {
+    padding-block: var(--space-7);
+}
+
+.section--light {
+    --line: var(--ink-a25);
+    --hover-bg: var(--ink-a06);
+    --active-bg: var(--ink-a12);
+    background: var(--white);
+    color: var(--ink);
+    color-scheme: light;
+}
+
+/* Superficies claras, incluidas las de página: el foco va en azul. */
+.section--light,
+.contact-form-card,
+.project-card--page,
+.service-grid {
+    --focus-color: var(--blue);
+}
+
+:where(.section a:not([class])) {
+    color: var(--cyan);
+}
+
+:where(.section--light a:not([class])) {
+    color: var(--blue);
+}
+
+/* TEXTO */
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: var(--space-2);
+}
+
+.section--light .eyebrow {
+    color: var(--blue);
+}
+
+.lead {
+    font-size: var(--fs-lead);
+}
+
+/* BOTONES */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    padding: var(--space-3) var(--space-5);
+    border: 1px solid transparent;
+    border-radius: var(--radius-pill);
+    font-family: inherit;
+    font-size: var(--fs-base);
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: scale var(--dur-fast) var(--ease), translate var(--dur-fast) var(--ease);
+}
+
+.btn--primary {
+    background: var(--gold);
+    color: var(--navy-800);
+}
+
+.btn--primary:hover {
+    background: var(--gold-hover);
+}
+
+.btn--ghost {
+    background: transparent;
+    border-color: var(--line, var(--white-a22));
+    color: inherit;
+}
+
+.btn--ghost:hover {
+    background: var(--hover-bg, var(--white-a08));
+}
+
+/* Se hunde. scale y translate se suman al transform que pongan los CSS de página. */
+.btn:active {
+    scale: .98;
+    translate: 0 1px;
+}
+
+/* ENLACE CON FLECHA */
+.link-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 44px;
+    color: var(--cyan);
+    font-weight: 600;
+    text-decoration: none;
+    text-underline-offset: 4px;
+}
+
+.link-arrow::after {
+    content: "\2192";
+    content: "\2192" / "";
+    transition: transform var(--dur) var(--ease);
+}
+
+.link-arrow:hover {
+    text-decoration: underline;
+}
+
+.link-arrow:hover::after,
+.link-arrow:focus-visible::after {
+    transform: translateX(3px);
+}
+
+.link-arrow:active {
+    color: var(--white);
+}
+
+.section--light .link-arrow {
+    color: var(--blue);
+}
+
+.section--light .link-arrow:active {
+    color: var(--ink);
+}
+
+/* ETIQUETA: informa, no reacciona. */
+.tag {
+    display: inline-block;
+    padding: var(--space-1) var(--space-3);
+    border: 1px solid var(--line, var(--white-a22));
+    border-radius: var(--radius-pill);
+    font-size: var(--fs-sm);
+    color: var(--cyan);
+}
+
+.section--light .tag {
+    color: var(--ink);
+}
+
+/* FILAS separadas por líneas. Solo reacciona la que es enlace (a.row). */
+.rows {
+    list-style: none;
+    border-top: 1px solid var(--line, var(--white-a15));
+}
+
+.row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2) var(--space-5);
+    align-items: baseline;
+    padding: var(--space-4) var(--space-2);
+    border-bottom: 1px solid var(--line, var(--white-a15));
+}
+
+a.row {
+    color: inherit;
+    text-decoration: none;
+}
+
+a.row:hover {
+    background: var(--hover-bg, var(--white-a05));
+}
+
+a.row:active {
+    background: var(--active-bg, var(--white-a10));
+}
+
+@media (min-width: 720px) {
+    .row {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    }
+}
+
+/* APARICIÓN al entrar en pantalla. Sin soporte, el contenido se ve sin más. */
+@media screen and (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .reveal {
+            animation: reveal linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 60%;
+        }
+
+        @keyframes reveal {
+            from {
+                opacity: 0;
+                transform: translateY(var(--space-4));
+            }
+        }
+    }
+}
+
+.service-icon {
+    width: 72px;
+    height: 72px;
+    min-width: 72px;
+    min-height: 72px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--blue), var(--cyan));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: linear-gradient(135deg, var(--navy-900-a90), var(--navy-850-a85));
+    padding: 18px 20px;
+    border-radius: var(--radius-lg);
+    color: var(--white);
+    border: 1px solid var(--white-a08);
+    box-shadow: 0 8px 25px var(--black-a25);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Glow lateral */
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 6px;
+    background: linear-gradient(var(--cyan), var(--blue));
+    border-radius: var(--radius-sm);
+    opacity: 0.8;
+}
+
+/* Título */
+.project-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin: 0 0 10px;
+    color: var(--cyan);
+}
+
+/* Texto corto */
+.project-card p {
+    opacity: 0.9;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+/* Lista simple */
+.project-card ul li {
+    margin-bottom: 6px;
+    margin-left: 18px;
+    padding-left: 4px;
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+.project-tag {
+    background: var(--white-a12);
+    padding: 4px 10px;
+    border-radius: var(--radius-pill);
+    font-size: 0.75rem;
+    letter-spacing: .3px;
+    color: var(--cyan);
+}
+
+.cta-ghost {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    color: var(--gold);
+    border: 1px dashed var(--white-a06);
+    text-decoration: none;
+}
+
+.inline-link {
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+.inline-link:hover {
+    text-decoration: underline;
+}
+
+.contact-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    opacity: 0.8;
+}
+
+.contact-value {
+    font-size: 0.92rem;
+}
+
+.contact-link {
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+    .service-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 2rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin: 0 12px;
+    }
+
+    .project-card {
+        padding: 16px 14px;
+    }
+}

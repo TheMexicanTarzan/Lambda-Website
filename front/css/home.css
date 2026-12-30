@@ -1,0 +1,382 @@
+/* Inicio. Todo va sobre navy: los esquemas de img/viz/ solo se leen ahí. */
+
+/* HERO: texto (7 columnas) y simulador (5) */
+.home-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+    align-items: center;
+    padding: var(--space-5) var(--space-4) var(--space-7);
+}
+
+.home-hero h1 {
+    margin-bottom: var(--space-4);
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-3) var(--space-5);
+    margin-top: var(--space-5);
+}
+
+.home-hero .queue-sim {
+    width: 100%;
+    max-width: 40rem;
+}
+
+/* Cada sección se separa de la anterior con una línea */
+.home-disciplines,
+.home-projects,
+.home-services,
+.home-about,
+.home-closing {
+    border-top: 1px solid var(--white-a15);
+}
+
+/* DISCIPLINAS: franja compacta. En móvil, esquema a un lado del texto */
+.home-disciplines {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.home-discipline {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: var(--space-4);
+    align-content: start;
+    padding-block: var(--space-4);
+}
+
+.home-discipline + .home-discipline {
+    border-top: 1px solid var(--white-a15);
+}
+
+.home-discipline img {
+    grid-row: span 2;
+}
+
+.home-discipline h2 {
+    margin-bottom: var(--space-1);
+    font-size: var(--fs-base);
+}
+
+.home-discipline p {
+    font-size: var(--fs-sm);
+}
+
+/* PROYECTOS: dos casos grandes y dos filas */
+.home-projects > h2 {
+    margin-bottom: var(--space-7);
+}
+
+/* El enlace del título cubre todo el caso: texto y esquema */
+.home-case {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+    align-items: center;
+    margin-bottom: var(--space-7);
+}
+
+.home-case img {
+    display: block;
+    justify-self: center;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+}
+
+.home-case h3 {
+    margin-bottom: var(--space-3);
+    font-size: var(--fs-h2);
+}
+
+.home-case h3 a {
+    color: var(--white);
+    text-decoration-color: var(--cyan-a50);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 6px;
+}
+
+.home-case h3 a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius-md);
+}
+
+.home-case:hover h3 a {
+    text-decoration-color: var(--cyan);
+}
+
+.home-case h3 a:focus-visible {
+    outline: none;
+}
+
+.home-case h3 a:focus-visible::after {
+    outline: 2px solid var(--cyan);
+    outline-offset: var(--space-2);
+}
+
+.home-case__data {
+    margin-top: var(--space-4);
+    color: var(--cyan);
+    font-size: var(--fs-lead);
+    font-weight: 600;
+}
+
+.home-projects .row h3 {
+    font-size: var(--fs-lead);
+}
+
+.home-projects .row h3,
+.home-services .row h4 {
+    color: var(--cyan);
+}
+
+.home-projects > .link-arrow {
+    margin-top: var(--space-5);
+}
+
+/* SERVICIOS: una etapa por bloque, con sus filas enlazadas */
+.home-services > h2 {
+    margin-bottom: var(--space-3);
+}
+
+.home-stages {
+    margin-top: var(--space-6);
+    border-bottom: 1px solid var(--white-a15);
+}
+
+.home-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    border-top: 1px solid var(--white-a15);
+}
+
+.home-stage h3 {
+    padding: var(--space-4) var(--space-2) 0;
+}
+
+.home-stage .rows {
+    border-top: 0;
+}
+
+.home-stage li:last-child .row {
+    border-bottom: 0;
+}
+
+.home-services .row h4 {
+    font-size: var(--fs-base);
+}
+
+/* NOSOTROS: frase grande y los pasos */
+.home-about {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+}
+
+.home-about__claim {
+    max-width: 24ch;
+    font-family: var(--font-display);
+    font-size: var(--fs-h2);
+    font-weight: 600;
+    line-height: var(--lh-tight);
+    text-wrap: balance;
+}
+
+.home-about__support {
+    margin-top: var(--space-5);
+}
+
+.home-about h3 {
+    margin-bottom: var(--space-5);
+}
+
+.home-steps {
+    list-style: none;
+    counter-reset: paso;
+}
+
+.home-steps li {
+    position: relative;
+    min-height: var(--space-7);
+    padding: 0 0 var(--space-5) var(--space-7);
+    counter-increment: paso;
+}
+
+.home-steps li:last-child {
+    padding-bottom: 0;
+}
+
+/* Número de cada paso */
+.home-steps li::before {
+    content: counter(paso);
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: var(--space-6);
+    height: var(--space-6);
+    border: 1px solid var(--cyan-a50);
+    border-radius: var(--radius-pill);
+    color: var(--cyan);
+    font-size: var(--fs-sm);
+}
+
+/* Línea que une un paso con el siguiente */
+.home-steps li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: var(--space-6);
+    bottom: 0;
+    left: var(--space-4);
+    width: 1px;
+    background: var(--cyan-a50);
+}
+
+.home-steps h4 {
+    margin-bottom: var(--space-1);
+    padding-top: var(--space-1);
+    font-size: var(--fs-lead);
+}
+
+/* CIERRE: el único bloque centrado */
+.home-closing {
+    text-align: center;
+}
+
+.home-closing h2 {
+    margin-bottom: var(--space-3);
+}
+
+.home-closing p {
+    margin-inline: auto;
+    text-wrap: balance;
+}
+
+.home-closing .home-actions {
+    justify-content: center;
+}
+
+.home-mail {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--cyan);
+    text-underline-offset: 4px;
+}
+
+/* En móvil se aprieta el ritmo y los esquemas grandes se reducen */
+@media (max-width: 599.98px) {
+    .home-hero,
+    .home-about {
+        gap: var(--space-6);
+    }
+
+    .home-projects,
+    .home-services,
+    .home-about,
+    .home-closing {
+        padding-block: var(--space-7);
+    }
+
+    .home-projects > h2 {
+        margin-bottom: var(--space-6);
+    }
+
+    .home-case {
+        gap: var(--space-4);
+        margin-bottom: var(--space-6);
+    }
+
+    .home-case img {
+        max-width: 300px;
+    }
+}
+
+@media (min-width: 600px) {
+    .home-disciplines {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: var(--space-6);
+    }
+
+    .home-discipline:nth-child(2) {
+        border-top: 0;
+    }
+}
+
+@media (min-width: 960px) {
+    .home-hero {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    }
+
+    .home-disciplines {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        column-gap: 0;
+    }
+
+    .home-discipline {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: var(--space-2);
+        padding: 0 var(--space-5);
+    }
+
+    .home-discipline + .home-discipline {
+        border-top: 0;
+        border-left: 1px solid var(--white-a15);
+    }
+
+    .home-discipline:first-child {
+        padding-left: 0;
+    }
+
+    .home-discipline:last-child {
+        padding-right: 0;
+    }
+
+    .home-discipline img {
+        grid-row: auto;
+    }
+
+    .home-projects {
+        padding-block: var(--space-9);
+    }
+
+    .home-case {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-8);
+        margin-bottom: var(--space-9);
+    }
+
+    .home-case--flip img {
+        order: -1;
+    }
+
+    .home-stage {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 4fr);
+        gap: var(--space-5);
+    }
+
+    .home-about {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-8);
+    }
+}
+
+/* Con margen a los lados, el contenido se alinea con la cabecera */
+@media (min-width: 1240px) {
+    .home-hero,
+    .home-disciplines,
+    .home-projects,
+    .home-services,
+    .home-about,
+    .home-closing {
+        padding-inline: 0;
+    }
+}

@@ -1,0 +1,133 @@
+/* Contacto: acciones a la izquierda, qué pasa después a un lado. */
+
+.contact-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+    padding: var(--space-6) var(--space-4) var(--space-7);
+}
+
+.contact-start .lead {
+    margin-top: var(--space-4);
+}
+
+/* ACCIONES */
+.contact-actions {
+    display: grid;
+    gap: var(--space-3);
+    max-width: 26rem;
+    margin-top: var(--space-6);
+    list-style: none;
+}
+
+/* .btn fija display; sin esto el atributo hidden no oculta la fila. */
+.contact-actions [hidden] {
+    display: none;
+}
+
+.contact-actions .btn {
+    width: 100%;
+    min-height: 56px;
+    font-size: var(--fs-lead);
+}
+
+/* Confirmación de copiado: la palomita y el texto suben a su sitio. */
+@media (prefers-reduced-motion: no-preference) {
+    .contact-actions .is-copied > * {
+        animation: copied var(--dur) var(--ease);
+    }
+
+    @keyframes copied {
+        from {
+            opacity: 0;
+            transform: translateY(var(--space-2));
+        }
+    }
+}
+
+.contact-address {
+    margin-top: var(--space-4);
+    max-width: 26rem;
+    text-align: center;
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+
+/* Solo para lector de pantalla: el aviso visible es el texto del botón. */
+.contact-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* QUÉ PASA DESPUÉS */
+.contact-next h2 {
+    font-size: var(--fs-h3);
+    margin-bottom: var(--space-4);
+}
+
+.contact-steps {
+    list-style: none;
+    counter-reset: paso;
+}
+
+.contact-steps li {
+    display: grid;
+    grid-template-columns: var(--space-6) minmax(0, 1fr);
+    padding: var(--space-4) 0;
+    border-top: 1px solid var(--white-a15);
+    counter-increment: paso;
+}
+
+.contact-steps li::before {
+    content: counter(paso);
+    color: var(--cyan);
+    font-weight: 600;
+}
+
+.contact-facts {
+    display: grid;
+    gap: var(--space-3);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--white-a15);
+    list-style: none;
+}
+
+.contact-facts li {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.contact-facts .icon {
+    margin-top: .25em;
+    color: var(--cyan);
+}
+
+/* Para que el número de teléfono no se parta. */
+@media (max-width: 379.98px) {
+    .contact-actions .btn {
+        font-size: var(--fs-base);
+    }
+}
+
+@media (min-width: 900px) {
+    .contact-main {
+        grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+        padding-top: var(--space-8);
+    }
+
+    /* La columna derecha arranca a la altura del texto, no del titular. */
+    .contact-next {
+        padding-top: var(--space-3);
+    }
+}
+
+/* Mismo borde que la cabecera y el pie (ver layout.css) */
+@media (min-width: 1240px) {
+    .contact-main {
+        padding-inline: 0;
+    }
+}

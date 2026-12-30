@@ -1,730 +1,415 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Lambda — Servicios Detallados</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Servicios de ciencia de datos e IA | Lambda</title>
+    <meta name="description" content="Diagnóstico, ingeniería de datos, machine learning, tableros e IA aplicada. Qué incluye cada servicio y para qué industrias.">
+    <link rel="canonical" href="https://lambda-ds.com/servicios.html">
+    <meta name="theme-color" content="#001a33">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Lambda">
+    <meta property="og:title" content="Servicios de ciencia de datos e IA | Lambda">
+    <meta property="og:description" content="Diagnóstico, ingeniería de datos, machine learning, tableros e IA aplicada. Qué incluye cada servicio y para qué industrias.">
+    <meta property="og:url" content="https://lambda-ds.com/servicios.html">
+    <meta property="og:image" content="https://lambda-ds.com/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+    <link rel="preload" href="fonts/montserrat-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/servicios.css">
+    <link rel="stylesheet" href="css/industrias.css">
 </head>
 <body>
     <div class="hero">
         <div class="container">
+            <!-- chrome:header -->
+            <a class="skip-link" href="#contenido">Saltar al contenido</a>
             <header class="header-top">
-                <a href="index.html" class="logo">
-                    <img src="Logo5.png" alt="Lambda — Data Science & AI Solutions">
+                <a class="logo" href="index.html">
+                    <img src="img/logo.png" width="366" height="93" alt="Lambda">
                 </a>
-                <div class="lemma">Data Science & AI Solutions</div>
+                <p class="lemma">Data Science &amp; AI Solutions</p>
                 <nav class="main-nav" aria-label="Menú principal">
-                    <a class="nav-link active" href="index.html">Inicio</a>
-                    <a class="nav-link active" href="servicios.html">Servicios</a>
-                    <a class="nav-link active" href="proyectos.html">Proyectos</a>
-                    <a class="nav-link active" href="contacto.html">Contacto</a>
+                    <a href="index.html">Inicio</a>
+                    <a href="servicios.html" aria-current="page">Servicios</a>
+                    <a href="proyectos.html">Proyectos</a>
+                    <a class="btn btn--primary" href="contacto.html">Contacto</a>
                 </nav>
             </header>
+            <!-- /chrome:header -->
 
-            <main class="services-main">
-                <aside class="services-sidebar" aria-label="Índice de servicios">
-                    <h4>Índice</h4>
-                    <ul class="services-index">
-                        <li><button class="index-btn" data-target="analisis_exploratorio">Análisis Exploratorio y Diagnóstico</button></li>
-                        <li><button class="index-btn" data-target="ML_y_Prediccion">Machine Learning y Predicción</button></li>
-                        <li><button class="index-btn" data-target="visualizacion">Visualización de Datos y Analíticas</button></li>
-                        <li><button class="index-btn" data-target="ingenieria">Ingeniería de Datos</button></li>
-                        <li><button class="index-btn" data-target="IA">IA Aplicada</button></li>
-                        <li><button class="index-btn" data-target="especializados">Servicios a la Medida</button></li>
-                        <li><button class="index-btn" data-target="industrias">Soluciones por industria</button>
-</li>
+            <main id="contenido" class="services-main">
+                <div class="services-intro">
+                    <h1>Servicios</h1>
+                    <p class="lead">Seis formas de trabajar con nosotros, desde revisar tu base de datos hasta dejar un modelo en producción.</p>
+                </div>
+
+                <nav class="services-nav" aria-label="Índice de servicios">
+                    <ul>
+                        <li><a href="#analisis_exploratorio">Análisis exploratorio y diagnóstico</a></li>
+                        <li><a href="#ML_y_Prediccion">Machine learning y predicción</a></li>
+                        <li><a href="#visualizacion">Visualización de datos y analíticas</a></li>
+                        <li><a href="#ingenieria">Ingeniería de datos</a></li>
+                        <li><a href="#IA">IA aplicada</a></li>
+                        <li><a href="#especializados">Servicios a la medida</a></li>
+                        <li><a href="#industrias">Por industria</a></li>
                     </ul>
-                    <a class="cta-ghost" href="contacto.html">Solicitar consulta</a>
-                </aside>
+                </nav>
 
-                <section class="services-content" id="services-list">
-                    <div class="services-hero-card">
-                        <h1 class="section-title">Servicios especializados</h1>
-                        <p class="lead">Consultoría integral en Ciencia de Datos, Inteligencia Artificial y Matemáticas Aplicadas: diagnóstico, modelos, despliegue y formación.</p>
-                    </div>
-
-                    <article class="service-item" id="analisis_exploratorio">
-                        <div class="service-head">
-                            <div class="service-icon">🔍</div>
-
-                            <div class="service-body">
-                                <h3 class="service-title">Análisis Exploratorio y Diagnóstico</h3>
-
-                                <!-- Leyenda corta debajo del título -->
-                                <p class="service-desc">
-                                    Análisis profundo de tus datos para revelar patrones, problemas 
-                                    y oportunidades clave para tu empresa.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <!-- CONTENIDO DESPLEGABLE COMPLETO -->
-                        <div class="service-details">
-                            
-                            <!-- Primer párrafo amplio -->
-                            <p>
-                                El Análisis Exploratorio y Diagnóstico es el primer paso en cualquier 
-                                iniciativa basada en datos. En esta etapa examinamos su calidad, 
-                                estructura y comportamiento para descubrir patrones ocultos, detectar 
-                                inconsistencias y evaluar su potencial analítico. Este proceso permite 
-                                a las organizaciones entender qué está sucediendo realmente en su 
-                                operación y por qué.
-                            </p>
-
-                            <!-- Segundo párrafo amplio -->
-                            <p>
-                                Al aplicar estas técnicas, los datos revelan oportunidades de optimización, 
-                                riesgos operativos e insights que impulsan decisiones estratégicas, 
-                                desde definir mejores KPIs hasta identificar dónde se pierde eficiencia 
-                                o valor. Los datos tienen el poder de transformar la intuición en 
-                                evidencias claras que guían a la organización hacia un mejor desempeño.
-                            </p>
-                            <div style="height: 18px;"></div>
-
-                            <!-- Lista final de elementos incluidos -->
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                <div class="services-list" id="services-list">
+                    <details class="service" name="servicio" id="analisis_exploratorio">
+                        <summary>
+                            <h2>Análisis exploratorio y diagnóstico</h2>
+                            <span class="service-phrase">Saber en qué estado están tus datos antes de construir nada encima.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Revisamos calidad, huecos y sesgos, y vemos qué patrones aparecen. Al final sabes qué se puede responder con lo que tienes y qué habría que empezar a registrar.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Evaluación de calidad, integridad y sesgos en tus datos.</li>
-                                <li>Identificación de oportunidades, cuellos de botella y riesgos.</li>
-                                <li>Generación de métricas clave para el negocio.</li>
-                                <li>Recomendaciones para escalar hacia analítica avanzada o IA.</li>
-                            </ul>
-
-                        </div>
-                    </article>
-
-
-                    <article class="service-item" id="ML_y_Prediccion">
-                        <div class="service-head">
-                            <div class="service-icon">📈</div>
-                            <div class="service-body">
-                                <h3 class="service-title">Machine Learning y Predicción</h3>
-                                <p class="service-desc">
-                                    Modelos inteligentes que anticipan eventos y permiten tomar decisiones basadas en el futuro.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                El Machine Learning permite convertir datos históricos en modelos capaces de predecir comportamientos, 
-                                detectar patrones y automatizar decisiones. Gracias a ellos, las empresas pueden actuar de forma 
-                                anticipada, optimizar recursos y responder mejor a la demanda del mercado.
-                            </p>
-
-                            <p>
-                                Aplicar ML correctamente transforma la operación: reduce riesgos, acelera procesos, elimina tareas 
-                                repetitivas y genera información valiosa para mejorar resultados. Los datos tienen el poder de 
-                                transformar la intuición en decisiones automatizadas y precisas.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
-                            <ul>
-                                <li>Modelos predictivos (clasificación, regresión, series de tiempo).</li>
-                                <li>Entrenamiento, validación y selección de modelos óptimos.</li>
-                                <li>Explicabilidad y análisis de importancia de variables.</li>
-                                <li>Despliegue y monitoreo de modelos en producción.</li>
+                                <li>Revisión de calidad, integridad y sesgos</li>
+                                <li>Oportunidades, cuellos de botella y riesgos</li>
+                                <li>Métricas clave para tu negocio</li>
+                                <li>Siguientes pasos hacia analítica avanzada o IA</li>
                             </ul>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="visualizacion">
-                        <div class="service-head">
-                            <div class="service-icon">📊</div>
-                            <div class="service-body">
-                                <h3 class="service-title">Visualización de Datos y Analíticas</h3>
-                                <p class="service-desc">
-                                    Dashboards claros e interactivos que transforman datos complejos en decisiones ágiles.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                La visualización convierte información dispersa en historias claras que impulsan decisiones. 
-                                Un buen dashboard permite detectar problemas, monitorear KPIs y entender en segundos lo que antes 
-                                tomaba horas de análisis manual.
-                            </p>
-
-                            <p>
-                                Los datos tienen el poder de mejorar la toma de decisiones cuando se presentan de forma intuitiva. 
-                                Por eso diseñamos paneles ejecutivos funcionales, estéticos y orientados al usuario final, 
-                                conectando indicadores clave en un solo lugar.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="ML_y_Prediccion">
+                        <summary>
+                            <h2>Machine learning y predicción</h2>
+                            <span class="service-phrase">Anticipar demanda, riesgo o comportamiento con tus datos históricos.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Entrenamos varios modelos, los probamos con datos que no habían visto y te explicamos qué variables pesan. El que gana se despliega y se vigila.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Dashboards interactivos (Power BI, Dash).</li>
-                                <li>Automatización de reportes e integración de múltiples fuentes.</li>
-                                <li>Diseño de visualizaciones claras, intuitivas y accionables.</li>
-                                <li>Storytelling con datos para equipos operativos y directivos.</li>
+                                <li>Clasificación, regresión y series de tiempo</li>
+                                <li>Entrenamiento, validación y selección</li>
+                                <li>Explicación de qué variables importan</li>
+                                <li>Despliegue y monitoreo en producción</li>
                             </ul>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="ingenieria">
-                        <div class="service-head">
-                            <div class="service-icon">⚙️</div>
-                            <div class="service-body">
-                                <h3 class="service-title">Ingeniería de Datos</h3>
-                                <p class="service-desc">
-                                    Infraestructura robusta para que tus datos fluyan de forma segura, ordenada y confiable.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                La Ingeniería de Datos construye el ecosistema que hace posible la analítica y la inteligencia 
-                                artificial. Sin una base sólida, los datos pueden ser lentos, inconsistentes o difíciles de usar, 
-                                limitando el alcance de cualquier proyecto.
-                            </p>
-
-                            <p>
-                                Con una arquitectura adecuada, los datos pueden moverse, limpiarse y transformarse de forma eficiente. 
-                                Esto permite desarrollar análisis más complejos, habilitar dashboards en tiempo real y preparar 
-                                a la organización para escalar su uso de datos.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="visualizacion">
+                        <summary>
+                            <h2>Visualización de datos y analíticas</h2>
+                            <span class="service-phrase">Que tu equipo vea cómo va el negocio sin pedir un reporte.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Definimos contigo qué indicadores importan y armamos los tableros para quien los va a usar, sea operación o dirección.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Pipelines ETL y automatización de procesos de datos.</li>
-                                <li>Integración de múltiples fuentes y APIs.</li>
-                                <li>Diseño de data lakes, warehouses y modelos de datos.</li>
-                                <li>Optimización de calidad, rendimiento y gobernanza.</li>
+                                <li>Tableros interactivos en Power BI o Dash</li>
+                                <li>Reportes automáticos desde varias fuentes</li>
+                                <li>Gráficas que se entienden sin explicación</li>
+                                <li>Apoyo para presentar resultados</li>
                             </ul>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="IA">
-                        <div class="service-head">
-                            <div class="service-icon">🤖</div>
-                            <div class="service-body">
-                                <h3 class="service-title">IA Aplicada</h3>
-                                <p class="service-desc">
-                                    Soluciones inteligentes que automatizan procesos, reconocen patrones y aumentan la eficiencia.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                La IA Aplicada permite que sistemas aprendan, identifiquen patrones, tomen decisiones y ejecuten 
-                                tareas complejas de forma automática. Desde análisis de texto hasta visión por computadora, estas 
-                                soluciones impulsan la eficiencia y modernizan procesos.
-                            </p>
-
-                            <p>
-                                Los datos tienen el poder de habilitar tecnologías avanzadas que mejoran la precisión, 
-                                reducen tiempos de respuesta y amplían la capacidad operativa. La IA convierte la operación 
-                                en un entorno más rápido, inteligente y adaptable.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="ingenieria">
+                        <summary>
+                            <h2>Ingeniería de datos</h2>
+                            <span class="service-phrase">Que los datos lleguen limpios y a tiempo, sin copiar y pegar.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Conectamos tus fuentes, automatizamos la limpieza y diseñamos dónde se guarda todo. Es la base de cualquier tablero o modelo que venga después.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Chatbots, asistentes y análisis de lenguaje natural (NLP).</li>
-                                <li>Sistemas de recomendación personalizados.</li>
-                                <li>Visión por computadora (detección y clasificación de objetos).</li>
-                                <li>Modelos de detección de anomalías y automatización avanzada.</li>
+                                <li>Pipelines ETL</li>
+                                <li>Integración de fuentes y APIs</li>
+                                <li>Data lakes, warehouses y modelos de datos</li>
+                                <li>Calidad, rendimiento y gobernanza</li>
                             </ul>
                         </div>
-                    </article>
-
-                    <article class="service-item" id="especializados">
-                        <div class="service-head">
-                            <div class="service-icon">🖥️</div>
-                            <div class="service-body">
-                                <h3 class="service-title">Servicios a la Medida</h3>
-                                <p class="service-desc">
-                                    Soluciones diseñadas especialmente para tus necesidades, sin plantillas ni modelos genéricos.
-                                </p>
-                            </div>
-
-                            <button class="toggle-details" aria-expanded="false">
-                                <span class="label">Ver más</span><span class="chev">▾</span>
-                            </button>
-                        </div>
-
-                        <div class="service-details">
-                            <p>
-                                Cada empresa tiene objetivos, procesos y retos distintos. Por ello, los Servicios a la Medida 
-                                permiten construir soluciones personalizadas que combinan ciencia de datos, analítica avanzada 
-                                e inteligencia artificial según el contexto específico de cada organización.
-                            </p>
-
-                            <p>
-                                En este sentido, los datos tienen el poder de guiar el diseño de soluciones que realmente impactan 
-                                el negocio, resolviendo problemas puntuales y generando valor medible desde el primer día.
-                            </p>
-
-                            <div style="height: 18px;"></div>
-
-                            <p><strong>Incluye:</strong></p>
-                            <div style="height: 18px;"></div>
+                    </details>
+                    <details class="service" name="servicio" id="IA">
+                        <summary>
+                            <h2>IA aplicada</h2>
+                            <span class="service-phrase">Automatizar tareas que hoy requieren a alguien leyendo, mirando o decidiendo.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Chatbots, recomendadores, visión por computadora y detección de anomalías. Conviene empezar por la tarea que más tiempo te quita.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
                             <ul>
-                                <li>Consultoría estratégica y técnica especializada.</li>
-                                <li>Modelos, dashboards, pipelines o sistemas según necesidad.</li>
-                                <li>Capacitación personalizada para equipos internos.</li>
-                                <li>Acompañamiento en transformación digital y adopción de datos.</li>
+                                <li>Chatbots y análisis de lenguaje natural</li>
+                                <li>Sistemas de recomendación</li>
+                                <li>Visión por computadora</li>
+                                <li>Detección de anomalías y automatización</li>
                             </ul>
                         </div>
-                    </article>
-                </section>
+                    </details>
+                    <details class="service" name="servicio" id="especializados">
+                        <summary>
+                            <h2>Servicios a la medida</h2>
+                            <span class="service-phrase">Cuando tu problema no cabe en las cinco categorías de arriba.</span>
+                            <svg class="icon service-caret" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-caret-down"></use></svg>
+                        </summary>
+                        <div class="service-body">
+                            <p>Consultoría puntual, auditoría de bases de datos, capacitación o acompañamiento mientras tu equipo adopta una forma de trabajar con datos.</p>
+                            <h3 class="eyebrow">Qué incluye</h3>
+                            <ul>
+                                <li>Consultoría estratégica y técnica</li>
+                                <li>Auditoría de bases de datos</li>
+                                <li>Capacitación para equipos internos</li>
+                                <li>Acompañamiento en la adopción de datos</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
 
                 <!-- =========================================
                     SOLUCIONES POR INDUSTRIA
                     ========================================= -->
 
-                <section class="industry-section" id="industrias">
+                <section class="industry-section" id="industrias" aria-labelledby="industrias-titulo">
+                    <h2 id="industrias-titulo">Por industria</h2>
+                    <p class="industry-intro">Preguntas que podemos ayudarte a responder. Si la tuya no está, escríbenos.</p>
 
-                    <div class="industry-heading">
-                        <span class="industry-eyebrow">SOLUCIONES POR INDUSTRIA</span>
-                        <h2>Transformamos los retos de tu sector en oportunidades</h2>
-                        <p>
-                            Aplicamos ciencia de datos, inteligencia artificial y analítica avanzada
-                            a los retos específicos de distintas industrias.
-                        </p>
-                    </div>
-
-                    <div class="industry-grid">
-
-                        <!-- RETAIL -->
-                        <article class="industry-card" id="retail">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🛍️</div>
-                                <div>
-                                    <span class="industry-category">RETAIL / COMERCIO</span>
-                                    <h3>No dejes que la competencia se quede con tus clientes.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Hoy las grandes cadenas ya usan ciencia de datos e inteligencia artificial
-                                para anticipar la demanda y personalizar cada compra. Si tu negocio no avanza
-                                al mismo ritmo, corres el riesgo de perder ventas y clientes frente a jugadores
-                                más ágiles. Convierte cada transacción, punto de venta y comportamiento de compra
-                                en estrategias que fidelizan a tus clientes y optimizan tu inventario.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Pronóstico de demanda</span>
-                                <span>Segmentación de clientes</span>
-                                <span>Optimización de precios</span>
-                                <span>Control de inventario</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Predice la demanda por tienda y temporada para comprar justo y reducir quiebres de stock.</li>
-                                <li>Descubre qué productos son más rentables y ajusta precios y promociones con datos.</li>
-                                <li>Segmenta a tus clientes y haz que regresen con campañas personalizadas.</li>
-                                <li>Encuentra la ubicación ideal para tu próxima tienda.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- SALUD -->
-                        <article class="industry-card" id="salud">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🏥</div>
-                                <div>
-                                    <span class="industry-category">SALUD</span>
-                                    <h3>No dejes que la ineficiencia le cueste a tus pacientes.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Los hospitales y clínicas líderes ya usan datos e inteligencia artificial
-                                para mejorar diagnósticos, optimizar recursos y anticipar la demanda de atención.
-                                Convierte cada consulta, expediente y resultado clínico en decisiones que mejoran
-                                la calidad del servicio y reducen tiempos de espera.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Predicción de demanda hospitalaria</span>
-                                <span>Optimización de recursos</span>
-                                <span>Análisis clínico</span>
-                                <span>Gestión de citas</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Predice la afluencia de pacientes por día y turno para optimizar personal y camas disponibles.</li>
-                                <li>Identifica patrones en expedientes clínicos para apoyar diagnósticos más precisos.</li>
-                                <li>Reduce el ausentismo a citas con modelos de predicción de inasistencia.</li>
-                                <li>Automatiza reportes y dashboards para monitorear indicadores clave en tiempo real.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- MANUFACTURA -->
-                        <article class="industry-card" id="manufactura">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🏭</div>
-                                <div>
-                                    <span class="industry-category">MANUFACTURA / INDUSTRIA</span>
-                                    <h3>No dejes que las paradas no planeadas frenen tu producción.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Las plantas más competitivas ya usan ciencia de datos para predecir fallas,
-                                optimizar procesos y reducir desperdicio. Convierte cada sensor, orden de producción
-                                y reporte de calidad en decisiones que aumentan tu eficiencia y reducen costos operativos.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Mantenimiento predictivo</span>
-                                <span>Optimización de procesos</span>
-                                <span>Control de calidad</span>
-                                <span>Pronóstico de demanda</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Predice fallas de maquinaria antes de que ocurran con mantenimiento predictivo.</li>
-                                <li>Detecta defectos de calidad automáticamente con visión por computadora.</li>
-                                <li>Optimiza tus líneas de producción para reducir tiempos muertos y desperdicio.</li>
-                                <li>Anticipa la demanda para planear compras e inventario con precisión.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- FINANZAS -->
-                        <article class="industry-card" id="finanzas">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🏦</div>
-                                <div>
-                                    <span class="industry-category">FINANZAS / BANCA</span>
-                                    <h3>No dejes que el riesgo y el fraude erosionen tu rentabilidad.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Las instituciones financieras líderes ya usan inteligencia artificial para detectar
-                                fraude, evaluar riesgo y personalizar productos. Convierte cada transacción, solicitud
-                                de crédito e interacción con el cliente en decisiones más rápidas, precisas y seguras.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Detección de fraude</span>
-                                <span>Scoring crediticio</span>
-                                <span>Segmentación de clientes</span>
-                                <span>Automatización de procesos</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Detecta transacciones sospechosas en tiempo real con modelos de detección de anomalías.</li>
-                                <li>Evalúa el riesgo crediticio de tus clientes con modelos predictivos más precisos.</li>
-                                <li>Segmenta tu cartera de clientes para ofertas personalizadas.</li>
-                                <li>Automatiza reportes regulatorios y dashboards para monitoreo financiero continuo.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- EDUCACIÓN -->
-                        <article class="industry-card" id="educacion">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🎓</div>
-                                <div>
-                                    <span class="industry-category">EDUCACIÓN</span>
-                                    <h3>No dejes que tus estudiantes se queden atrás.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Las instituciones educativas más innovadoras ya usan datos para entender el desempeño
-                                estudiantil y personalizar el aprendizaje. Convierte cada calificación, asistencia e
-                                interacción en estrategias que mejoran la retención y los resultados académicos.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Predicción de deserción</span>
-                                <span>Análisis de desempeño</span>
-                                <span>Personalización del aprendizaje</span>
-                                <span>Dashboards académicos</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Identifica estudiantes en riesgo de deserción antes de que sea tarde.</li>
-                                <li>Analiza patrones de desempeño para diseñar intervenciones efectivas.</li>
-                                <li>Personaliza rutas de aprendizaje según el progreso individual de cada alumno.</li>
-                                <li>Automatiza reportes para que directivos monitoreen indicadores clave en un solo lugar.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- LOGÍSTICA -->
-                        <article class="industry-card" id="logistica">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🚚</div>
-                                <div>
-                                    <span class="industry-category">LOGÍSTICA Y TRANSPORTE</span>
-                                    <h3>No dejes que las rutas ineficientes te cuesten tiempo y dinero.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Las empresas líderes en logística ya usan ciencia de datos para optimizar rutas,
-                                predecir demanda y reducir costos de operación. Convierte cada entrega, ruta y dato
-                                de tráfico en decisiones que aceleran tu operación y mejoran el servicio.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Optimización de rutas</span>
-                                <span>Pronóstico de demanda</span>
-                                <span>Gestión de flotas</span>
-                                <span>Mantenimiento predictivo</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Optimiza tus rutas de entrega para reducir tiempos y costos de combustible.</li>
-                                <li>Predice la demanda de envíos por temporada para planear capacidad con anticipación.</li>
-                                <li>Anticipa fallas mecánicas en tu flota con mantenimiento predictivo.</li>
-                                <li>Monitorea tu operación en tiempo real con dashboards logísticos.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- HOTELERÍA -->
-                        <article class="industry-card" id="hoteleria">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🏨</div>
-                                <div>
-                                    <span class="industry-category">HOTELERÍA Y TURISMO</span>
-                                    <h3>No dejes que la temporada baja te tome por sorpresa.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Las cadenas hoteleras más competitivas ya usan datos para predecir ocupación,
-                                ajustar precios y fidelizar huéspedes. Convierte cada reserva, reseña y estancia
-                                en estrategias que maximizan tu ocupación y la satisfacción de tus huéspedes.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Pronóstico de ocupación</span>
-                                <span>Optimización de tarifas</span>
-                                <span>Fidelización de huéspedes</span>
-                                <span>Análisis de reseñas</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Predice la ocupación por temporada para ajustar tarifas dinámicamente.</li>
-                                <li>Analiza reseñas y comentarios para identificar áreas de mejora en el servicio.</li>
-                                <li>Segmenta a tus huéspedes y haz que regresen con campañas personalizadas.</li>
-                                <li>Encuentra la ubicación ideal para tu próxima propiedad.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- BIENES RAÍCES -->
-                        <article class="industry-card" id="inmobiliario">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🏢</div>
-                                <div>
-                                    <span class="industry-category">BIENES RAÍCES</span>
-                                    <h3>No dejes pasar la mejor oportunidad de inversión.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Los desarrolladores e inmobiliarias líderes ya usan datos para evaluar ubicaciones,
-                                predecir precios y entender el mercado. Convierte cada transacción, ubicación y tendencia
-                                de mercado en decisiones más rentables y menos riesgosas.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Valuación predictiva</span>
-                                <span>Análisis de mercado</span>
-                                <span>Ubicación estratégica</span>
-                                <span>Segmentación de compradores</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Predice el valor futuro de propiedades con modelos de valuación basados en datos.</li>
-                                <li>Encuentra las mejores ubicaciones para nuevos desarrollos según demanda y demografía.</li>
-                                <li>Segmenta a compradores potenciales para campañas de venta más efectivas.</li>
-                                <li>Monitorea tendencias de mercado con dashboards en tiempo real.</li>
-                            </ul>
-                        </article>
-
-
-                        <!-- E-COMMERCE -->
-                        <article class="industry-card" id="ecommerce">
-                            <div class="industry-card-top">
-                                <div class="industry-icon">🛒</div>
-                                <div>
-                                    <span class="industry-category">E-COMMERCE</span>
-                                    <h3>No dejes que el carrito abandonado sea tu mayor pérdida.</h3>
-                                </div>
-                            </div>
-
-                            <p class="industry-description">
-                                Las tiendas en línea más exitosas ya usan inteligencia artificial para personalizar
-                                la experiencia de compra y anticipar la demanda. Convierte cada clic, carrito y compra
-                                en estrategias que aumentan tus conversiones y la lealtad de tus clientes.
-                            </p>
-
-                            <div class="industry-tags">
-                                <span>Recomendaciones personalizadas</span>
-                                <span>Pronóstico de demanda</span>
-                                <span>Optimización de precios</span>
-                                <span>Análisis de abandono</span>
-                            </div>
-
-                            <ul class="industry-list">
-                                <li>Recomienda productos personalizados con sistemas de recomendación inteligentes.</li>
-                                <li>Predice qué clientes están en riesgo de abandonar el carrito y actúa a tiempo.</li>
-                                <li>Ajusta precios dinámicamente según demanda y competencia.</li>
-                                <li>Optimiza tu inventario prediciendo la demanda por producto y temporada.</li>
-                            </ul>
-                        </article>
-                    </div>
-                    <div class="industry-cta">
-                        <div>
-                            <span>¿Tu sector no aparece aquí?</span>
-                            <p>
-                                Diseñamos soluciones basadas en datos para los retos específicos de tu organización.
-                            </p>
+                    <div class="industry-explorer">
+                        <div class="industry-tabs">
+                            <a href="#retail">Retail y comercio</a>
+                            <a href="#salud">Salud</a>
+                            <a href="#manufactura">Manufactura</a>
+                            <a href="#finanzas">Finanzas y banca</a>
+                            <a href="#educacion">Educación</a>
+                            <a href="#logistica">Logística y transporte</a>
+                            <a href="#hoteleria">Hotelería y turismo</a>
+                            <a href="#inmobiliario">Bienes raíces</a>
+                            <a href="#ecommerce">E-commerce</a>
                         </div>
 
-                        <a href="contacto.html">
-                            Cuéntanos tu reto
-                        </a>
+                        <div class="industry-panels">
+                            <div class="industry-panel">
+                                <article class="industry" id="retail">
+                                    <img src="img/viz/tec-pronostico.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Retail y comercio</p>
+                                    <h3>Comprar lo justo y vender a quien sí va a volver.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Cuánto pedir por tienda esta temporada?</li>
+                                        <li>¿Qué productos dejan margen y cuáles solo ocupan espacio?</li>
+                                        <li>¿A qué clientes conviene buscar para que regresen?</li>
+                                        <li>¿Dónde abrir la siguiente tienda?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Pronóstico de demanda</li>
+                                        <li class="tag">Segmentación</li>
+                                        <li class="tag">Precios</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="salud">
+                                    <img src="img/viz/tec-pronostico.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Salud</p>
+                                    <h3>Menos horas de espera y turnos mejor cubiertos.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Cuántos pacientes llegarán el lunes por la mañana?</li>
+                                        <li>¿Cuánto personal y cuántas camas pide cada turno?</li>
+                                        <li>¿Quién probablemente faltará a su cita?</li>
+                                        <li>¿Qué patrones del expediente ayudan al diagnóstico?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Demanda hospitalaria</li>
+                                        <li class="tag">Inasistencia</li>
+                                        <li class="tag">Análisis clínico</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="manufactura">
+                                    <img src="img/viz/tec-vision.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Manufactura</p>
+                                    <h3>Enterarte de la falla antes de que pare la línea.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Qué máquina va a fallar y cuándo?</li>
+                                        <li>¿Una cámara puede detectar piezas defectuosas?</li>
+                                        <li>¿Dónde se pierde tiempo o material?</li>
+                                        <li>¿Cuánto comprar para la demanda que viene?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Mantenimiento predictivo</li>
+                                        <li class="tag">Visión</li>
+                                        <li class="tag">Procesos</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="finanzas">
+                                    <img src="img/viz/tec-anomalia.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Finanzas y banca</p>
+                                    <h3>Detectar lo raro sin frenar lo normal.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Esta transacción parece fraude?</li>
+                                        <li>¿Qué tan probable es que este crédito no se pague?</li>
+                                        <li>¿Qué producto ofrecer a cada cliente?</li>
+                                        <li>¿Qué reportes regulatorios se pueden automatizar?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Fraude</li>
+                                        <li class="tag">Scoring crediticio</li>
+                                        <li class="tag">Segmentación</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="educacion">
+                                    <img src="img/viz/tec-clasificacion.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Educación</p>
+                                    <h3>Notar a tiempo quién se está quedando atrás.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Qué estudiantes tienen riesgo de abandonar?</li>
+                                        <li>¿Dónde conviene intervenir primero?</li>
+                                        <li>¿Qué ruta de estudio le sirve a cada alumno?</li>
+                                        <li>¿Cómo ve dirección sus indicadores en un solo lugar?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Deserción</li>
+                                        <li class="tag">Desempeño</li>
+                                        <li class="tag">Tableros</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="logistica">
+                                    <img src="img/viz/tec-rutas.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Logística y transporte</p>
+                                    <h3>Rutas más cortas y menos unidades detenidas.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿En qué orden repartir para gastar menos combustible?</li>
+                                        <li>¿Cuántos envíos habrá en temporada alta?</li>
+                                        <li>¿Qué unidad va a necesitar taller?</li>
+                                        <li>¿Cómo va la operación hoy?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Rutas</li>
+                                        <li class="tag">Demanda</li>
+                                        <li class="tag">Flotas</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="hoteleria">
+                                    <img src="img/viz/tec-pronostico.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Hotelería y turismo</p>
+                                    <h3>Llegar a la temporada baja con un plan.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Qué ocupación habrá el próximo mes?</li>
+                                        <li>¿A qué tarifa publicar cada noche?</li>
+                                        <li>¿Qué se repite en las malas reseñas?</li>
+                                        <li>¿A qué huéspedes invitar a volver?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Ocupación</li>
+                                        <li class="tag">Tarifas</li>
+                                        <li class="tag">Reseñas</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="inmobiliario">
+                                    <img src="img/viz/tec-regresion.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">Bienes raíces</p>
+                                    <h3>Saber cuánto vale un lugar antes de invertir en él.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Cuánto podría valer esta propiedad en unos años?</li>
+                                        <li>¿Dónde hay demanda para un desarrollo nuevo?</li>
+                                        <li>¿A qué compradores dirigir la campaña?</li>
+                                        <li>¿Hacia dónde se mueve el mercado?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Valuación</li>
+                                        <li class="tag">Ubicación</li>
+                                        <li class="tag">Mercado</li>
+                                    </ul>
+                                </article>
+                            </div>
+                            <div class="industry-panel">
+                                <article class="industry" id="ecommerce">
+                                    <img src="img/viz/tec-segmentos.svg" width="160" height="100" alt="">
+                                    <p class="eyebrow">E-commerce</p>
+                                    <h3>Que más carritos terminen en compra.</h3>
+                                    <ul class="industry-questions">
+                                        <li>¿Qué recomendar a cada visitante?</li>
+                                        <li>¿Quién está por abandonar su carrito?</li>
+                                        <li>¿Qué precio poner hoy?</li>
+                                        <li>¿Cuánto inventario tener de cada producto?</li>
+                                    </ul>
+                                    <ul class="industry-techniques">
+                                        <li class="tag">Recomendación</li>
+                                        <li class="tag">Abandono</li>
+                                        <li class="tag">Precios</li>
+                                    </ul>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="industry-close reveal">
+                        <p>¿Tu industria no aparece? Cuéntanos qué decides cada semana y vemos si hay datos para apoyarlo.</p>
+                        <a class="btn btn--primary" href="contacto.html">Cuéntanos tu caso</a>
                     </div>
                 </section>
             </main>
         </div>
 
+        <!-- chrome:footer -->
         <footer class="footer" id="contacto">
-                <div class="footer-container">
-                    <div class="footer-content">
-                        <div class="footer-section">
-                            <h3>λambda</h3>
-                            <p>Transformamos datos complejos en decisiones estratégicas. Soluciones avanzadas de ciencia de datos e inteligencia artificial para impulsar tu negocio.</p>
-                            <div class="social-links">
-                                <a class="social-icon" href="#" aria-label="LinkedIn">💼</a>
-                                <a class="social-icon" href="#" aria-label="Twitter">🐦</a>
-                                <a class="social-icon" href="#" aria-label="GitHub">💻</a>
-                                <a class="social-icon" href="mailto:carlos.lambda.ds@gmail.com" aria-label="Email">📧</a>
-                            </div>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Servicios</h3>
-                            <ul class="footer-links">
-                                <li><a href="servicios.html#analisis_exploratorio">Análisis Exploratorio y Diagnóstico</a></li>
-                                <li><a href="servicios.html#ML_y_Prediccion">Machine Learning y Predicción</a></li>
-                                <li><a href="servicios.html#visualizacion">Visualización de Datos y Analíticas</a></li>
-                                <li><a href="servicios.html#ingenieria">Ingeniería de Datos</a></li>
-                                <li><a href="servicios.html#IA">IA Aplicada</a></li>
-                                <li><a href="servicios.html#especializados">Servicios a la Medida</a></li>
-                            </ul>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Empresa</h3>
-                            <ul class="footer-links">
-                                <li><a href="servicios.html">Servicios</a></li>
-                                <li><a href="proyectos.html">Proyectos</a></li>
-                                <li><a href="contacto.html">Contacto</a></li>
-                            </ul>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Contacto</h3>
-                            <div class="contact-item"><span class="contact-icon">📍</span><span>Puebla de Zaragoza</span></div>
-                            <div class="contact-item">
-                                <span class="contact-icon">📧</span>
-                                <a href="mailto:carlos.lambda.ds@gmail.com" class="inline-link">
-                                                carlos.lambda.ds@gmail.com
-                                </a>
-                            </div>
-                            <div>
-                                <div class="contact-label">Teléfono / WhatsApp</div>
-                                <a class="contact-value contact-link" href="tel:+522465454337">
-                                    +52 246 545 4337
-                                </a>
-                            </div>
-                        </div>
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-section footer-brand">
+                        <img class="footer-logo" src="img/logo.png" width="366" height="93" alt="Lambda">
+                        <p>Consultora de ciencia de datos en Puebla. Simulamos operaciones, entrenamos modelos y armamos tableros.</p>
                     </div>
 
-                    <div class="footer-bottom">
-                        <p>&copy; 2025 Lambda - Data Science & AI Solutions. Todos los derechos reservados.</p>
+                    <div class="footer-section">
+                        <h2>Servicios</h2>
+                        <ul class="footer-links">
+                                <li><a href="servicios.html#analisis_exploratorio">Análisis exploratorio y diagnóstico</a></li>
+                                <li><a href="servicios.html#ML_y_Prediccion">Machine learning y predicción</a></li>
+                                <li><a href="servicios.html#visualizacion">Visualización de datos y analíticas</a></li>
+                                <li><a href="servicios.html#ingenieria">Ingeniería de datos</a></li>
+                                <li><a href="servicios.html#IA">IA aplicada</a></li>
+                                <li><a href="servicios.html#especializados">Servicios a la medida</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h2>Contacto</h2>
+                        <ul class="footer-links">
+                            <li><a href="https://wa.me/522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-whatsapp-logo"></use></svg>WhatsApp</a></li>
+                            <li><a href="tel:+522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-phone"></use></svg>+52 246 545 4337</a></li>
+                            <li><a href="mailto:carlos.lambda.ds@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-envelope-simple"></use></svg>carlos.lambda.ds@gmail.com</a></li>
+                            <li><span><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-map-pin"></use></svg>Puebla de Zaragoza, México</span></li>
+                        </ul>
                     </div>
                 </div>
-            </footer>
+
+                <div class="footer-bottom">
+                    <p>&copy; Lambda · Data Science &amp; AI Solutions</p>
+                </div>
+            </div>
+        </footer>
+        <!-- /chrome:footer -->
     </div>
 
-    <script>
-        // Toggle detalles expandibles y navegación por índice
-        document.querySelectorAll('.toggle-details').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const item = btn.closest('.service-item');
-                const details = item.querySelector('.service-details');
-                const expanded = btn.getAttribute('aria-expanded') === 'true';
-                btn.setAttribute('aria-expanded', String(!expanded));
-                btn.querySelector('.chev').style.transform = expanded ? 'rotate(0deg)' : 'rotate(180deg)';
-                details.classList.toggle('open');
-            });
-        });
-
-        // Hacer que TODA la barra (.service-head) sea clickable
-        document.querySelectorAll('.service-head').forEach(head => {
-            head.addEventListener('click', (event) => {
-                // Si el click ya fue directamente en el botón, no duplicamos la acción
-                if (event.target.closest('.toggle-details')) return;
-
-                const btn = head.querySelector('.toggle-details');
-                if (btn) btn.click();   // reutilizamos la lógica del botón
-            });
-        });
-
-        // Navegación por índice lateral
-        document.querySelectorAll('.index-btn').forEach(b => {
-            b.addEventListener('click', () => {
-                document.getElementById(b.dataset.target)
-                    .scrollIntoView({ behavior:'smooth', block:'start' });
-
-                const targetToggle = document.querySelector('#' + b.dataset.target + ' .toggle-details');
-                if (targetToggle && targetToggle.getAttribute('aria-expanded') === 'false') {
-                    targetToggle.click();
-                }
-            });
-        });
-    </script>
+    <script src="js/servicios.js" defer></script>
+    <script src="js/industrias.js" defer></script>
 
 </body>
 </html>

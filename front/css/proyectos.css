@@ -1,0 +1,100 @@
+/* Proyectos: cuatro casos separados por líneas, sin cajas. */
+
+.cases {
+    padding-inline: var(--space-4);
+}
+
+.cases__intro {
+    padding-block: var(--space-7);
+}
+
+.cases__intro h1 {
+    margin-bottom: var(--space-3);
+}
+
+/* CASO. En móvil la figura va arriba del texto. */
+.case {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+    align-items: center;
+    padding-block: var(--space-7);
+    border-top: 1px solid var(--white-a15);
+    scroll-margin-top: var(--space-4);
+}
+
+.case__figure {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    justify-self: center;
+}
+
+.case h2 {
+    margin-bottom: var(--space-5);
+}
+
+.case__facts {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.case__facts dt {
+    margin-bottom: var(--space-1);
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--white-a82);
+}
+
+.case__facts dd {
+    max-width: var(--measure);
+}
+
+.case__tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    list-style: none;
+}
+
+/* CIERRE: el único bloque centrado. */
+.cases__close {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-5);
+    padding-block: var(--space-8) var(--space-6);
+    border-top: 1px solid var(--white-a15);
+    text-align: center;
+}
+
+/* La figura alterna de lado: derecha en los impares, izquierda en los pares. */
+@media (min-width: 900px) {
+    .case {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-8);
+        padding-block: var(--space-8);
+    }
+
+    .case__figure,
+    .case__body {
+        grid-row: 1;
+    }
+
+    .case__figure,
+    .case:nth-of-type(even) .case__body {
+        grid-column: 2;
+    }
+
+    .case__body,
+    .case:nth-of-type(even) .case__figure {
+        grid-column: 1;
+    }
+}
+
+@media (min-width: 1240px) {
+    .cases {
+        padding-inline: 0;
+    }
+}

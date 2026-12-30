@@ -1,205 +1,133 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Lambda — Contacto</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto | Lambda</title>
+    <meta name="description" content="Escríbenos por WhatsApp o correo. Cuéntanos qué decisión quieres tomar y con qué datos cuentas.">
+    <link rel="canonical" href="https://lambda-ds.com/contacto.html">
+    <meta name="theme-color" content="#001a33">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Lambda">
+    <meta property="og:title" content="Contacto | Lambda">
+    <meta property="og:description" content="Escríbenos por WhatsApp o correo. Cuéntanos qué decisión quieres tomar y con qué datos cuentas.">
+    <meta property="og:url" content="https://lambda-ds.com/contacto.html">
+    <meta property="og:image" content="https://lambda-ds.com/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+    <link rel="preload" href="fonts/montserrat-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/contacto.css">
 </head>
 <body>
     <div class="hero">
         <div class="container">
 
-            <!-- HEADER -->
+            <!-- chrome:header -->
+            <a class="skip-link" href="#contenido">Saltar al contenido</a>
             <header class="header-top">
-                <a href="index.html" class="logo">
-                    <img src="Logo5.png" alt="Lambda — Data Science & AI Solutions">
+                <a class="logo" href="index.html">
+                    <img src="img/logo.png" width="366" height="93" alt="Lambda">
                 </a>
-                <div class="lemma">Data Science & AI Solutions</div>
+                <p class="lemma">Data Science &amp; AI Solutions</p>
                 <nav class="main-nav" aria-label="Menú principal">
-                    <a class="nav-link active" href="index.html">Inicio</a>
-                    <a class="nav-link active" href="servicios.html">Servicios</a>
-                    <a class="nav-link active" href="proyectos.html">Proyectos</a>
-                    <a class="nav-link active" href="contacto.html">Contacto</a>
+                    <a href="index.html">Inicio</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="proyectos.html">Proyectos</a>
+                    <a class="btn btn--primary" href="contacto.html" aria-current="page">Contacto</a>
                 </nav>
             </header>
+            <!-- /chrome:header -->
 
-            <main class="contact-main">
-                <!-- HERO DE CONTACTO -->
-                <section class="contact-hero">
-                    <div class="contact-hero-text">
-                        <p class="eyebrow">Hablemos de datos</p>
-                        <h1>Conversemos sobre tu proyecto</h1>
-                        <p class="lead">
-                            Cuéntanos qué reto quieres resolver y te ayudamos a diseñar una
-                            solución basada en ciencia de datos, analítica avanzada e
-                            inteligencia artificial.
-                        </p>
-                        <ul class="contact-highlights">
-                            <li>Respuestas en menos de 24 horas hábiles.</li>
-                            <li>Reunión de diagnóstico sin costo.</li>
-                            <li>Equipo especializado en proyectos de alto impacto.</li>
-                        </ul>
-                    </div>
+            <main id="contenido" class="contact-main">
+                <section class="contact-start" aria-labelledby="contacto-titulo">
+                    <h1 id="contacto-titulo">Cuéntanos tu problema</h1>
+                    <p class="lead">Para empezar bastan tres cosas: a qué te dedicas, qué decisión quieres tomar y qué datos tienes hoy.</p>
 
-                    <div class="contact-hero-card">
-                        <h2>Datos de contacto</h2>
-                        <div class="contact-line">
-                            <span class="contact-icon">📍</span>
-                            <div>
-                                <div class="contact-label">Ubicación</div>
-                                <div class="contact-value">Puebla de Zaragoza, México</div>
-                            </div>
-                        </div>
-                        <div class="contact-line">
-                            <span class="contact-icon">📧</span>
-                            <div>
-                                <div class="contact-label">Correo electrónico</div>
-                                <a class="contact-value contact-link" href="mailto:carlos.lambda.ds@gmail.com">
-                                    carlos.lambda.ds@gmail.com
-                                </a>
-                            </div>
-                        </div>
-                        <div class="contact-line">
-                            <span class="contact-icon">📱</span>
-                            <div>
-                                <div class="contact-label">Teléfono / WhatsApp</div>
-                                <a class="contact-value contact-link" href="tel:+522465454337">
-                                    +52 246 545 4337
-                                </a>
-                            </div>
-                        </div>
-                        <div class="contact-line">
-                            <span class="contact-icon">🕒</span>
-                            <div>
-                                <div class="contact-label">Horario de atención</div>
-                                <div class="contact-value">Lunes a viernes · 9:00 — 18:00 (GMT-6)</div>
-                            </div>
-                        </div>
-                    </div>
+                    <ul class="contact-actions">
+                        <li>
+                            <a class="btn btn--primary" href="https://wa.me/522465454337?text=Hola%2C%20vi%20su%20sitio%20y%20quiero%20contarles%20de%20un%20proyecto."><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-whatsapp-logo"></use></svg>Escribir por WhatsApp</a>
+                        </li>
+                        <li>
+                            <a class="btn btn--ghost" href="mailto:carlos.lambda.ds@gmail.com?subject=Consulta%20sobre%20un%20proyecto&amp;body=Nombre%3A%0D%0AEmpresa%20/%20Organizaci%C3%B3n%3A%0D%0ATel%C3%A9fono%3A%0D%0ATipo%20de%20proyecto%3A%0D%0A%0D%0A%C2%BFQu%C3%A9%20te%20gustar%C3%ADa%20lograr%3F%0D%0A"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-envelope-simple"></use></svg>Enviar correo</a>
+                        </li>
+                        <li data-copy-item hidden>
+                            <button type="button" class="btn btn--ghost" data-copy="carlos.lambda.ds@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-copy"></use></svg><span data-copy-label>Copiar correo</span></button>
+                        </li>
+                        <li>
+                            <a class="btn btn--ghost" href="tel:+522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-phone"></use></svg>Llamar al +52 246 545 4337</a>
+                        </li>
+                    </ul>
+                    <p class="contact-address">carlos.lambda.ds@gmail.com</p>
+                    <p class="contact-status" role="status" data-copy-status></p>
                 </section>
 
-                <!-- GRID CONTACTO: FORM + INFO EXTRA -->
-                <section class="contact-grid-section">
-                    <div class="contact-grid">
-                        <!-- CONTACTO POR CORREO -->
-                        <div class="contact-form-card">
-                            <h2>Envíanos un mensaje</h2>
-                            <p class="contact-form-text">
-                                Cuéntanos brevemente sobre tu proyecto, tu sector y qué te gustaría
-                                lograr. Nos pondremos en contacto contigo para agendar una llamada.
-                            </p>
-                            <a class="cta-button contact-submit"
-                                href="mailto:carlos.lambda.ds@gmail.com?subject=Consulta%20sobre%20un%20proyecto&amp;body=Nombre%3A%0D%0AEmpresa%20/%20Organizaci%C3%B3n%3A%0D%0ATel%C3%A9fono%3A%0D%0ATipo%20de%20proyecto%3A%0D%0A%0D%0A%C2%BFQu%C3%A9%20te%20gustar%C3%ADa%20lograr%3F%0D%0A">
-                                Enviar correo
-                            </a>
-                            <p class="contact-small">
-                                También puedes escribirnos directamente a
-                                <a href="mailto:carlos.lambda.ds@gmail.com" class="inline-link">
-                                    carlos.lambda.ds@gmail.com
-                                </a>.
-                            </p>
-                        </div>
-
-                        <!-- INFO EXTRA -->
-                        <div class="contact-info-card">
-                            <h2>¿Por qué Lambda?</h2>
-                            <ul class="contact-benefits">
-                                <li>
-                                    <strong>Equipo especializado en ciencia de datos.</strong><br>
-                                    Experiencia en simulación, modelos predictivos, dashboards y IA aplicada.
-                                </li>
-                                <li>
-                                    <strong>Foco en negocio, no solo en modelos.</strong><br>
-                                    Traducimos resultados técnicos en decisiones accionables.
-                                </li>
-                                <li>
-                                    <strong>Acompañamiento de punta a punta.</strong><br>
-                                    Desde el diagnóstico hasta el despliegue y monitoreo.
-                                </li>
-                                <li>
-                                    <strong>Proyectos a la medida.</strong><br>
-                                    Diseñamos soluciones adaptadas al contexto de cada organización.
-                                </li>
-                            </ul>
-                            <div class="contact-highlight-box">
-                                <p>
-                                    <span>¿Prefieres agendar directamente una llamada?</span><br>
-                                    En tu mensaje indícanos tu disponibilidad y te enviaremos una
-                                    propuesta de horario.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
+                <section class="contact-next" aria-labelledby="despues-titulo">
+                    <h2 id="despues-titulo">Qué pasa después</h2>
+                    <ol class="contact-steps">
+                        <li>Leemos tu mensaje y te escribimos para agendar.</li>
+                        <li>En la reunión de diagnóstico, sin costo, revisamos el problema y tus datos.</li>
+                        <li>Te proponemos el siguiente paso.</li>
+                    </ol>
+                    <ul class="contact-facts">
+                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-map-pin"></use></svg><span>Puebla de Zaragoza, México</span></li>
+                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-clock"></use></svg><span>Lunes a viernes, 9:00 a 18:00 (GMT-6)</span></li>
+                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-envelope-simple"></use></svg><span>Respondemos en menos de 24 horas hábiles.</span></li>
+                    </ul>
                 </section>
             </main>
         </div>
 
-        <!-- FOOTER -->
-            <footer class="footer">
-                <div class="footer-container">
-                    <div class="footer-content">
-                        <div class="footer-section">
-                            <h3>λambda</h3>
-                            <p>
-                                Transformamos datos complejos en decisiones estratégicas.
-                                Soluciones avanzadas de ciencia de datos e inteligencia
-                                artificial para impulsar tu negocio.
-                            </p>
-                            <div class="social-links">
-                                <a class="social-icon" href="#" aria-label="LinkedIn">💼</a>
-                                <a class="social-icon" href="#" aria-label="Twitter">🐦</a>
-                                <a class="social-icon" href="#" aria-label="GitHub">💻</a>
-                                <a class="social-icon" href="mailto:carlos.lambda.ds@gmail.com" aria-label="Email">📧</a>
-                            </div>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Servicios</h3>
-                            <ul class="footer-links">
-                                <li><a href="servicios.html#analisis_exploratorio">Análisis Exploratorio y Diagnóstico</a></li>
-                                <li><a href="servicios.html#ML_y_Prediccion">Machine Learning y Predicción</a></li>
-                                <li><a href="servicios.html#visualizacion">Visualización de Datos y Analíticas</a></li>
-                                <li><a href="servicios.html#ingenieria">Ingeniería de Datos</a></li>
-                                <li><a href="servicios.html#IA">IA Aplicada</a></li>
-                                <li><a href="servicios.html#especializados">Servicios a la Medida</a></li>
-                            </ul>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Empresa</h3>
-                            <ul class="footer-links">
-                                <li><a href="servicios.html">Servicios</a></li>
-                                <li><a href="proyectos.html">Proyectos</a></li>
-                                <li><a href="contacto.html">Contacto</a></li>
-                            </ul>
-                        </div>
-
-                        <div class="footer-section">
-                            <h3>Contacto</h3>
-                            <div class="contact-item">
-                                <span class="contact-icon">📍</span><span>Puebla de Zaragoza</span>
-                            </div>
-                            <div class="contact-item">
-                                <span class="contact-icon">📧</span>
-                                <a href="mailto:carlos.lambda.ds@gmail.com" class="inline-link">
-                                                carlos.lambda.ds@gmail.com
-                                </a>
-                            </div>
-                            <div>
-                                <div class="contact-label">Teléfono / WhatsApp</div>
-                                <a class="contact-value contact-link" href="tel:+522465454337">
-                                    +52 246 545 4337
-                                </a>
-                            </div>
-                        </div>
+        <!-- chrome:footer -->
+        <footer class="footer" id="contacto">
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-section footer-brand">
+                        <img class="footer-logo" src="img/logo.png" width="366" height="93" alt="Lambda">
+                        <p>Consultora de ciencia de datos en Puebla. Simulamos operaciones, entrenamos modelos y armamos tableros.</p>
                     </div>
 
-                    <div class="footer-bottom">
-                        <p>&copy; 2025 Lambda - Data Science & AI Solutions. Todos los derechos reservados.</p>
+                    <div class="footer-section">
+                        <h2>Servicios</h2>
+                        <ul class="footer-links">
+                                <li><a href="servicios.html#analisis_exploratorio">Análisis exploratorio y diagnóstico</a></li>
+                                <li><a href="servicios.html#ML_y_Prediccion">Machine learning y predicción</a></li>
+                                <li><a href="servicios.html#visualizacion">Visualización de datos y analíticas</a></li>
+                                <li><a href="servicios.html#ingenieria">Ingeniería de datos</a></li>
+                                <li><a href="servicios.html#IA">IA aplicada</a></li>
+                                <li><a href="servicios.html#especializados">Servicios a la medida</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h2>Contacto</h2>
+                        <ul class="footer-links">
+                            <li><a href="https://wa.me/522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-whatsapp-logo"></use></svg>WhatsApp</a></li>
+                            <li><a href="tel:+522465454337"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-phone"></use></svg>+52 246 545 4337</a></li>
+                            <li><a href="mailto:carlos.lambda.ds@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-envelope-simple"></use></svg>carlos.lambda.ds@gmail.com</a></li>
+                            <li><span><svg class="icon" aria-hidden="true" focusable="false"><use href="img/icons.svg#i-map-pin"></use></svg>Puebla de Zaragoza, México</span></li>
+                        </ul>
                     </div>
                 </div>
-            </footer>
+
+                <div class="footer-bottom">
+                    <p>&copy; Lambda · Data Science &amp; AI Solutions</p>
+                </div>
+            </div>
+        </footer>
+        <!-- /chrome:footer -->
     </div>
+    <script src="js/contacto.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lambda: guía de estilo</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="../front/css/tokens.css">
+    <link rel="stylesheet" href="../front/css/base.css">
+    <link rel="stylesheet" href="../front/css/components.css">
+    <style>
+        /* Solo maqueta de esta guía; las primitivas vienen de front/css/. */
+        .sg-wrap { max-width: 1100px; margin: 0 auto; display: grid; gap: var(--space-7); }
+        .sg-deep { background: var(--navy-800); }
+        .sg-states { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--space-5); }
+        .sg-states > div { display: grid; gap: var(--space-2); justify-items: start; align-content: start; }
+        .sg-label { font-size: var(--fs-sm); opacity: .85; }
+        .sg-tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+        .sg-scale { display: grid; gap: var(--space-3); }
+        .sg-space { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-3); }
+        .sg-space i { display: block; background: var(--cyan); }
+        .sg-radius { width: 88px; height: 56px; border: 1px solid var(--cyan); display: grid; place-items: center; font-size: var(--fs-sm); }
+        .sg-note { color: var(--gold); }
+    </style>
+</head>
+<body>
+<main>
+    <section class="section section--tight">
+        <div class="sg-wrap">
+            <div>
+                <p class="eyebrow">Sistema visual</p>
+                <h1>Guía de estilo de Lambda</h1>
+                <p class="lead">Cada primitiva de base.css y components.css, sobre las tres superficies del sitio.</p>
+                <p>Las columnas Hover, Foco y Activo copian las reglas reales del CSS. Para verlas hay que servir desde la raíz del repo: <a href="http://localhost:8000/tools/styleguide.html">python -m http.server 8000</a>.</p>
+                <p class="sg-note" id="sg-warning" hidden>Abierto como archivo: las columnas de estado se ven en reposo. Sirve la carpeta con un servidor local.</p>
+            </div>
+
+            <div class="sg-scale">
+                <p class="sg-label">Títulos en Montserrat; texto en Inter</p>
+                <p class="sg-label">h1 · --fs-h1</p>
+                <h1>Ponle números a las decisiones que hoy tomas a ojo.</h1>
+                <p class="sg-label">h2 · --fs-h2</p>
+                <h2>¿Cuántas cajas conviene abrir?</h2>
+                <p class="sg-label">h3 · --fs-h3</p>
+                <h3>Análisis exploratorio y diagnóstico</h3>
+                <p class="sg-label">.lead · --fs-lead</p>
+                <p class="lead">Simulamos tu operación, entrenamos modelos que anticipan demanda o riesgo y armamos tableros que tu equipo sí abre.</p>
+                <p class="sg-label">Cuerpo · --fs-base, interlineado 1.55, 65ch como máximo</p>
+                <p>Revisamos calidad, huecos y sesgos, y vemos qué patrones aparecen. Al final sabes qué se puede responder con lo que tienes y qué habría que empezar a registrar. Entrenamos varios modelos, los probamos con datos que no habían visto y te explicamos qué variables pesan.</p>
+                <p class="sg-label">Pequeño · --fs-sm</p>
+                <p style="font-size: var(--fs-sm)">En teoría de colas, λ es el ritmo al que llegan los clientes.</p>
+                <p class="sg-label">.section-title (alias hasta T-13)</p>
+                <h2>Proyectos</h2>
+            </div>
+
+            <div class="sg-scale">
+                <p class="sg-label">Espacio: --space-1 a --space-9</p>
+                <div class="sg-space" aria-hidden="true">
+                    <i style="width: var(--space-1); height: var(--space-1)"></i>
+                    <i style="width: var(--space-2); height: var(--space-2)"></i>
+                    <i style="width: var(--space-3); height: var(--space-3)"></i>
+                    <i style="width: var(--space-4); height: var(--space-4)"></i>
+                    <i style="width: var(--space-5); height: var(--space-5)"></i>
+                    <i style="width: var(--space-6); height: var(--space-6)"></i>
+                    <i style="width: var(--space-7); height: var(--space-7)"></i>
+                    <i style="width: var(--space-8); height: var(--space-8)"></i>
+                    <i style="width: var(--space-9); height: var(--space-9)"></i>
+                </div>
+                <p class="sg-label">Radios: sm, md, lg y píldora</p>
+                <div class="sg-space">
+                    <span class="sg-radius" style="border-radius: var(--radius-sm)">6</span>
+                    <span class="sg-radius" style="border-radius: var(--radius-md)">12</span>
+                    <span class="sg-radius" style="border-radius: var(--radius-lg)">20</span>
+                    <span class="sg-radius" style="border-radius: var(--radius-pill)">píldora</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Las tres superficies se llenan desde esta plantilla. -->
+    <template id="sg-primitives">
+        <div class="sg-wrap">
+            <div>
+                <p class="eyebrow">.eyebrow</p>
+                <h2 data-surface></h2>
+                <p class="lead">.lead: una idea por frase.</p>
+                <p>Texto corrido con un <a href="#sg-end">enlace dentro del párrafo</a>.</p>
+            </div>
+
+            <div class="sg-states">
+                <div><span class="sg-label">Reposo</span><button type="button" class="btn btn--primary" data-sample="btn--primary">Cuéntanos tu problema</button></div>
+                <div><span class="sg-label">Hover</span><button type="button" class="btn btn--primary is-hover" data-sample="btn--primary">Cuéntanos tu problema</button></div>
+                <div><span class="sg-label">Foco</span><button type="button" class="btn btn--primary is-focus" data-sample="btn--primary">Cuéntanos tu problema</button></div>
+                <div><span class="sg-label">Activo</span><button type="button" class="btn btn--primary is-hover is-active" data-sample="btn--primary">Cuéntanos tu problema</button></div>
+            </div>
+
+            <div class="sg-states">
+                <div><span class="sg-label">Reposo</span><button type="button" class="btn btn--ghost" data-sample="btn--ghost">Ver proyectos</button></div>
+                <div><span class="sg-label">Hover</span><button type="button" class="btn btn--ghost is-hover" data-sample="btn--ghost">Ver proyectos</button></div>
+                <div><span class="sg-label">Foco</span><button type="button" class="btn btn--ghost is-focus" data-sample="btn--ghost">Ver proyectos</button></div>
+                <div><span class="sg-label">Activo</span><button type="button" class="btn btn--ghost is-hover is-active" data-sample="btn--ghost">Ver proyectos</button></div>
+            </div>
+
+            <div class="sg-states">
+                <div><span class="sg-label">Reposo</span><a class="link-arrow" href="#sg-end" data-sample="link-arrow">Ver proyectos</a></div>
+                <div><span class="sg-label">Hover</span><a class="link-arrow is-hover" href="#sg-end" data-sample="link-arrow">Ver proyectos</a></div>
+                <div><span class="sg-label">Foco</span><a class="link-arrow is-focus" href="#sg-end" data-sample="link-arrow">Ver proyectos</a></div>
+                <div><span class="sg-label">Activo</span><a class="link-arrow is-hover is-active" href="#sg-end" data-sample="link-arrow">Ver proyectos</a></div>
+            </div>
+
+            <ul class="rows">
+                <li><a class="row" href="#sg-end" data-sample="row"><h3>Reposo</h3><span>En qué estado están tus datos y qué se puede sacar de ellos.</span></a></li>
+                <li><a class="row is-hover" href="#sg-end" data-sample="row"><h3>Hover</h3><span>Juntamos tus fuentes y automatizamos la limpieza.</span></a></li>
+                <li><a class="row is-focus" href="#sg-end" data-sample="row"><h3>Foco</h3><span>Modelos de demanda, riesgo o clasificación, validados antes de usarse.</span></a></li>
+                <li><a class="row is-hover is-active" href="#sg-end" data-sample="row"><h3>Activo</h3><span>Tableros en Power BI o Dash y reportes que se generan solos.</span></a></li>
+                <li class="row" data-sample="row"><h3>Sin enlace</h3><span>Una fila que no es enlace no reacciona al cursor.</span></li>
+            </ul>
+
+            <div>
+                <p class="sg-label">.tag: informa, no tiene hover ni foco</p>
+                <div class="sg-tags">
+                    <span class="tag" data-sample="tag">Python</span>
+                    <span class="tag" data-sample="tag">SimPy</span>
+                    <span class="tag" data-sample="tag">pandas</span>
+                </div>
+            </div>
+
+            <div class="sg-states">
+                <div><span class="sg-label">.cta-button (alias)</span><button type="button" class="btn btn--primary" data-sample="cta-button">Contáctanos</button></div>
+                <div><span class="sg-label">Hover</span><button type="button" class="btn btn--primary is-hover" data-sample="cta-button">Contáctanos</button></div>
+                <div><span class="sg-label">Foco</span><button type="button" class="btn btn--primary is-focus" data-sample="cta-button">Contáctanos</button></div>
+                <div><span class="sg-label">Activo</span><button type="button" class="btn btn--primary is-hover is-active" data-sample="cta-button">Contáctanos</button></div>
+            </div>
+        </div>
+    </template>
+
+    <section class="section" data-title=".section sobre --navy-950"></section>
+    <section class="section sg-deep" data-title=".section sobre --navy-800"></section>
+    <section class="section section--light" data-title=".section.section--light"></section>
+
+    <section class="section section--tight" id="sg-end">
+        <div class="sg-wrap">
+            <p>.section--tight. Debajo, tres bloques con .reveal: aparecen al entrar en pantalla si el navegador lo soporta y no pides movimiento reducido.</p>
+            <p class="lead reveal">Primero el problema del cliente.</p>
+            <p class="lead reveal">Después el método.</p>
+            <p class="lead reveal">Al final, qué tan confiable es.</p>
+        </div>
+    </section>
+</main>
+<script>
+    // Llena las tres superficies.
+    const template = document.getElementById('sg-primitives');
+    for (const section of document.querySelectorAll('[data-title]')) {
+        section.append(template.content.cloneNode(true));
+        section.querySelector('[data-surface]').textContent = section.dataset.title;
+    }
+
+    // Copia cada regla con :hover, :focus-visible o :active a una clase,
+    // para ver los estados a la vez sin duplicar CSS a mano.
+    const states = { ':hover': '.is-hover', ':focus-visible': '.is-focus', ':active': '.is-active' };
+    const pattern = /:(hover|focus-visible|active)/g;
+    const forced = [];
+    const collect = rules => {
+        for (const rule of rules) {
+            if (rule.selectorText && rule.selectorText.match(pattern)) {
+                forced.push(rule.cssText.replace(pattern, match => states[match]));
+            } else if (rule.cssRules) {
+                collect(rule.cssRules);
+            }
+        }
+    };
+    try {
+        for (const sheet of document.querySelectorAll('link[rel="stylesheet"]')) collect(sheet.sheet.cssRules);
+        const style = document.createElement('style');
+        style.textContent = forced.join('\n');
+        document.head.append(style);
+    } catch (error) {
+        document.getElementById('sg-warning').hidden = false;
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#ffffff" stroke-opacity=".35" vector-effect="non-scaling-stroke" d="M36 4L36 96M82 4L82 96M124 4L124 96M4 34L156 34M4 64L156 64"/>
+<path stroke="#00ccff" vector-effect="non-scaling-stroke" d="M24.9 49.1L48.5 25.5M57 21.6L99 18.4M107.9 21.2L134.1 42.8M135.1 50.1L116.9 75.9M109 79.4L67 74.6M57.5 71.9L26.3 57M47 22a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM99 18a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM133 46a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM109 80a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM57 74a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/>
+<path stroke="#fdb913" vector-effect="non-scaling-stroke" d="M16 48h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2Z"/>
+</svg>

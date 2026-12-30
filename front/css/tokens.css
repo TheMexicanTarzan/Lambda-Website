@@ -1,0 +1,124 @@
+/* Colores, tipos, espacios, radios y movimiento del sitio.
+   Ningún otro CSS declara colores propios. */
+
+:root {
+    /* Brand Lock */
+    --navy-950: #001a33;
+    --navy-800: #003366;
+    --ink: #0A1F44;
+    --gold: #FDB913;
+    --gold-hover: #ffca2c;
+    --blue: #0066cc;
+    --cyan: #00ccff;
+    --white: #ffffff;
+
+    /* white con transparencia */
+    --white-a01: rgba(255, 255, 255, 0.01);
+    --white-a015: rgba(255, 255, 255, 0.015);
+    --white-a02: rgba(255, 255, 255, 0.02);
+    --white-a03: rgba(255, 255, 255, 0.03);
+    --white-a04: rgba(255, 255, 255, 0.04);
+    --white-a045: rgba(255, 255, 255, 0.045);
+    --white-a05: rgba(255, 255, 255, 0.05);
+    --white-a06: rgba(255, 255, 255, 0.06);
+    --white-a08: rgba(255, 255, 255, 0.08);
+    --white-a10: rgba(255, 255, 255, 0.1);
+    --white-a12: rgba(255, 255, 255, 0.12);
+    --white-a15: rgba(255, 255, 255, 0.15);
+    --white-a18: rgba(255, 255, 255, 0.18);
+    --white-a20: rgba(255, 255, 255, 0.2);
+    --white-a22: rgba(255, 255, 255, 0.22);
+    --white-a82: rgba(255, 255, 255, 0.82);
+    --white-a86: rgba(255, 255, 255, 0.86);
+    --white-a90: rgba(255, 255, 255, 0.9);
+    --white-a92: rgba(255, 255, 255, 0.92);
+    --white-a95: rgba(255, 255, 255, 0.95);
+    --white-a97: rgba(255, 255, 255, 0.97);
+
+    /* black con transparencia */
+    --black-a02: rgba(0, 0, 0, 0.02);
+    --black-a15: rgba(0, 0, 0, 0.15);
+    --black-a18: rgba(0, 0, 0, 0.18);
+    --black-a20: rgba(0, 0, 0, 0.2);
+    --black-a25: rgba(0, 0, 0, 0.25);
+    --black-a35: rgba(0, 0, 0, 0.35);
+    --black-a45: rgba(0, 0, 0, 0.45);
+
+    /* gold con transparencia */
+    --gold-a05: rgba(253, 185, 19, 0.05);
+    --gold-a07: rgba(253, 185, 19, 0.07);
+    --gold-a12: rgba(253, 185, 19, 0.12);
+    --gold-a15: rgba(253, 185, 19, 0.15);
+    --gold-a22: rgba(253, 185, 19, 0.22);
+    --gold-a30: rgba(253, 185, 19, 0.3);
+
+    /* cyan con transparencia */
+    --cyan-a08: rgba(0, 204, 255, 0.08);
+    --cyan-a11: rgba(0, 204, 255, 0.11);
+    --cyan-a12: rgba(0, 204, 255, 0.12);
+    --cyan-a20: rgba(0, 204, 255, 0.2);
+    --cyan-a22: rgba(0, 204, 255, 0.22);
+    --cyan-a25: rgba(0, 204, 255, 0.25);
+    --cyan-a30: rgba(0, 204, 255, 0.3);
+    --cyan-a35: rgba(0, 204, 255, 0.35);
+    --cyan-a50: rgba(0, 204, 255, 0.5);
+
+    /* blue con transparencia */
+    --blue-a16: rgba(0, 102, 204, 0.16);
+
+    /* ink con transparencia */
+    --ink-a06: rgba(10, 31, 68, 0.06);
+    --ink-a12: rgba(10, 31, 68, 0.12);
+    --ink-a25: rgba(10, 31, 68, 0.25);
+
+    /* navy-900 con transparencia */
+    --navy-900-a90: rgba(0, 30, 60, 0.9);
+
+    /* navy-850 con transparencia */
+    --navy-850-a85: rgba(0, 50, 90, 0.85);
+
+    /* navy-800 con transparencia */
+    --navy-800-a90: rgba(0, 51, 102, 0.9);
+    --navy-800-a92: rgba(0, 51, 102, 0.92);
+    --navy-800-a95: rgba(0, 51, 102, 0.95);
+
+    /* Familias */
+    --font-body: 'Inter', 'Inter fallback', Arial, sans-serif;
+    --font-display: 'Montserrat', 'Montserrat fallback', sans-serif;
+
+    /* Tamaños de texto */
+    --fs-sm: .875rem;
+    --fs-base: 1rem;
+    --fs-lead: clamp(1.125rem, 1rem + .5vw, 1.3rem);
+    --fs-h3: 1.375rem;
+    --fs-h2: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+    --fs-h1: clamp(2.25rem, 1.4rem + 3.6vw, 4rem);
+
+    /* Interlineado y ancho de lectura */
+    --lh-tight: 1.1;
+    --lh-body: 1.55;
+    --measure: 65ch;
+
+    /* Espacio */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+    --space-9: 96px;
+
+    /* Radios */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-pill: 999px;
+
+    /* Movimiento */
+    --dur-fast: 120ms;
+    --dur: 220ms;
+    --dur-slow: 500ms;
+    --ease: cubic-bezier(.2, .8, .2, 1);
+}

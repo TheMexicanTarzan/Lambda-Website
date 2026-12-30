@@ -1,0 +1,198 @@
+/* Servicios: encabezado, índice y desplegables. Al final, la sección por industria. */
+
+.services-main {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    column-gap: var(--space-7);
+    align-items: start;
+    padding: var(--space-6) var(--space-4) var(--space-8);
+}
+
+.services-intro {
+    grid-column: 1 / -1;
+    margin-bottom: var(--space-7);
+}
+
+.services-intro h1 {
+    margin-bottom: var(--space-3);
+}
+
+/* Índice: abarca los servicios y la sección por industria para seguir a la vista. */
+.services-nav {
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    position: sticky;
+    top: var(--space-5);
+}
+
+.services-nav ul {
+    list-style: none;
+}
+
+.services-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-3);
+    border-left: 2px solid var(--white-a15);
+    color: var(--white-a82);
+    font-size: var(--fs-sm);
+    text-decoration: none;
+}
+
+.services-nav a:hover {
+    background: var(--white-a05);
+    color: var(--white);
+}
+
+.services-nav a[aria-current] {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.services-list,
+.services-main > .industry-section {
+    grid-column: 2;
+}
+
+.services-list {
+    min-width: 0;
+    border-top: 1px solid var(--white-a15);
+    interpolate-size: allow-keywords;
+}
+
+.service {
+    border-bottom: 1px solid var(--white-a15);
+}
+
+.service summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: var(--space-4);
+    align-items: center;
+    padding: var(--space-5) var(--space-2);
+    cursor: pointer;
+    list-style: none;
+}
+
+.service summary::-webkit-details-marker {
+    display: none;
+}
+
+.service summary:hover {
+    background: var(--white-a05);
+}
+
+.service summary h2 {
+    font-size: var(--fs-h3);
+    margin-bottom: var(--space-1);
+}
+
+.service-phrase {
+    grid-column: 1;
+    max-width: var(--measure);
+    color: var(--white-a82);
+}
+
+.service-caret {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    font-size: var(--fs-h3);
+    color: var(--gold);
+    transition: transform var(--dur) var(--ease);
+}
+
+.service[open] .service-caret {
+    transform: rotate(180deg);
+}
+
+.service-body {
+    padding: var(--space-2) var(--space-2) var(--space-6);
+}
+
+.service-body h3 {
+    margin-top: var(--space-5);
+}
+
+.service-body ul {
+    max-width: var(--measure);
+    padding-left: var(--space-5);
+}
+
+.service-body li {
+    margin-bottom: var(--space-2);
+}
+
+/* Apertura suave. Sin soporte, el panel abre al instante. */
+@media (prefers-reduced-motion: no-preference) {
+    @supports selector(::details-content) {
+        .service::details-content {
+            block-size: 0;
+            overflow: clip;
+            transition: block-size var(--dur) var(--ease), content-visibility var(--dur) allow-discrete;
+        }
+
+        .service[open]::details-content {
+            block-size: auto;
+        }
+
+        /* Al llegar por un enlace no se anima, para no mover el destino. */
+        .services-list.is-jumping .service::details-content {
+            transition: none;
+        }
+    }
+}
+
+/* En móvil el índice es una fila fija con desplazamiento horizontal. */
+@media (max-width: 980px) {
+    html {
+        scroll-padding-top: 68px;
+    }
+
+    .services-main {
+        display: block;
+    }
+
+    .services-intro {
+        margin-bottom: var(--space-5);
+    }
+
+    .services-nav {
+        top: 0;
+        z-index: 5;
+        margin: 0 calc(-1 * var(--space-4)) var(--space-4);
+        background: var(--navy-950);
+        border-bottom: 1px solid var(--white-a15);
+    }
+
+    .services-nav ul {
+        display: flex;
+        gap: var(--space-1);
+        overflow-x: auto;
+        padding: var(--space-2) var(--space-4);
+    }
+
+    .services-nav a {
+        white-space: nowrap;
+        border-left: 0;
+        border-bottom: 2px solid transparent;
+    }
+}
+
+@media (min-width: 1240px) {
+    .services-main {
+        padding-inline: 0;
+    }
+}
+
+/* SOLUCIONES POR INDUSTRIA */
+.industry-section {
+    min-width: 0;
+    margin-top: var(--space-7);
+}
+
+@media (max-width: 900px) {
+    .industry-section {
+        margin-top: 50px;
+    }
+}
