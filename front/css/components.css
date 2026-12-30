@@ -34,12 +34,6 @@
     color: var(--blue);
 }
 
-/* Hasta T-08: al pasar base.css a overflow-x: clip, este índice empezaría a
-   fijarse y se encimaría sobre la sección por industria. */
-aside.services-sidebar {
-    position: static;
-}
-
 /* TEXTO */
 .eyebrow {
     text-transform: uppercase;
