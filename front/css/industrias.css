@@ -1,0 +1,151 @@
+/* Servicios, sección por industria. Sin JavaScript: enlaces y las 9 fichas seguidas.
+   Con JavaScript (.is-tabbed): pestañas, en fila hasta 899 px y en columna desde 900. */
+
+.industry-section h2 {
+    margin-bottom: var(--space-3);
+}
+
+.industry-intro {
+    margin-bottom: var(--space-6);
+    color: var(--white-a82);
+}
+
+/* PESTAÑAS */
+.industry-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+}
+
+.industry-tabs a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: var(--space-2) var(--space-4);
+    border: 1px solid var(--white-a15);
+    border-radius: var(--radius-pill);
+    color: var(--white-a82);
+    font-size: var(--fs-sm);
+    text-decoration: none;
+}
+
+.industry-tabs a:hover {
+    background: var(--white-a05);
+    color: var(--white);
+}
+
+.industry-tabs a[aria-selected="true"] {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+/* Fila deslizable, de borde a borde. El relleno deja ver el foco. */
+.is-tabbed .industry-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-inline: calc(-1 * var(--space-4));
+    padding: var(--space-1) var(--space-4) var(--space-2);
+}
+
+.is-tabbed .industry-tabs a {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+/* FICHAS */
+.industry {
+    padding-block: var(--space-5) var(--space-6);
+    border-top: 1px solid var(--white-a15);
+}
+
+/* Al llegar por un enlace, las pestañas quedan a la vista encima de la ficha:
+   72 px es el alto de la fila con su margen. */
+.is-tabbed .industry {
+    scroll-margin-top: 72px;
+}
+
+/* La pestaña ya dice el nombre de la industria. */
+.is-tabbed .industry .eyebrow {
+    display: none;
+}
+
+.industry img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: var(--space-4);
+}
+
+.industry h3 {
+    margin-bottom: var(--space-4);
+}
+
+.industry-questions {
+    max-width: var(--measure);
+    list-style: none;
+}
+
+.industry-questions li {
+    padding-block: var(--space-2);
+    border-bottom: 1px solid var(--white-a08);
+}
+
+.industry-techniques {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-4);
+    list-style: none;
+}
+
+/* CIERRE */
+.industry-close {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+    padding-top: var(--space-6);
+    border-top: 1px solid var(--white-a15);
+}
+
+/* Pestañas en columna. La marca va a la derecha, hacia la ficha,
+   para no confundirse con el índice de servicios. */
+@media (min-width: 900px) {
+    .industry-explorer.is-tabbed {
+        display: grid;
+        grid-template-columns: 210px minmax(0, 1fr);
+        column-gap: var(--space-6);
+        align-items: start;
+        margin-bottom: var(--space-4);
+    }
+
+    .is-tabbed .industry-tabs {
+        flex-direction: column;
+        gap: 0;
+        overflow: visible;
+        margin: 0;
+        padding: 0;
+        border-top: 1px solid var(--white-a15);
+    }
+
+    .is-tabbed .industry-tabs a {
+        padding-inline: var(--space-3);
+        border-width: 0 2px 1px 0;
+        border-color: transparent transparent var(--white-a15);
+        border-radius: 0;
+    }
+
+    .is-tabbed .industry-tabs a[aria-selected="true"] {
+        border-right-color: var(--gold);
+        background: var(--gold-a07);
+    }
+
+    .is-tabbed .industry {
+        scroll-margin-top: var(--space-5);
+    }
+
+    .industry img {
+        width: 240px;
+    }
+}
