@@ -21,6 +21,19 @@
         requestAnimationFrame(() => requestAnimationFrame(() => list.classList.remove('is-jumping')));
     }
 
+    // En la fila horizontal, deja un enlace completo a la vista sin mover la página.
+    function reveal(link) {
+        const row = link.closest('ul');
+        const box = link.getBoundingClientRect();
+        const view = row.getBoundingClientRect();
+        if (box.left < view.left || box.right > view.right) {
+            row.scrollLeft += box.left - view.left - (view.width - box.width) / 2;
+        }
+    }
+
+    // Con el teclado, el navegador deja cortado el enlace que solo se ve a medias.
+    nav.addEventListener('focusin', event => reveal(event.target));
+
     function mark() {
         // La sección actual es la última que ya pasó por la parte alta de la ventana.
         let next = links[0];
@@ -32,14 +45,7 @@
         if (current) current.removeAttribute('aria-current');
         next.setAttribute('aria-current', 'location');
         current = next;
-
-        // En la fila horizontal, deja a la vista el enlace actual sin mover la página.
-        const row = next.closest('ul');
-        const box = next.getBoundingClientRect();
-        const view = row.getBoundingClientRect();
-        if (box.left < view.left || box.right > view.right) {
-            row.scrollLeft += box.left - view.left - (view.width - box.width) / 2;
-        }
+        reveal(next);
     }
 
     let queued = false;
