@@ -110,6 +110,56 @@ body {
     outline-offset: 2px;
 }
 
+/* TRANSICIÓN ENTRE PÁGINAS. Sin soporte, la navegación es la de siempre.
+   El logo y el titular viajan aparte del resto de la página. */
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto;
+    }
+
+    ::view-transition-group(*),
+    ::view-transition-old(*),
+    ::view-transition-new(*) {
+        animation-duration: var(--dur);
+        animation-timing-function: var(--ease);
+    }
+
+    /* Cada titular conserva su tamaño: los anchos cambian de página a página
+       y estirar la captura deformaría las letras. */
+    ::view-transition-old(page-title),
+    ::view-transition-new(page-title) {
+        width: auto;
+        height: auto;
+    }
+
+    .header-top .logo {
+        view-transition-name: site-logo;
+    }
+
+    main h1 {
+        view-transition-name: page-title;
+    }
+
+    /* Al quedar arriba, fuera de la vista, pierden el nombre: así, al salir desde
+       el pie de una página, nada llega volando. En la página nueva la línea de
+       tiempo aún no corre cuando se toma la captura, y manda el nombre. */
+    @supports (animation-timeline: view()) {
+        .header-top .logo,
+        main h1 {
+            animation: off-screen linear forwards;
+            animation-timeline: view();
+            animation-range: exit 99% exit 100%;
+        }
+
+        @keyframes off-screen {
+            from,
+            to {
+                view-transition-name: none;
+            }
+        }
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

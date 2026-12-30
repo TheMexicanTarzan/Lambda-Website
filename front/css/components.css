@@ -52,21 +52,8 @@
     font-size: var(--fs-lead);
 }
 
-/* .section-title es alias hasta T-13. */
-.section-title {
-    font-size: var(--fs-h2);
-    margin-bottom: var(--space-7);
-    font-weight: 600;
-    text-align: center;
-}
-
-h1.section-title {
-    font-size: var(--fs-h1);
-}
-
-/* BOTONES. .cta-button es alias de .btn.btn--primary hasta T-13. */
-.btn,
-.cta-button {
+/* BOTONES */
+.btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -82,17 +69,15 @@ h1.section-title {
     text-align: center;
     text-decoration: none;
     cursor: pointer;
-    transition: scale var(--dur-fast) var(--ease), transform var(--dur) var(--ease);
+    transition: scale var(--dur-fast) var(--ease), translate var(--dur-fast) var(--ease);
 }
 
-.btn--primary,
-.cta-button {
+.btn--primary {
     background: var(--gold);
     color: var(--navy-800);
 }
 
-.btn--primary:hover,
-.cta-button:hover {
+.btn--primary:hover {
     background: var(--gold-hover);
 }
 
@@ -106,10 +91,10 @@ h1.section-title {
     background: var(--hover-bg, var(--white-a08));
 }
 
-/* scale se suma al transform que pongan los CSS de página. */
-.btn:active,
-.cta-button:active {
+/* Se hunde. scale y translate se suman al transform que pongan los CSS de página. */
+.btn:active {
     scale: .98;
+    translate: 0 1px;
 }
 
 /* ENLACE CON FLECHA */
@@ -134,7 +119,8 @@ h1.section-title {
     text-decoration: underline;
 }
 
-.link-arrow:hover::after {
+.link-arrow:hover::after,
+.link-arrow:focus-visible::after {
     transform: translateX(3px);
 }
 

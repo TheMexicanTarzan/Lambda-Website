@@ -70,6 +70,7 @@
     const extra = $('.queue-sim__extra');
     const live = $('.queue-sim__sr');
     let summary = '';
+    dots.forEach((dot, i) => dot.style.setProperty('--i', i)); // turno de entrada
 
     function render() {
       const lambda = Number(lambdaInput.value);

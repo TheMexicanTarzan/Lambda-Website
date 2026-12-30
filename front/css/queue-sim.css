@@ -213,4 +213,9 @@
         transition: opacity var(--dur, 220ms) var(--ease, cubic-bezier(.2, .8, .2, 1)),
                     transform var(--dur, 220ms) var(--ease, cubic-bezier(.2, .8, .2, 1));
     }
+
+    /* La fila se forma en orden: cada punto espera su turno. */
+    .queue-sim__dots i.is-on {
+        transition-delay: calc(var(--i, 0) * 8ms);
+    }
 }

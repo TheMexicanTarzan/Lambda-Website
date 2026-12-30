@@ -15,6 +15,7 @@
     label.textContent = text;
     use.setAttribute('href', icon);
     status.textContent = message;
+    button.classList.toggle('is-copied', message !== '');
   };
 
   button.addEventListener('click', async () => {

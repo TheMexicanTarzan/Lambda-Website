@@ -31,6 +31,20 @@
     font-size: var(--fs-lead);
 }
 
+/* Confirmación de copiado: la palomita y el texto suben a su sitio. */
+@media (prefers-reduced-motion: no-preference) {
+    .contact-actions .is-copied > * {
+        animation: copied var(--dur) var(--ease);
+    }
+
+    @keyframes copied {
+        from {
+            opacity: 0;
+            transform: translateY(var(--space-2));
+        }
+    }
+}
+
 .contact-address {
     margin-top: var(--space-4);
     max-width: 26rem;

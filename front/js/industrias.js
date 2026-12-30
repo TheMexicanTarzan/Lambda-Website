@@ -20,6 +20,18 @@
         }
     }
 
+    // Lleva la marca a la pestaña elegida; industrias.css la dibuja y la desliza.
+    function mark() {
+        const tab = tabs[selected];
+        // En fila, la línea va bajo el tramo recto de la píldora.
+        const inset = vertical.matches ? 0 : tab.offsetHeight / 2;
+        const length = vertical.matches ? tab.offsetHeight : tab.offsetWidth - 2 * inset;
+        const top = vertical.matches ? tab.offsetTop : tab.offsetTop + tab.offsetHeight + 2;
+        list.style.setProperty('--tab-x', `${tab.offsetLeft + inset}px`);
+        list.style.setProperty('--tab-y', `${top}px`);
+        list.style.setProperty('--tab-scale', length / 100);
+    }
+
     function select(index) {
         selected = index;
         tabs.forEach((tab, i) => {
@@ -27,11 +39,13 @@
             tab.tabIndex = i === index ? 0 : -1;
             panels[i].hidden = i !== index;
         });
+        mark();
         reveal();
     }
 
     // Elegida por la persona: la dirección la acompaña, sin saltos ni entradas en el historial.
     function choose(index) {
+        list.classList.add('is-sliding'); // al cargar aparece en su sitio, sin recorrido
         select(index);
         history.replaceState(history.state, '', tabs[index].hash);
     }
@@ -93,6 +107,10 @@
     addEventListener('hashchange', openFromHash);
     // El navegador puede reposicionar la página al terminar de cargar.
     addEventListener('load', openFromHash);
+
+    // Las medidas cambian al llegar la fuente y al pasar de fila a columna.
+    const resized = new ResizeObserver(mark);
+    [list, ...tabs].forEach(element => resized.observe(element));
 
     orient();
     select(Math.max(fromHash(), 0));
