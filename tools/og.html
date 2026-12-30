@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>Plantilla de og.png (1200×630)</title>
+<!-- Para regenerar, desde la raíz del repositorio y con Playwright:
+     abrir este archivo con una ventana de 1200x630 y guardar la captura
+     en front/img/og.png. -->
+<link rel="stylesheet" href="../front/css/tokens.css">
+<link rel="stylesheet" href="../front/css/base.css">
+<style>
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 80px;
+    background: linear-gradient(90deg, var(--navy-950), var(--navy-800));
+  }
+  img { width: 366px; height: 93px; margin-left: -2px; }
+  .eyebrow { color: var(--cyan); font-size: 28px; font-weight: 700; margin-bottom: 20px; }
+  h1 { font-size: 64px; max-width: 940px; }
+  footer { display: flex; justify-content: space-between; font-size: 26px; }
+  footer span:last-child { color: var(--gold); font-weight: 700; }
+</style>
+</head>
+<body>
+  <img src="../front/img/logo.png" alt="Lambda">
+  <div>
+    <p class="eyebrow">Ciencia de datos e IA en Puebla</p>
+    <h1>Ponle números a las decisiones que hoy tomas a ojo.</h1>
+  </div>
+  <footer><span>Data Science &amp; AI Solutions</span><span>lambda-ds.com</span></footer>
+</body>
+</html>
