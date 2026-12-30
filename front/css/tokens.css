@@ -91,7 +91,7 @@
     --legacy-bar-6: #00ddff;
 
     /* Familias */
-    --font-body: 'Helvetica', Arial, sans-serif;
+    --font-body: 'Inter', 'Inter fallback', Arial, sans-serif;
     --font-display: 'Montserrat', 'Montserrat fallback', sans-serif;
 
     /* Tamaños de texto */
